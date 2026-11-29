@@ -286,3 +286,23 @@ body { overscroll-behavior: none; }
 .slot.on { border: 0; box-shadow: 0 4px 10px -6px rgba(58, 40, 29, .6); }
 .slot.today:not(.on) img { opacity: .45; }
 .slot.today { border-color: #C8912F; border-style: solid; }
+
+/* ---------- Nativity: the family's real pieces standing in the story picture ---------- */
+.scene-wrap { position: relative; }
+.fig { position: absolute; width: auto; max-width: none; transform: translateX(-50%); filter: drop-shadow(0 5px 4px rgba(10, 8, 20, .45)); }
+.fig.new { filter: drop-shadow(0 0 10px rgba(255, 214, 140, .95)) drop-shadow(0 5px 4px rgba(10, 8, 20, .4)); }
+.fig.sky { filter: drop-shadow(0 0 14px rgba(255, 240, 200, .95)); }
+@media (prefers-reduced-motion: no-preference) {
+  .fig { animation: figIn .55s cubic-bezier(.2, .8, .2, 1.2) both; }
+  .fig.new { animation: figIn .7s cubic-bezier(.2, .8, .2, 1.3) both, figBob 2.8s ease-in-out 1.1s infinite; }
+  .fig.sky { animation: figIn .7s ease both, figFloat 3.2s ease-in-out 1s infinite; }
+}
+@keyframes figIn { from { opacity: 0; transform: translate(-50%, 14px) scale(.9); } to { opacity: 1; transform: translateX(-50%); } }
+@keyframes figBob { 0%, 100% { transform: translate(-50%, 0); } 50% { transform: translate(-50%, -4px); } }
+@keyframes figFloat { 0%, 100% { transform: translate(-50%, 0); } 50% { transform: translate(-50%, -7px); } }
+.find { margin: 14px 0 4px; }
+.find-card { margin: 0; padding: 10px 12px 8px; background: #FFFDF8; border-radius: 14px; border: .5px solid var(--hair); box-shadow: 0 8px 20px -12px rgba(58, 40, 29, .55); text-align: center; }
+.find-card img { display: block; height: 104px; width: auto; max-width: 140px; margin: 0 auto; object-fit: contain; filter: drop-shadow(0 4px 4px rgba(58, 40, 29, .3)); }
+.find-card figcaption { margin-top: 6px; font-family: var(--read); font-size: 15px; color: var(--walnut); }
+.slot { background: #FFFDF8; }
+.slot img { object-fit: contain; padding: 4px; }
