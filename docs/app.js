@@ -133,7 +133,121 @@
 
     document.title = 'Manna · ' + E.title;
     paintChecks();
+    renderNativity();
   }
+
+  /* ---------------------------------------------------------------- December: the Nativity tab (toddler story + set-up piece) */
+  /* A picture for each part of the story. Simple shapes, drawn here so the page needs no image files beyond the piece photos. */
+  function sceneSVG(kind, day) {
+    var glow = (0.35 + 0.65 * Math.min(day, 25) / 25).toFixed(2), sr = (5 + 7 * Math.min(day, 25) / 25).toFixed(1);
+    var skies = {
+      promise: ['#1D2645', '#3B3F6B'], nazareth: ['#F7D9A8', '#BFD7E6'], road: ['#F2A65A', '#F7D79B'],
+      town: ['#3A2E55', '#B07A6A'], fields: ['#141C36', '#2D3A63'], desert: ['#1B1638', '#4A3466'], stable: ['#141A33', '#2E2A4F']
+    };
+    var sky = skies[kind] || skies.promise, night = ['promise', 'fields', 'desert', 'stable', 'town'].indexOf(kind) > -1;
+    var stars = '';
+    if (night) for (var i = 0; i < 26; i++) {
+      var x = (i * 137) % 360, y = (i * 53) % 110 + 6, r = (i % 3 === 0) ? 1.4 : 0.8;
+      stars += '<circle cx="' + x + '" cy="' + y + '" r="' + r + '" fill="#FFF7E0" opacity="' + (0.5 + (i % 4) * 0.12) + '"/>';
+    }
+    var bigStar = function (cx, cy) {
+      return '<circle cx="' + cx + '" cy="' + cy + '" r="' + (sr * 4) + '" fill="url(#g)" opacity="' + glow + '"/>' +
+        '<path d="M' + cx + ' ' + (cy - sr * 1.9) + ' L' + (cx + sr * 0.5) + ' ' + (cy - sr * 0.5) + ' L' + (cx + sr * 1.9) + ' ' + cy + ' L' + (cx + sr * 0.5) + ' ' + (cy + sr * 0.5) + ' L' + cx + ' ' + (cy + sr * 1.9) + ' L' + (cx - sr * 0.5) + ' ' + (cy + sr * 0.5) + ' L' + (cx - sr * 1.9) + ' ' + cy + ' L' + (cx - sr * 0.5) + ' ' + (cy - sr * 0.5) + 'Z" fill="#FFE9A8"/>';
+    };
+    var house = function (x, y, w, h, lit) {
+      return '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" rx="2" fill="#D9B98F"/>' +
+        '<rect x="' + (x - 2) + '" y="' + (y - 4) + '" width="' + (w + 4) + '" height="5" rx="1.5" fill="#B8936A"/>' +
+        '<rect x="' + (x + w * 0.4) + '" y="' + (y + h * 0.45) + '" width="' + (w * 0.22) + '" height="' + (h * 0.55) + '" rx="2" fill="#7A5236"/>' +
+        '<rect x="' + (x + w * 0.12) + '" y="' + (y + h * 0.25) + '" width="' + (w * 0.18) + '" height="' + (h * 0.2) + '" rx="1" fill="' + (lit ? '#FFD27A' : '#8C6A4D') + '"/>';
+    };
+    var sheep = function (x, y) {
+      return '<g><ellipse cx="' + x + '" cy="' + y + '" rx="11" ry="7.5" fill="#F4EEE4"/><circle cx="' + (x + 10) + '" cy="' + (y - 3) + '" r="4.5" fill="#3B3029"/>' +
+        '<rect x="' + (x - 6) + '" y="' + (y + 5) + '" width="2" height="5" fill="#3B3029"/><rect x="' + (x + 4) + '" y="' + (y + 5) + '" width="2" height="5" fill="#3B3029"/></g>';
+    };
+    var fence = function (x, y, n) {
+      var f = '<rect x="' + x + '" y="' + (y + 4) + '" width="' + (n * 10) + '" height="2.5" fill="#2A211C"/><rect x="' + x + '" y="' + (y + 10) + '" width="' + (n * 10) + '" height="2.5" fill="#2A211C"/>';
+      for (var i = 0; i <= n; i++) f += '<rect x="' + (x + i * 10 - 1) + '" y="' + y + '" width="3" height="16" rx="1" fill="#2A211C"/>';
+      return f;
+    };
+    var palm = function (x, y) {
+      return '<path d="M' + x + ' ' + y + ' q 3 -30 0 -52" stroke="#6B4A2E" stroke-width="5" fill="none" stroke-linecap="round"/>' +
+        '<path d="M' + x + ' ' + (y - 52) + ' q -18 -6 -28 6 M' + x + ' ' + (y - 52) + ' q 18 -8 28 4 M' + x + ' ' + (y - 52) + ' q -8 -16 -22 -14 M' + x + ' ' + (y - 52) + ' q 10 -16 24 -12" stroke="#3E7A4A" stroke-width="5" fill="none" stroke-linecap="round"/>';
+    };
+    var body = '';
+    if (kind === 'promise') {
+      body = bigStar(270, 52) + '<path d="M0 170 Q 90 140 180 160 T 360 150 V220 H0Z" fill="#2A2A48"/>' +
+        '<path d="M0 190 Q 120 165 240 185 T 360 178 V220 H0Z" fill="#3A3355"/>' + house(110, 150, 26, 22, true) + house(140, 144, 30, 28, true) + house(176, 152, 24, 20, false) + palm(220, 186);
+    } else if (kind === 'nazareth') {
+      body = '<circle cx="290" cy="50" r="22" fill="#FFE29A"/><path d="M0 175 Q 120 150 240 168 T 360 160 V220 H0Z" fill="#B9C98A"/>' +
+        '<path d="M0 195 Q 150 175 360 190 V220 H0Z" fill="#9DB574"/>' + house(110, 112, 90, 70, false) + palm(250, 180) +
+        '<circle cx="60" cy="40" r="10" fill="#fff" opacity=".8"/><circle cx="74" cy="38" r="13" fill="#fff" opacity=".8"/><circle cx="88" cy="42" r="9" fill="#fff" opacity=".8"/>';
+    } else if (kind === 'road') {
+      body = '<circle cx="260" cy="120" r="34" fill="#FFE0A0" opacity=".9"/><path d="M0 150 Q 100 120 200 140 T 360 128 V220 H0Z" fill="#C98B5B"/>' +
+        '<path d="M0 175 Q 120 150 240 170 T 360 160 V220 H0Z" fill="#A9714A"/>' +
+        '<path d="M160 220 C 170 190 230 175 300 160" stroke="#E8C79A" stroke-width="16" fill="none" stroke-linecap="round"/>' + house(300, 134, 18, 14, true) + house(322, 130, 22, 18, true);
+    } else if (kind === 'town') {
+      body = bigStar(300, 40) + '<path d="M0 165 Q 180 140 360 160 V220 H0Z" fill="#4A3A4E"/>' + house(40, 120, 50, 50, true) + house(100, 108, 60, 62, true) +
+        house(172, 124, 46, 46, true) + house(230, 112, 56, 58, false) + house(296, 126, 44, 44, true) +
+        '<ellipse cx="190" cy="196" rx="26" ry="8" fill="#6E6158"/><ellipse cx="190" cy="192" rx="18" ry="5" fill="#5BA3D0"/>';
+    } else if (kind === 'fields') {
+      body = '<circle cx="70" cy="45" r="16" fill="#F3EED8"/><circle cx="76" cy="41" r="14" fill="' + sky[0] + '"/>' + bigStar(280, 46) +
+        '<path d="M0 150 Q 100 125 200 145 T 360 135 V220 H0Z" fill="#203A2E"/><path d="M0 178 Q 140 158 360 175 V220 H0Z" fill="#2B4B38"/>' +
+        fence(20, 168, 9) + fence(240, 170, 9) + sheep(140, 186) + sheep(176, 192) + sheep(212, 184) + sheep(110, 198);
+    } else if (kind === 'desert') {
+      body = bigStar(250, 50) + '<path d="M250 70 L 180 220 L 320 220 Z" fill="#FFE9A8" opacity=".08"/>' +
+        '<path d="M0 165 Q 90 130 180 160 T 360 150 V220 H0Z" fill="#8C6A3E"/><path d="M0 190 Q 140 160 360 185 V220 H0Z" fill="#B08650"/>' +
+        '<path d="M60 160 q 8 -18 22 -10 q 6 -16 18 -2 l 6 -10 q 4 8 0 16 l -2 22 h -4 l 0 -14 h -26 l -2 14 h -4 z" fill="#3A2A1E"/>';
+    } else {
+      body = bigStar(180, 34) + '<path d="M180 52 L 150 120 L 210 120 Z" fill="#FFE9A8" opacity=".12"/>' +
+        '<path d="M0 175 Q 180 150 360 172 V220 H0Z" fill="#26304A"/>' +
+        '<path d="M120 190 V 125 L 180 92 L 240 125 V 190 Z" fill="#6B4A33"/><path d="M110 128 L 180 86 L 250 128" stroke="#8A6242" stroke-width="8" fill="none" stroke-linecap="round"/>' +
+        '<path d="M150 190 V 145 a 30 30 0 0 1 60 0 V 190 Z" fill="#FFCF7A"/><ellipse cx="180" cy="186" rx="20" ry="6" fill="#B9874E"/>' + palm(268, 192);
+    }
+    return '<svg class="scene" viewBox="0 0 360 220" role="img" aria-label="Story picture"><defs>' +
+      '<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="' + sky[0] + '"/><stop offset="1" stop-color="' + sky[1] + '"/></linearGradient>' +
+      '<radialGradient id="g"><stop offset="0" stop-color="#FFE9A8" stop-opacity=".9"/><stop offset="1" stop-color="#FFE9A8" stop-opacity="0"/></radialGradient>' +
+      '</defs><rect width="360" height="220" fill="url(#s)"/>' + stars + body + '</svg>';
+  }
+
+  function renderNativity() {
+    var N = E.nativity, pill = document.querySelector('.pill[data-p="n"]');
+    if (!N) { pill.hidden = true; showPanel('0'); return; }
+    pill.hidden = false;
+    var info = N.pieces_info, key = 'manna-nativity-' + E.date;
+    var all = Object.keys(info);
+    var today = N.pieces || [];
+    var photo = function (id, cls) { return '<img class="' + (cls || 'pc') + '" src="nativity/pieces/' + id + '.jpg" alt="' + esc(info[id].name) + '" loading="lazy">'; };
+    var findHTML = today.length
+      ? '<div class="find">' + today.map(function (id) { return '<figure class="polaroid">' + photo(id, 'pc-big') + '<figcaption>' + esc(info[id].name) + '</figcaption></figure>'; }).join('') +
+        '<p class="find-t">Find ' + today.map(function (id) { return esc(info[id].find); }).join(', and ') + '!</p></div>'
+      : '<div class="find"><p class="find-t">No new piece today. Let\'s look at our whole scene!</p></div>';
+    var done = !!store.get(key, false);
+    var placed = N.placed_before.concat(done ? today : []);
+    var shelf = all.map(function (id) {
+      var on = placed.indexOf(id) > -1, isToday = today.indexOf(id) > -1;
+      return '<div class="slot' + (on ? ' on' : '') + (isToday ? ' today' : '') + '">' + (on || isToday ? photo(id) : '<span>?</span>') + '</div>';
+    }).join('');
+    $('pn').innerHTML =
+      '<div class="kid">' +
+        '<div class="kid-head"><span class="kid-day">Day ' + N.day + ' of ' + N.total + '</span><h2>' + esc(N.title) + '</h2></div>' +
+        '<div class="scene-wrap">' + sceneSVG(N.scene, N.day) + '</div>' +
+        findHTML +
+        '<div class="story">' + N.story.map(function (l) { return '<p>' + esc(l) + '</p>'; }).join('') +
+          '<button class="ref kid-ref" type="button" data-ref="' + esc(N.kid_ref) + '">From ' + esc(N.kid_ref.replace('-', '–')) + '</button></div>' +
+        '<div class="do"><span class="do-l">Let\'s do it!</span><p>' + esc(N.do) + '</p></div>' +
+        (today.length ? '<button class="placed' + (done ? ' yes' : '') + '" type="button" id="placed">' + (done ? 'We put it out!' : 'We put it out') + '</button>' : '') +
+        '<div class="shelf-h"><span>Our nativity</span><b>' + placed.length + ' of ' + all.length + ' pieces out</b></div>' +
+        '<div class="shelf">' + shelf + '</div>' +
+      '</div>';
+    var btn = $('placed');
+    if (btn) btn.addEventListener('click', function () {
+      store.set(key, !store.get(key, false));
+      renderNativity();
+      if (store.get(key, false)) { var b = $('placed'); b.classList.add('pop'); }
+    });
+    if (!renderNativity.opened) { renderNativity.opened = true; showPanel('n'); }
+  }
+
 
   /* steps checklist, remembered per day on this phone */
   function stepsKey() { return 'manna-steps-' + (E.date || ''); }
@@ -156,27 +270,31 @@
   });
 
   /* section pills + swipe */
-  var pills = document.querySelectorAll('.pill'), panels = document.querySelectorAll('.panel'), curP = 0;
-  function showPanel(i) {
-    i = Math.max(0, Math.min(panels.length - 1, i)); curP = i;
-    pills.forEach(function (p, k) { p.setAttribute('aria-selected', k === i); });
-    panels.forEach(function (p, k) { p.hidden = k !== i; });
-    var pill = pills[i]; if (pill && pill.scrollIntoView) pill.scrollIntoView({ block: 'nearest', inline: 'center' });
+  var pills = document.querySelectorAll('.pill'), panels = document.querySelectorAll('.panel'), curP = '0';
+  function order() { var o = []; pills.forEach(function (p) { if (!p.hidden) o.push(p.dataset.p); }); return o; }
+  function showPanel(id) {
+    id = String(id); curP = id;
+    pills.forEach(function (p) { p.setAttribute('aria-selected', p.dataset.p === id); });
+    panels.forEach(function (p) { p.hidden = p.dataset.panel !== id; });
+    var pill = document.querySelector('.pill[data-p="' + id + '"]'); if (pill && pill.scrollIntoView) pill.scrollIntoView({ block: 'nearest', inline: 'center' });
     screens.today.scrollTop = 0;
     syncNav(screens.today);
   }
-  pills.forEach(function (p) { p.addEventListener('click', function () { showPanel(+p.dataset.p); }); });
+  pills.forEach(function (p) { p.addEventListener('click', function () { showPanel(p.dataset.p); }); });
   var sx = 0, sy = 0;
   $('panels').addEventListener('touchstart', function (e) { sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, { passive: true });
   $('panels').addEventListener('touchend', function (e) {
     var dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
-    if (Math.abs(dx) > 70 && Math.abs(dx) > Math.abs(dy) * 1.6) showPanel(curP + (dx < 0 ? 1 : -1));
+    if (Math.abs(dx) > 70 && Math.abs(dx) > Math.abs(dy) * 1.6) {
+      var o = order(), i = o.indexOf(curP) + (dx < 0 ? 1 : -1);
+      if (i >= 0 && i < o.length) showPanel(o[i]);
+    }
   }, { passive: true });
 
   /* delegated: section jumps and scripture links anywhere on Today */
   document.addEventListener('click', function (e) {
     var g = e.target.closest('[data-go]');
-    if (g) { showPanel(+g.dataset.go); return; }
+    if (g) { showPanel(g.dataset.go); return; }
     var r = e.target.closest('[data-ref]');
     if (r && !screens.today.hidden) { var ref = parseRef(r.dataset.ref); if (ref) openRef(ref, 'Today'); }
   });
@@ -386,8 +504,9 @@
   renderBooks();
   paintContinue();
   (function start() {
-    var want = showDate();
-    if (E.date && E.date > want && window.fetch) {
+    var forced = /[?&]date=(\d{4}-\d{2}-\d{2})/.exec(location.search);  /* preview a day: ?date=YYYY-MM-DD */
+    var want = forced ? forced[1] : showDate();
+    if (E.date && (forced ? E.date !== want : E.date > want) && window.fetch) {
       /* the page already carries tomorrow's reading; until 6 AM, show today's */
       fetch('editions/' + want + '.json', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; })
         .then(function (j) { if (j && j.date) E = j; renderToday(); }, function () { renderToday(); });

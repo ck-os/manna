@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap">
-<link rel="stylesheet" href="app.css?v=8">
+<link rel="stylesheet" href="app.css?v=9">
 <title>{{TITLE}}</title>
 </head>
 <body>
@@ -45,6 +45,7 @@
     </div>
     <div class="pills" role="tablist" aria-label="Today's sections">
       <div class="pills-in">
+        <button type="button" role="tab" class="pill pill-kid" data-p="n" aria-selected="false" hidden>Nativity</button>
         <button type="button" role="tab" class="pill" data-p="0" aria-selected="true">Summary</button>
         <button type="button" role="tab" class="pill" data-p="1" aria-selected="false">Read</button>
         <button type="button" role="tab" class="pill" data-p="2" aria-selected="false">Understand</button>
@@ -53,6 +54,7 @@
       </div>
     </div>
     <div class="wrap" id="panels">
+      <div class="panel" data-panel="n" role="tabpanel" aria-label="Nativity" id="pn" hidden></div>
       <div class="panel" data-panel="0" role="tabpanel" aria-label="Summary" id="p0"></div>
       <div class="panel" data-panel="1" role="tabpanel" aria-label="Read" id="p1" hidden></div>
       <div class="panel" data-panel="2" role="tabpanel" aria-label="Understand" id="p2" hidden></div>
@@ -152,6 +154,6 @@
   </nav>
 </div>
 <script type="application/json" id="edition">/*EDITION_JSON*/{}</script>
-<script src="app.js?v=8"></script>
+<script src="app.js?v=9"></script>
 </body>
 </html>

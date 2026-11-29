@@ -116,6 +116,14 @@ def write_with_claude(ctx: dict, day: planner.Day, recent: list[dict]) -> Conten
     if day.kind == "track":
         where = (f"Reading track: {day.track_name} ({'weekdays' if day.track == 'story' else 'weekends'}), "
                  f"currently in {day.label}, day {day.series_day} of this section.")
+    elif day.kind == "advent":
+        adv = planner.advent_day(day.date)
+        pieces = ", ".join(planner.ADVENT["pieces"][p]["name"] for p in adv["pieces"]) or "no new piece"
+        where = (f"December is \"{day.label}\": 25 days walking through the birth of Jesus and the promises behind it. "
+                 f"This is day {day.series_day} of 25. Each day the family also sets out one piece of a nativity scene with their "
+                 f"3-year-old, with a separate toddler story (today: \"{adv['title']}\", piece: {pieces}). You write only the adults' "
+                 f"edition on today's passage. Keep the thread of the Christmas story running from day to day, and let parenting "
+                 f"and family life come up more often this month where it fits.")
     else:
         where = f"Today is a special day in the church year: {day.label}. It interrupts the regular reading for one day."
 
@@ -339,6 +347,14 @@ def build(d: date, args) -> bool:
 
     edition = assemble(d, ctx, day, content, source)
     edition["tomorrow"] = planner.preview(d + timedelta(days=1), [edition])
+    adv = planner.advent_day(d)
+    if adv:
+        edition["nativity"] = {
+            **adv,
+            "total": len(planner.ADVENT["days"]),
+            "pieces_info": planner.ADVENT["pieces"],
+            "placed_before": [p for x in planner.ADVENT["days"] if x["day"] < adv["day"] for p in x["pieces"]],
+        }
     out.write_text(json.dumps(edition, ensure_ascii=False, indent=1), encoding="utf-8")
     newest = sorted(EDITIONS.glob("*.json"))[-1]
     render_page(json.loads(newest.read_text(encoding="utf-8")))

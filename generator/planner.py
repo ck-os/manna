@@ -17,6 +17,14 @@ import church_calendar
 ROOT = Path(__file__).resolve().parent.parent
 PLAN = json.loads((ROOT / "generator" / "plan.json").read_text(encoding="utf-8"))
 EDITIONS = ROOT / "docs" / "editions"
+# December 1-25: the Christmas story, with a toddler nativity piece each day (docs/nativity/advent.json)
+ADVENT = json.loads((ROOT / "docs" / "nativity" / "advent.json").read_text(encoding="utf-8"))
+
+
+def advent_day(d: date) -> dict | None:
+    if d.month == 12 and 1 <= d.day <= len(ADVENT["days"]):
+        return ADVENT["days"][d.day - 1]
+    return None
 
 SHORT_ENOUGH = 22   # at or under this many verses left in a chapter: read them all
 WINDOW = 45         # most verses offered to Claude to choose a stopping point from
@@ -101,6 +109,10 @@ def plan_day(d: date, extra: list[dict] | None = None) -> Day:
         if e["date"] == d.isoformat():
             n = sum(1 for x in PLAN["legacy"] if x["series"] == e["series"] and x["date"] <= e["date"])
             return Day(d, "legacy", None, e["series"], e["series"], n, bible.parse_ref(e["ref"]))
+
+    adv = advent_day(d)
+    if adv:
+        return Day(d, "advent", None, ADVENT["title"], ADVENT["title"], adv["day"], bible.parse_ref(adv["ref"]))
 
     special = _special_dates(d.year).get(d)
     if special:
