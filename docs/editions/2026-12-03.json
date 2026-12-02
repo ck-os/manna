@@ -1,0 +1,319 @@
+{
+ "date": "2026-12-03",
+ "weekday_line": "Thursday, December 3",
+ "series": "The Christmas Story",
+ "series_day": 3,
+ "kind": "advent",
+ "track": null,
+ "track_name": "The Christmas Story",
+ "segment": -1,
+ "pos": {
+  "b": 41,
+  "c": 1,
+  "v_end": 38
+ },
+ "life_area": "walking with god",
+ "church_season": "Advent",
+ "natural_season": "autumn",
+ "chips": [
+  {
+   "label": "Christmas Eve",
+   "when": "in 21 days",
+   "days": 21
+  },
+  {
+   "label": "Christmas",
+   "when": "in 22 days",
+   "days": 22
+  },
+  {
+   "label": "New Year's Eve",
+   "when": "in 28 days",
+   "days": 28
+  }
+ ],
+ "ref": "Luke 1:26-38",
+ "ref_display": "Luke 1:26–38",
+ "verses": [
+  [
+   26,
+   "In the sixth month, God sent the angel Gabriel to a town in Galilee called Nazareth,"
+  ],
+  [
+   27,
+   "to a virgin pledged in marriage to a man named Joseph, who was of the house of David. And the virgin’s name was Mary."
+  ],
+  [
+   28,
+   "The angel appeared to her and said, “Greetings, you who are highly favored! The Lord is with you.”"
+  ],
+  [
+   29,
+   "Mary was greatly troubled at his words and wondered what kind of greeting this might be."
+  ],
+  [
+   30,
+   "So the angel told her, “Do not be afraid, Mary, for you have found favor with God."
+  ],
+  [
+   31,
+   "Behold, you will conceive and give birth to a son, and you are to give Him the name Jesus."
+  ],
+  [
+   32,
+   "He will be great and will be called the Son of the Most High. The Lord God will give Him the throne of His father David,"
+  ],
+  [
+   33,
+   "and He will reign over the house of Jacob forever. His kingdom will never end!”"
+  ],
+  [
+   34,
+   "“How can this be,” Mary asked the angel, “since I am a virgin?”"
+  ],
+  [
+   35,
+   "The angel replied, “The Holy Spirit will come upon you, and the power of the Most High will overshadow you. So the Holy One to be born will be called the Son of God."
+  ],
+  [
+   36,
+   "Look, even Elizabeth your relative has conceived a son in her old age, and she who was called barren is in her sixth month."
+  ],
+  [
+   37,
+   "For no word from God will ever fail.”"
+  ],
+  [
+   38,
+   "“I am the Lord’s servant,” Mary answered. “May it happen to me according to your word.” Then the angel left her."
+  ]
+ ],
+ "title": "According to Your Word",
+ "season_line": "Six months after Gabriel startled old Zechariah in the temple, God sends him again, this time to a young engaged woman in a small hill town.",
+ "big_idea": "God's favor doesn't promise an easy road. It promises His presence and His word, and invites our willing yes.",
+ "frame": "Mary was favored, and her life immediately got harder: questions, whispers, a fragile engagement. Walking with God is rarely about getting the plan explained first. It is about trusting the One who speaks and saying yes before we can see how it all works out. Mary's quiet answer is the same posture her Son would take in the garden years later, when He chose His Father's will over His own ({{Luke 22:42|Luke 22:42}}). Carry that today into the ordinary places where God is nudging you. You don't need to understand everything. You need to trust that His word won't fail and that He is with you in it.",
+ "carry": {
+  "ref": "Luke 1:37-38",
+  "display": "Luke 1:37–38",
+  "text": "For no word from God will ever fail.” “I am the Lord’s servant,” Mary answered. “May it happen to me according to your word.” Then the angel left her."
+ },
+ "glance": [
+  {
+   "verses": "26-29",
+   "head": "An Unexpected Greeting",
+   "line": "God sends Gabriel to Mary in Nazareth, and his greeting leaves her deeply troubled."
+  },
+  {
+   "verses": "30-33",
+   "head": "A Son Named Jesus",
+   "line": "Mary will bear a son who will sit on David's throne and reign forever."
+  },
+  {
+   "verses": "34-37",
+   "head": "How Can This Be?",
+   "line": "The Holy Spirit will do it, and Elizabeth's pregnancy shows that no word from God fails."
+  },
+  {
+   "verses": "38",
+   "head": "Mary's Yes",
+   "line": "Mary gives herself to God as His servant and accepts His word."
+  }
+ ],
+ "understand": [
+  "\"The sixth month\" means six months into Elizabeth's pregnancy. Just before this, Gabriel told the elderly priest Zechariah that his barren wife would bear a son, John, and Zechariah asked for proof and was struck silent ({{Luke 1:5-25|Luke 1:5–25}}). Now the same angel goes from the temple in Jerusalem to a nobody town in Galilee. Like Bethlehem in Micah, Nazareth was small and easy to overlook ({{John 1:46|John 1:46}}).",
+  "Mary was \"pledged in marriage,\" a binding betrothal that could only be broken by divorce. A pregnancy before the wedding could cost her Joseph, her reputation, and much more ({{Matthew 1:18-19|Matthew 1:18–19}}). So her yes was not sentimental. It was costly. Notice the difference from Zechariah too: he asked how he could be sure; Mary asks only how it will happen. She believes and simply wonders about the method.",
+  "Gabriel's promise gathers up centuries of hope. God had promised David a son whose throne would last forever ({{2 Samuel 7:12-16|2 Samuel 7:12–16}}), the same Child we read about in Isaiah, whose kingdom would have no end ({{Isaiah 9:7|Isaiah 9:7}}). The word \"overshadow\" echoes the cloud of God's glory that filled the tabernacle ({{Exodus 40:34-35|Exodus 40:34–35}}). God's own presence would come to rest on this young woman.",
+  "Verse 37 recalls God's question to Sarah, who laughed at the idea of a baby in old age ({{Genesis 18:14|Genesis 18:14}}). Elizabeth is living proof. Mary's response, \"I am the Lord's servant,\" is the heart of the passage: not a full understanding, but a willing trust."
+ ],
+ "word": {
+  "term": "kecharitōmenē",
+  "english": "you who are highly favored",
+  "gloss": "From the Greek word for grace (charis), it means one who has been graced or shown kindness. Mary's favor is a gift God gives, not a reward she earned."
+ },
+ "glow": [
+  "The Lord is with you.",
+  "For no word from God will ever fail.",
+  "May it happen to me according to your word.",
+  "you who are highly favored"
+ ],
+ "steps": {
+  "god": {
+   "short": "Pray Mary's words over one thing you've been holding back from God.",
+   "full": "Name one area where you've been waiting for answers before trusting God, maybe a decision, a habit, or a hope. Pray Mary's words over it: \"May it happen to me according to your word.\"",
+   "why": "Jesus prayed this same kind of surrender in the garden: {{Luke 22:42|Luke 22:42}}."
+  },
+  "together": {
+   "short": "Before you part, say to each other: \"The Lord is with you.\"",
+   "full": "Before you head into the day, look at each other and say Gabriel's words: \"The Lord is with you.\" That's all. Let it be a blessing, not a pep talk.",
+   "why": ""
+  },
+  "others": {
+   "short": "Text a friend facing unplanned news that God hasn't left them.",
+   "full": "Think of someone dealing with news they didn't plan for, like a diagnosis, a job change, or a hard surprise. Send a short note today telling them you're praying and that God is with them in it.",
+   "why": "Elizabeth's story reminded Mary that God was already at work: {{Luke 1:36-37|Luke 1:36–37}}."
+  }
+ },
+ "tonight": "Where do you sense God asking for our yes right now, and what makes it hard to say?",
+ "more": [
+  {
+   "ref": "Luke 1:39-56",
+   "display": "Luke 1:39–56",
+   "line": "Mary visits Elizabeth and sings her praise."
+  },
+  {
+   "ref": "Matthew 1:18-25",
+   "display": "Matthew 1:18–25",
+   "line": "Joseph's side of the story and his own yes."
+  },
+  {
+   "ref": "Genesis 18:9-14",
+   "display": "Genesis 18:9–14",
+   "line": "Sarah laughs, and God asks if anything is too hard for Him."
+  }
+ ],
+ "tomorrow": {
+  "ref": "Matthew 1:18-25",
+  "display": "The Christmas Story: Matthew 1:18–25"
+ },
+ "generated_by": "claude-opus-5-5",
+ "built_at": "2026-12-02T13:16:46-05:00",
+ "nativity": {
+  "day": 3,
+  "ref": "Luke 1:26-38",
+  "pieces": [
+   "mary"
+  ],
+  "scene": "nazareth",
+  "kid_ref": "Luke 1:30-31",
+  "title": "Hello, Mary!",
+  "story": [
+   "This is Mary.",
+   "One day an angel named Gabriel came to visit her.",
+   "The angel told her not to be afraid, because God loved her very much.",
+   "Then he said Mary would have a baby boy, and His name would be Jesus!",
+   "Mary was so surprised."
+  ],
+  "do": "Make a surprised face like Mary! Now wave and say: Hello, Mary!",
+  "cast": [
+   [
+    "mary",
+    62,
+    6,
+    46
+   ],
+   [
+    "angel1",
+    30,
+    42,
+    34
+   ]
+  ],
+  "total": 25,
+  "pieces_info": {
+   "stable": {
+    "name": "the stable",
+    "find": "the stable with the star on top"
+   },
+   "angel1": {
+    "name": "the angel in purple",
+    "find": "the angel in the purple dress"
+   },
+   "mary": {
+    "name": "Mary",
+    "find": "Mary, with her green head covering"
+   },
+   "joseph": {
+    "name": "Joseph",
+    "find": "Joseph, with his white head wrap"
+   },
+   "sack": {
+    "name": "the sack",
+    "find": "the little brown sack"
+   },
+   "donkey": {
+    "name": "the donkey",
+    "find": "the brown donkey"
+   },
+   "well": {
+    "name": "the well",
+    "find": "the stone well with blue water"
+   },
+   "crank": {
+    "name": "the well handle",
+    "find": "the wooden handle with the rope"
+   },
+   "bucket": {
+    "name": "the bucket",
+    "find": "the little bucket of water"
+   },
+   "manger": {
+    "name": "the manger",
+    "find": "the wooden manger box"
+   },
+   "hay": {
+    "name": "the hay",
+    "find": "the bale of hay"
+   },
+   "fence1": {
+    "name": "a fence",
+    "find": "a black fence"
+   },
+   "fence2": {
+    "name": "the other fence",
+    "find": "the other black fence"
+   },
+   "sheep": {
+    "name": "the sheep",
+    "find": "the fluffy sheep"
+   },
+   "shepherd": {
+    "name": "the shepherd",
+    "find": "the shepherd holding a lamb"
+   },
+   "lamb": {
+    "name": "the little lamb",
+    "find": "the little lamb lying down"
+   },
+   "ram": {
+    "name": "the big sheep",
+    "find": "the big sheep with curly horns"
+   },
+   "angel2": {
+    "name": "the angel in blue",
+    "find": "the angel in the blue dress"
+   },
+   "camel": {
+    "name": "the camel",
+    "find": "the camel"
+   },
+   "king1": {
+    "name": "the first wise man",
+    "find": "the wise man with the shiny crown"
+   },
+   "king2": {
+    "name": "the second wise man",
+    "find": "the wise man with the gold hat"
+   },
+   "king3": {
+    "name": "the third wise man",
+    "find": "the wise man in green"
+   },
+   "gift1": {
+    "name": "the treasure chest",
+    "find": "the treasure chest with gold trim"
+   },
+   "baby": {
+    "name": "baby Jesus",
+    "find": "baby Jesus"
+   },
+   "gift2": {
+    "name": "the gift box",
+    "find": "the shiny silver gift box"
+   }
+  },
+  "placed_before": [
+   "stable",
+   "angel1"
+  ]
+ }
+}
