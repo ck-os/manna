@@ -489,7 +489,14 @@
   function checkFresh() {
     if (!window.fetch) return;
     fetch('latest.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
-      var cur = HOME || E; if (j && j.date && cur.date && cur.date < showDate() && j.date > cur.date) location.replace(location.pathname + '?d=' + showDate());
+      var cur = HOME || E;
+      var meta = document.querySelector('meta[name="manna-build"]'), mine = meta ? meta.content : '';
+      if (j && j.build && mine && j.build !== mine) {
+        /* the page was republished (a fix or update): reload once to pick it up */
+        var tried = null; try { tried = sessionStorage.getItem('manna-reload'); } catch (e) {}
+        if (tried !== j.build) { try { sessionStorage.setItem('manna-reload', j.build); } catch (e) {} location.replace(location.pathname + '?b=' + encodeURIComponent(j.build)); return; }
+      }
+      if (j && j.date && cur.date && cur.date < showDate() && j.date > cur.date) location.replace(location.pathname + '?d=' + showDate());
     }).catch(function () {});
   }
   document.addEventListener('visibilitychange', function () { if (!document.hidden) checkFresh(); });

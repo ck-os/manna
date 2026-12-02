@@ -288,8 +288,10 @@ def render_page(edition: dict) -> None:
     payload = json.dumps(edition, ensure_ascii=False).replace("</", "<\\/")
     page = page.replace("/*EDITION_JSON*/{}", payload)
     page = page.replace("{{TITLE}}", html.escape(f"Manna · {edition['title']}"))
+    build = datetime.now(TZ).isoformat(timespec="seconds")  # lets an open home-screen app notice any republish
+    page = page.replace("{{BUILD}}", build)
     (DOCS / "index.html").write_text(page, encoding="utf-8")
-    (DOCS / "latest.json").write_text(json.dumps({"date": edition["date"], "title": edition["title"]}), encoding="utf-8")
+    (DOCS / "latest.json").write_text(json.dumps({"date": edition["date"], "title": edition["title"], "build": build}), encoding="utf-8")
 
 
 def main() -> None:
