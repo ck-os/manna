@@ -475,6 +475,10 @@
   });
 
   /* ---------------------------------------------------------------- freshness: a home-screen app can stay open for days */
+  /* tap the coffee cup to refresh: fetches the newest page past any cache */
+  var cupBtn = $('cup-refresh');
+  if (cupBtn) cupBtn.addEventListener('click', function () { cupBtn.classList.add('spin'); location.replace(location.pathname + '?r=' + Date.now()); });
+
   /* The reading for a day goes up the evening before; it shows from 6:00 AM Eastern. */
   function showDate() {
     var p = {};
