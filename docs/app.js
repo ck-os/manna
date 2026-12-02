@@ -88,13 +88,19 @@
   }
   function next(i, label) { return '<button class="next" type="button" data-go="' + i + '">' + label + ' <span aria-hidden="true">›</span></button>'; }
 
+  var HOME = null;  /* the edition for today; E may be an earlier day the family tapped back to */
+  function backBar() {
+    return HOME && E.date !== HOME.date
+      ? '<button type="button" class="back-today" data-home="1"><span aria-hidden="true">‹</span> Back to today</button>' : '';
+  }
   function renderToday() {
+    if (!HOME && E.date) HOME = E;
     if (!E.date) { $('p0').innerHTML = '<div class="missing">Today\'s reading is on its way. Pull down or reopen Manna in a little while.</div>'; return; }
     $('t-date').textContent = E.weekday_line;
     var chips = (E.chips || []).map(function (c) { return '<span class="chip">' + esc(c.label) + ' <b>' + esc(c.when) + '</b></span>'; }).join('');
     var seriesLine = esc(E.series) + (E.series_day > 1 ? ' · Day ' + E.series_day : '');
 
-    $('p0').innerHTML =
+    $('p0').innerHTML = backBar() +
       '<div class="group hero">' +
         '<div class="sec-h" style="padding:0 0 10px"><span>' + seriesLine + '</span></div>' +
         '<h2>' + esc(E.title) + '</h2>' +
@@ -231,10 +237,11 @@
     var placed = N.placed_before.concat(done ? today : []);
     var shelf = all.map(function (id) {
       var on = placed.indexOf(id) > -1, isToday = today.indexOf(id) > -1;
-      return '<div class="slot' + (on ? ' on' : '') + (isToday ? ' today' : '') + '">' + (on || isToday ? photo(id) : '<span>?</span>') + '</div>';
+      if (!(on || isToday)) return '<div class="slot"><span>?</span></div>';
+      return '<button type="button" class="slot' + (on ? ' on' : '') + (isToday ? ' today' : '') + '" data-piece="' + id + '" aria-label="Go to the day for ' + esc(info[id].name) + '">' + photo(id) + '</button>';
     }).join('');
     $('pn').innerHTML =
-      '<div class="kid">' +
+      '<div class="kid">' + backBar() +
         '<div class="kid-head"><span class="kid-day">Day ' + N.day + ' of ' + N.total + '</span><h2>' + esc(N.title) + '</h2></div>' +
         '<div class="scene-wrap">' + sceneSVG(N.scene, N.day, cast.map(function (c) { return c[0]; })) + figs + '</div>' +
         findHTML +
@@ -254,6 +261,32 @@
     if (!renderNativity.opened) { renderNativity.opened = true; showPanel('n'); }
   }
 
+
+  /* tap a piece on the shelf to go back to the day it was set out */
+  var adventMap = null;
+  function pieceDays() {
+    if (adventMap) return Promise.resolve(adventMap);
+    return fetch('nativity/advent.json').then(function (r) { return r.json(); }).then(function (a) {
+      adventMap = {}; a.days.forEach(function (d) { d.pieces.forEach(function (p) { adventMap[p] = d.day; }); });
+      return adventMap;
+    });
+  }
+  function openEdition(ed) {
+    E = ed; renderToday(); showPanel('n');
+  }
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('[data-home]')) { if (HOME) openEdition(HOME); return; }
+    var slot = e.target.closest('.slot[data-piece]');
+    if (!slot || !window.fetch) return;
+    pieceDays().then(function (m) {
+      var day = m[slot.dataset.piece]; if (!day) return;
+      var date = (HOME || E).date.slice(0, 8) + (day < 10 ? '0' : '') + day;
+      if (date === E.date) { screens.today.scrollTop = 0; return; }
+      if (HOME && date === HOME.date) { openEdition(HOME); return; }
+      fetch('editions/' + date + '.json', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (j) { if (j && j.date) openEdition(j); });
+    }).catch(function () {});
+  });
 
   /* steps checklist, remembered per day on this phone */
   function stepsKey() { return 'manna-steps-' + (E.date || ''); }
@@ -456,7 +489,7 @@
   function checkFresh() {
     if (!window.fetch) return;
     fetch('latest.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
-      if (j && j.date && E.date && E.date < showDate() && j.date > E.date) location.replace(location.pathname + '?d=' + showDate());
+      var cur = HOME || E; if (j && j.date && cur.date && cur.date < showDate() && j.date > cur.date) location.replace(location.pathname + '?d=' + showDate());
     }).catch(function () {});
   }
   document.addEventListener('visibilitychange', function () { if (!document.hidden) checkFresh(); });

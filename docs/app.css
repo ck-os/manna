@@ -306,3 +306,9 @@ body { overscroll-behavior: none; }
 .find-card figcaption { margin-top: 6px; font-family: var(--read); font-size: 15px; color: var(--walnut); }
 .slot { background: #FFFDF8; }
 .slot img { object-fit: contain; padding: 4px; }
+
+/* ---------- Nativity: tap a piece to revisit its day ---------- */
+button.slot { padding: 0; cursor: pointer; font: inherit; }
+button.slot:active { transform: scale(.94); }
+.back-today { display: inline-flex; align-items: center; gap: 6px; margin: 2px 0 12px; min-height: 40px; padding: 0 14px; border-radius: 999px; background: var(--walnut); color: #FBF2E6; font-size: 15px; font-weight: 600; }
+.back-today span { font-size: 20px; line-height: 1; color: #F2C27A; }
