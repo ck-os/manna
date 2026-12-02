@@ -227,7 +227,7 @@
     var figs = cast.map(function (c, i) {
       var isNew = today.indexOf(c[0]) > -1, sky = c[2] > 30;
       return '<img class="fig' + (isNew ? ' new' : '') + (sky ? ' sky' : '') + '" src="nativity/cut/' + c[0] + '.png" alt="' + esc(info[c[0]].name) + '" ' +
-        'style="left:' + c[1] + '%;bottom:' + c[2] + '%;height:' + c[3] + '%;z-index:' + (sky ? 50 : 40 - Math.round(c[2]) + i) + ';animation-delay:' + (isNew ? 0.35 : 0.05 * i) + 's">';
+        'style="left:' + c[1] + '%;bottom:' + c[2] + '%;height:' + c[3] + '%;z-index:' + (c[4] != null ? c[4] : sky ? 50 : 40 - Math.round(c[2]) + i) + ';animation-delay:' + (isNew ? 0.35 : 0.05 * i) + 's">';
     }).join('');
     var findHTML = today.length
       ? '<div class="find">' + today.map(function (id) { return '<figure class="find-card"><img src="nativity/cut/' + id + '.png" alt=""><figcaption>' + esc(info[id].name) + '</figcaption></figure>'; }).join('') +

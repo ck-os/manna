@@ -139,8 +139,8 @@
   }
  ],
  "tomorrow": {
-  "ref": "Luke 1:26-33",
-  "display": "The Christmas Story: Luke 1:26–33"
+  "ref": "Luke 1:26-38",
+  "display": "The Christmas Story: Luke 1:26–38"
  },
  "generated_by": "claude-opus-5-5",
  "built_at": "2026-12-01T13:06:46-05:00",
@@ -148,53 +148,52 @@
   "day": 2,
   "ref": "Isaiah 9:2-7",
   "pieces": [
-   "palm"
+   "angel1"
   ],
   "scene": "promise",
   "kid_ref": "Isaiah 9:6",
   "title": "A Promise of Light",
   "story": [
-   "In Bethlehem it was warm, and tall palm trees grew.",
-   "God promised His people He would send a special baby.",
-   "This baby would bring light to the whole world, even when it's dark!",
-   "God always keeps His promises."
+   "God promised to send a special baby who would bring light to the whole world.",
+   "God has helpers called angels. This angel is one of God's messengers!",
+   "Angels bring good news from God. Soon this angel will have very big news to tell!"
   ],
-  "do": "Wave your arms like a palm tree in the wind. Swish, swish!",
+  "do": "Flap your arms like angel wings! Fly the angel up high over the stable.",
   "cast": [
    [
     "stable",
-    56,
+    62,
     8,
-    64
+    66
    ],
    [
-    "palm",
-    84,
-    8,
-    50
+    "angel1",
+    28,
+    44,
+    36
    ]
   ],
   "total": 25,
   "pieces_info": {
    "stable": {
     "name": "the stable",
-    "find": "the little stable with the star on top"
+    "find": "the stable with the star on top"
    },
-   "palm": {
-    "name": "the palm tree",
-    "find": "the tall palm tree"
+   "angel1": {
+    "name": "the angel in purple",
+    "find": "the angel in the purple dress"
    },
    "mary": {
     "name": "Mary",
     "find": "Mary, with her green head covering"
    },
-   "singer1": {
-    "name": "Elizabeth (our friend in purple)",
-    "find": "the friend in the purple dress"
-   },
    "joseph": {
     "name": "Joseph",
     "find": "Joseph, with his white head wrap"
+   },
+   "sack": {
+    "name": "the sack",
+    "find": "the little brown sack"
    },
    "donkey": {
     "name": "the donkey",
@@ -202,7 +201,11 @@
    },
    "well": {
     "name": "the well",
-    "find": "the well with blue water"
+    "find": "the stone well with blue water"
+   },
+   "crank": {
+    "name": "the well handle",
+    "find": "the wooden handle with the rope"
    },
    "bucket": {
     "name": "the bucket",
@@ -212,17 +215,21 @@
     "name": "the manger",
     "find": "the wooden manger box"
    },
+   "hay": {
+    "name": "the hay",
+    "find": "the bale of hay"
+   },
    "fence1": {
     "name": "a fence",
     "find": "a black fence"
    },
-   "sheep": {
-    "name": "the sheep",
-    "find": "the fluffy sheep"
-   },
    "fence2": {
     "name": "the other fence",
     "find": "the other black fence"
+   },
+   "sheep": {
+    "name": "the sheep",
+    "find": "the fluffy sheep"
    },
    "shepherd": {
     "name": "the shepherd",
@@ -230,15 +237,15 @@
    },
    "lamb": {
     "name": "the little lamb",
-    "find": "the little lamb on the hay"
+    "find": "the little lamb lying down"
    },
    "ram": {
     "name": "the big sheep",
     "find": "the big sheep with curly horns"
    },
-   "singer2": {
-    "name": "the angel (our friend in blue)",
-    "find": "the friend in the blue dress"
+   "angel2": {
+    "name": "the angel in blue",
+    "find": "the angel in the blue dress"
    },
    "camel": {
     "name": "the camel",
@@ -254,15 +261,19 @@
    },
    "king3": {
     "name": "the third wise man",
-    "find": "the wise man with his treasure cart"
+    "find": "the wise man in green"
    },
-   "chest": {
+   "gift1": {
     "name": "the treasure chest",
-    "find": "the sparkly treasure chest"
+    "find": "the treasure chest with gold trim"
    },
    "baby": {
     "name": "baby Jesus",
     "find": "baby Jesus"
+   },
+   "gift2": {
+    "name": "the gift box",
+    "find": "the shiny silver gift box"
    }
   },
   "placed_before": [

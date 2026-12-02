@@ -4,23 +4,23 @@
  "pieces": {
   "stable": {
    "name": "the stable",
-   "find": "the little stable with the star on top"
+   "find": "the stable with the star on top"
   },
-  "palm": {
-   "name": "the palm tree",
-   "find": "the tall palm tree"
+  "angel1": {
+   "name": "the angel in purple",
+   "find": "the angel in the purple dress"
   },
   "mary": {
    "name": "Mary",
    "find": "Mary, with her green head covering"
   },
-  "singer1": {
-   "name": "Elizabeth (our friend in purple)",
-   "find": "the friend in the purple dress"
-  },
   "joseph": {
    "name": "Joseph",
    "find": "Joseph, with his white head wrap"
+  },
+  "sack": {
+   "name": "the sack",
+   "find": "the little brown sack"
   },
   "donkey": {
    "name": "the donkey",
@@ -28,7 +28,11 @@
   },
   "well": {
    "name": "the well",
-   "find": "the well with blue water"
+   "find": "the stone well with blue water"
+  },
+  "crank": {
+   "name": "the well handle",
+   "find": "the wooden handle with the rope"
   },
   "bucket": {
    "name": "the bucket",
@@ -38,17 +42,21 @@
    "name": "the manger",
    "find": "the wooden manger box"
   },
+  "hay": {
+   "name": "the hay",
+   "find": "the bale of hay"
+  },
   "fence1": {
    "name": "a fence",
    "find": "a black fence"
   },
-  "sheep": {
-   "name": "the sheep",
-   "find": "the fluffy sheep"
-  },
   "fence2": {
    "name": "the other fence",
    "find": "the other black fence"
+  },
+  "sheep": {
+   "name": "the sheep",
+   "find": "the fluffy sheep"
   },
   "shepherd": {
    "name": "the shepherd",
@@ -56,15 +64,15 @@
   },
   "lamb": {
    "name": "the little lamb",
-   "find": "the little lamb on the hay"
+   "find": "the little lamb lying down"
   },
   "ram": {
    "name": "the big sheep",
    "find": "the big sheep with curly horns"
   },
-  "singer2": {
-   "name": "the angel (our friend in blue)",
-   "find": "the friend in the blue dress"
+  "angel2": {
+   "name": "the angel in blue",
+   "find": "the angel in the blue dress"
   },
   "camel": {
    "name": "the camel",
@@ -80,15 +88,19 @@
   },
   "king3": {
    "name": "the third wise man",
-   "find": "the wise man with his treasure cart"
+   "find": "the wise man in green"
   },
-  "chest": {
+  "gift1": {
    "name": "the treasure chest",
-   "find": "the sparkly treasure chest"
+   "find": "the treasure chest with gold trim"
   },
   "baby": {
    "name": "baby Jesus",
    "find": "baby Jesus"
+  },
+  "gift2": {
+   "name": "the gift box",
+   "find": "the shiny silver gift box"
   }
  },
  "days": [
@@ -121,36 +133,35 @@
    "day": 2,
    "ref": "Isaiah 9:2-7",
    "pieces": [
-    "palm"
+    "angel1"
    ],
    "scene": "promise",
    "kid_ref": "Isaiah 9:6",
    "title": "A Promise of Light",
    "story": [
-    "In Bethlehem it was warm, and tall palm trees grew.",
-    "God promised His people He would send a special baby.",
-    "This baby would bring light to the whole world, even when it's dark!",
-    "God always keeps His promises."
+    "God promised to send a special baby who would bring light to the whole world.",
+    "God has helpers called angels. This angel is one of God's messengers!",
+    "Angels bring good news from God. Soon this angel will have very big news to tell!"
    ],
-   "do": "Wave your arms like a palm tree in the wind. Swish, swish!",
+   "do": "Flap your arms like angel wings! Fly the angel up high over the stable.",
    "cast": [
     [
      "stable",
-     56,
+     62,
      8,
-     64
+     66
     ],
     [
-     "palm",
-     84,
-     8,
-     50
+     "angel1",
+     28,
+     44,
+     36
     ]
    ]
   },
   {
    "day": 3,
-   "ref": "Luke 1:26-33",
+   "ref": "Luke 1:26-38",
    "pieces": [
     "mary"
    ],
@@ -168,45 +179,20 @@
    "cast": [
     [
      "mary",
-     64,
+     62,
      6,
      46
+    ],
+    [
+     "angel1",
+     30,
+     42,
+     34
     ]
    ]
   },
   {
    "day": 4,
-   "ref": "Luke 1:34-45",
-   "pieces": [
-    "singer1"
-   ],
-   "scene": "nazareth",
-   "kid_ref": "Luke 1:41-44",
-   "title": "Jumping for Joy",
-   "story": [
-    "Mary went to visit her cousin Elizabeth. Our friend in purple can be Elizabeth today!",
-    "Elizabeth was going to have a baby too.",
-    "When Mary said hello, Elizabeth's baby jumped for joy inside her tummy!",
-    "Everyone was so happy about Jesus."
-   ],
-   "do": "Can you jump for joy? Jump, jump, jump!",
-   "cast": [
-    [
-     "mary",
-     44,
-     6,
-     44
-    ],
-    [
-     "singer1",
-     64,
-     6,
-     46
-    ]
-   ]
-  },
-  {
-   "day": 5,
    "ref": "Matthew 1:18-25",
    "pieces": [
     "joseph"
@@ -230,9 +216,46 @@
     ],
     [
      "joseph",
-     58,
+     60,
      6,
      46
+    ],
+    [
+     "angel1",
+     84,
+     46,
+     28
+    ]
+   ]
+  },
+  {
+   "day": 5,
+   "ref": "Luke 1:39-56",
+   "pieces": [
+    "sack"
+   ],
+   "scene": "nazareth",
+   "kid_ref": "Luke 1:41-44",
+   "title": "Jumping for Joy",
+   "story": [
+    "Mary packed a bag, maybe a sack just like this one, and went to visit her cousin Elizabeth.",
+    "Elizabeth was going to have a baby too.",
+    "When Mary said hello, Elizabeth's baby jumped for joy inside her tummy!",
+    "Everyone was so happy about Jesus."
+   ],
+   "do": "Pack something small in the sack. Then jump for joy: jump, jump, jump!",
+   "cast": [
+    [
+     "mary",
+     42,
+     6,
+     42
+    ],
+    [
+     "sack",
+     64,
+     5,
+     22
     ]
    ]
   },
@@ -255,19 +278,25 @@
    "cast": [
     [
      "mary",
-     34,
+     30,
      8,
      36
     ],
     [
      "joseph",
-     50,
+     46,
      8,
      38
     ],
     [
+     "sack",
+     82,
+     6,
+     14
+    ],
+    [
      "donkey",
-     70,
+     66,
      6,
      28
     ]
@@ -287,23 +316,23 @@
     "Long ago, King David grew up in Bethlehem, and he loved the water from this town's well.",
     "After a long trip, a cool drink is so good!"
    ],
-   "do": "Pretend to pull up the water: pull, pull, pull! Ahh, a drink!",
+   "do": "Put the well in the town. Pretend to take a big drink. Ahh!",
    "cast": [
     [
      "mary",
-     28,
+     26,
      8,
      32
     ],
     [
      "joseph",
-     42,
+     40,
      8,
      34
     ],
     [
      "well",
-     64,
+     66,
      5,
      30
     ]
@@ -311,6 +340,36 @@
   },
   {
    "day": 8,
+   "ref": "Isaiah 12:1-6",
+   "pieces": [
+    "crank"
+   ],
+   "scene": "town",
+   "kid_ref": "Isaiah 12:3",
+   "title": "Round and Round",
+   "story": [
+    "This is the handle and rope for the well.",
+    "You turn it round and round, and up comes a bucket of water!",
+    "The Bible says God's people will pull up water with joy, because God takes care of them."
+   ],
+   "do": "Put the handle on the well. Turn it round and round: pull, pull, pull!",
+   "cast": [
+    [
+     "well",
+     44,
+     5,
+     34
+    ],
+    [
+     "crank",
+     68,
+     5,
+     20
+    ]
+   ]
+  },
+  {
+   "day": 9,
    "ref": "John 4:7-14",
    "pieces": [
     "bucket"
@@ -327,26 +386,26 @@
    "cast": [
     [
      "well",
-     34,
+     32,
      5,
-     28
+     30
+    ],
+    [
+     "crank",
+     52,
+     5,
+     15
     ],
     [
      "bucket",
-     56,
+     72,
      5,
-     16
-    ],
-    [
-     "mary",
-     76,
-     8,
-     30
+     17
     ]
    ]
   },
   {
-   "day": 9,
+   "day": 10,
    "ref": "Philippians 2:5-8",
    "pieces": [
     "manger"
@@ -360,7 +419,7 @@
     "This is a manger. It's a box where animals eat their food!",
     "Soon it will be a bed for baby Jesus."
    ],
-   "do": "Put the manger in the stable. Can you munch hay like a hungry animal? Munch, munch!",
+   "do": "Put the manger in the stable. Can you munch like a hungry animal? Munch, munch!",
    "cast": [
     [
      "mary",
@@ -369,21 +428,51 @@
      32
     ],
     [
-     "manger",
-     50,
-     5,
-     22
-    ],
-    [
      "joseph",
      72,
      8,
      34
+    ],
+    [
+     "manger",
+     50,
+     5,
+     22
     ]
    ]
   },
   {
-   "day": 10,
+   "day": 11,
+   "ref": "Matthew 11:28-30",
+   "pieces": [
+    "hay"
+   ],
+   "scene": "town",
+   "kid_ref": "Matthew 11:28",
+   "title": "Soft Hay",
+   "story": [
+    "Here is a bale of hay. Animals love to eat hay!",
+    "Hay can make the manger soft and cozy for a baby.",
+    "When Jesus grew up, He said to come to Him when we're tired, and He will give us rest."
+   ],
+   "do": "Put the hay next to the manger. Now lie down and pretend to rest. Shhh...",
+   "cast": [
+    [
+     "manger",
+     38,
+     5,
+     20
+    ],
+    [
+     "hay",
+     64,
+     5,
+     22
+    ]
+   ]
+  },
+  {
+   "day": 12,
    "ref": "Ruth 2:1-12",
    "pieces": [
     "fence1"
@@ -402,16 +491,45 @@
      "fence1",
      48,
      4,
-     32
+     30
     ]
    ]
   },
   {
-   "day": 11,
+   "day": 13,
+   "ref": "Psalm 4",
+   "pieces": [
+    "fence2"
+   ],
+   "scene": "fields",
+   "kid_ref": "Psalm 4:8",
+   "title": "Safe and Snug",
+   "story": [
+    "Here's another fence. Now the field is all ready!",
+    "Fences keep the animals safe at night.",
+    "The Bible says we can lie down and sleep in peace, because God keeps us safe."
+   ],
+   "do": "Set up both fences. Then curl up like a sleepy lamb. Night, night!",
+   "cast": [
+    [
+     "fence1",
+     28,
+     4,
+     28
+    ],
+    [
+     "fence2",
+     72,
+     4,
+     28
+    ]
+   ]
+  },
+  {
+   "day": 14,
    "ref": "John 10:11-16",
    "pieces": [
-    "sheep",
-    "fence2"
+    "sheep"
    ],
    "scene": "fields",
    "kid_ref": "John 10:11",
@@ -426,15 +544,15 @@
    "cast": [
     [
      "fence1",
-     26,
+     24,
      4,
-     28
+     26
     ],
     [
      "fence2",
-     74,
+     76,
      4,
-     28
+     26
     ],
     [
      "sheep",
@@ -445,7 +563,7 @@
    ]
   },
   {
-   "day": 12,
+   "day": 15,
    "ref": "1 Samuel 16:1-13",
    "pieces": [
     "shepherd"
@@ -482,7 +600,7 @@
    ]
   },
   {
-   "day": 13,
+   "day": 16,
    "ref": "Isaiah 40:9-11",
    "pieces": [
     "lamb"
@@ -491,7 +609,7 @@
    "kid_ref": "Isaiah 40:11",
    "title": "Held Close",
    "story": [
-    "This little lamb is resting on the hay.",
+    "This little lamb is lying down to rest.",
     "The Bible says God carries His lambs close to His heart,",
     "like a mommy or daddy holds a baby.",
     "That's how God holds you!"
@@ -513,13 +631,13 @@
     [
      "lamb",
      54,
-     5,
-     26
+     6,
+     18
     ]
    ]
   },
   {
-   "day": 14,
+   "day": 17,
    "ref": "Psalm 23",
    "pieces": [
     "ram"
@@ -542,9 +660,9 @@
     ],
     [
      "lamb",
-     76,
-     5,
-     22
+     78,
+     6,
+     16
     ],
     [
      "ram",
@@ -555,61 +673,27 @@
    ]
   },
   {
-   "day": 15,
-   "ref": "Luke 2:8-12",
+   "day": 18,
+   "ref": "Luke 2:8-14",
    "pieces": [
-    "singer2"
+    "angel2"
    ],
    "scene": "fields",
-   "kid_ref": "Luke 2:9-11",
+   "kid_ref": "Luke 2:9-14",
    "title": "Good News!",
    "story": [
     "One night the shepherds were watching their sheep.",
-    "Suddenly, a bright angel appeared! Our friend in blue can be the angel today.",
-    "The angel said not to be scared, because he had happy news:",
-    "A Savior was born in Bethlehem!"
+    "Suddenly, a bright angel appeared!",
+    "The angel said not to be scared, because he had happy news: a Savior was born in Bethlehem!",
+    "Then lots of angels filled the sky singing, “Glory to God in the highest!”"
    ],
-   "do": "Open your hands wide like a bright, shining light. Shout: Good news!",
+   "do": "Fly both angels up high! Now sing together: Glory to God!",
    "cast": [
     [
      "shepherd",
-     28,
+     26,
      6,
-     38
-    ],
-    [
-     "sheep",
-     70,
-     8,
-     20
-    ],
-    [
-     "singer2",
-     52,
-     44,
-     40
-    ]
-   ]
-  },
-  {
-   "day": 16,
-   "ref": "Psalm 148:1-6",
-   "pieces": [],
-   "scene": "fields",
-   "kid_ref": "Luke 2:13-14",
-   "title": "The Angels Sing",
-   "story": [
-    "Then lots and lots of angels filled the sky!",
-    "They sang, “Glory to God in the highest!”",
-    "The whole sky was full of music and light."
-   ],
-   "do": "Sing it together: Glory to God! Wave your arms like a big angel choir.",
-   "cast": [
-    [
-     "shepherd",
-     24,
-     6,
-     34
+     36
     ],
     [
      "sheep",
@@ -619,20 +703,26 @@
     ],
     [
      "ram",
-     82,
+     84,
      6,
      22
     ],
     [
-     "singer2",
-     50,
-     46,
-     38
+     "angel1",
+     80,
+     58,
+     22
+    ],
+    [
+     "angel2",
+     48,
+     44,
+     36
     ]
    ]
   },
   {
-   "day": 17,
+   "day": 19,
    "ref": "Matthew 2:1-6",
    "pieces": [
     "camel"
@@ -643,7 +733,7 @@
    "story": [
     "Far, far away, some wise men saw a brand-new star in the sky.",
     "They knew it meant a new King was born!",
-    "They got on their camels and started a long, long trip."
+    "They got ready for a long, long trip, with camels to carry them."
    ],
    "do": "Make the camel walk with big, slow steps: thump, thump. Put it far away from the stable.",
    "cast": [
@@ -651,12 +741,12 @@
      "camel",
      46,
      6,
-     32
+     34
     ]
    ]
   },
   {
-   "day": 18,
+   "day": 20,
    "ref": "Numbers 24:15-17",
    "pieces": [
     "king1"
@@ -673,7 +763,7 @@
    "cast": [
     [
      "camel",
-     64,
+     66,
      6,
      30
     ],
@@ -686,7 +776,7 @@
    ]
   },
   {
-   "day": 19,
+   "day": 21,
    "ref": "Isaiah 60:1-6",
    "pieces": [
     "king2"
@@ -703,7 +793,7 @@
    "cast": [
     [
      "camel",
-     72,
+     76,
      6,
      28
     ],
@@ -722,7 +812,7 @@
    ]
   },
   {
-   "day": 20,
+   "day": 22,
    "ref": "Matthew 2:7-10",
    "pieces": [
     "king3"
@@ -731,7 +821,7 @@
    "kid_ref": "Matthew 2:9-10",
    "title": "So Happy!",
    "story": [
-    "Here is the third wise man, with his treasure.",
+    "Here is the third wise man.",
     "The star went ahead of the wise men and stopped right over the place where Jesus was.",
     "They were so, so happy!"
    ],
@@ -739,7 +829,7 @@
    "cast": [
     [
      "camel",
-     80,
+     82,
      6,
      28
     ],
@@ -751,23 +841,23 @@
     ],
     [
      "king2",
-     37,
+     38,
      6,
      38
     ],
     [
      "king3",
-     56,
+     57,
      6,
      40
     ]
    ]
   },
   {
-   "day": 21,
+   "day": 23,
    "ref": "Matthew 2:11-12",
    "pieces": [
-    "chest"
+    "gift1"
    ],
    "scene": "desert",
    "kid_ref": "Matthew 2:11",
@@ -781,83 +871,21 @@
    "cast": [
     [
      "king3",
-     30,
+     28,
      6,
      38
     ],
     [
      "king1",
-     72,
+     74,
      6,
      36
     ],
     [
-     "chest",
-     50,
+     "gift1",
+     51,
      5,
-     20
-    ]
-   ]
-  },
-  {
-   "day": 22,
-   "ref": "John 1:1-9",
-   "pieces": [],
-   "scene": "stable",
-   "kid_ref": "John 1:5",
-   "title": "Shine Like a Star",
-   "story": [
-    "Look at the star on top of our stable!",
-    "Jesus is like a light that shines in the dark.",
-    "When we are kind and loving, we shine His light too."
-   ],
-   "do": "Turn off a light, then turn it back on. Light wins! Can you point to the star?",
-   "cast": [
-    [
-     "stable",
-     50,
-     8,
-     74
-    ]
-   ]
-  },
-  {
-   "day": 23,
-   "ref": "Luke 1:46-55",
-   "pieces": [],
-   "scene": "stable",
-   "kid_ref": "Luke 1:46-47",
-   "title": "Almost Time!",
-   "story": [
-    "Let's get everything ready!",
-    "Mary sang a happy song to God, because God keeps His promises.",
-    "Is the manger ready? Tomorrow is a very special night!"
-   ],
-   "do": "Move Mary and Joseph right next to the manger. Sing a little song to God.",
-   "cast": [
-    [
-     "stable",
-     50,
-     8,
-     72
-    ],
-    [
-     "mary",
-     37,
-     5,
-     30
-    ],
-    [
-     "joseph",
-     63,
-     5,
-     31
-    ],
-    [
-     "manger",
-     50,
-     4,
-     15
+     17
     ]
    ]
   },
@@ -885,50 +913,59 @@
     ],
     [
      "donkey",
-     17,
+     16,
      4,
      18
     ],
     [
      "sheep",
-     84,
+     85,
      5,
-     15
+     14
     ],
     [
      "mary",
-     36,
+     35,
      5,
      30
     ],
     [
      "joseph",
-     64,
+     65,
      5,
      31
     ],
     [
+     "manger",
+     50,
+     3,
+     13
+    ],
+    [
      "baby",
      50,
-     4,
-     17
+     7,
+     13,
+     60
     ]
    ]
   },
   {
    "day": 25,
    "ref": "Luke 2:15-20",
-   "pieces": [],
+   "pieces": [
+    "gift2"
+   ],
    "scene": "stable",
    "kid_ref": "Luke 2:15-20",
-   "title": "Merry Christmas!",
+   "title": "The Best Gift",
    "story": [
-    "The shepherds hurried to see baby Jesus, just like the angel said.",
-    "Then they told everyone the happy news!",
-    "Bring everyone close: Mary, Joseph, the shepherd, the sheep, and the angel.",
-    "The wise men are still on their way. They'll get there soon!"
+    "The shepherds hurried to see baby Jesus, just like the angel said, and told everyone the happy news!",
+    "This last shiny box reminds us of the very best gift of all.",
+    "Jesus is God's gift to us, and to the whole world!",
+    "Merry Christmas!"
    ],
-   "do": "Bring everyone close to baby Jesus, and sing Happy Birthday to Jesus!",
+   "do": "Bring everyone close to baby Jesus, set the gift box by the manger, and sing Happy Birthday to Jesus!",
    "cast": [
     [
      "stable",
@@ -938,51 +975,70 @@
     ],
     [
      "donkey",
-     13,
+     11,
      4,
-     17
-    ],
-    [
-     "lamb",
-     88,
-     3,
      16
     ],
     [
+     "lamb",
+     91,
+     3,
+     12
+    ],
+    [
      "sheep",
-     76,
+     79,
      5,
-     14
+     13
     ],
     [
      "mary",
-     35,
+     34,
      5,
      29
     ],
     [
      "joseph",
-     64,
+     66,
      5,
      30
     ],
     [
      "shepherd",
-     86,
-     10,
-     26
+     88,
+     9,
+     24
+    ],
+    [
+     "manger",
+     50,
+     3,
+     12
     ],
     [
      "baby",
      50,
-     4,
-     17
+     6,
+     12,
+     60
     ],
     [
-     "singer2",
-     78,
-     58,
-     22
+     "gift2",
+     60,
+     2,
+     9
+    ],
+    [
+     "angel1",
+     16,
+     60,
+     20
+    ],
+    [
+     "angel2",
+     84,
+     60,
+     20
     ]
    ]
   }
