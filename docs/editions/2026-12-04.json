@@ -1,0 +1,300 @@
+{
+ "date": "2026-12-04",
+ "weekday_line": "Friday, December 4",
+ "series": "The Christmas Story",
+ "series_day": 4,
+ "kind": "advent",
+ "track": null,
+ "track_name": "The Christmas Story",
+ "segment": -1,
+ "pos": {
+  "b": 39,
+  "c": 1,
+  "v_end": 25
+ },
+ "life_area": "marriage",
+ "church_season": "Advent",
+ "natural_season": "autumn",
+ "chips": [
+  {
+   "label": "Christmas Eve",
+   "when": "in 20 days",
+   "days": 20
+  },
+  {
+   "label": "Christmas",
+   "when": "in 21 days",
+   "days": 21
+  },
+  {
+   "label": "New Year's Eve",
+   "when": "in 27 days",
+   "days": 27
+  }
+ ],
+ "ref": "Matthew 1:18-25",
+ "ref_display": "Matthew 1:18–25",
+ "verses": [
+  [
+   18,
+   "This is how the birth of Jesus Christ came about: His mother Mary was pledged in marriage to Joseph, but before they came together, she was found to be with child through the Holy Spirit."
+  ],
+  [
+   19,
+   "Because Joseph her husband was a righteous man and was unwilling to disgrace her publicly, he resolved to divorce her quietly."
+  ],
+  [
+   20,
+   "But after he had pondered these things, an angel of the Lord appeared to him in a dream and said, “Joseph, son of David, do not be afraid to embrace Mary as your wife, for the One conceived in her is from the Holy Spirit."
+  ],
+  [
+   21,
+   "She will give birth to a Son, and you are to give Him the name Jesus, because He will save His people from their sins.”"
+  ],
+  [
+   22,
+   "All this took place to fulfill what the Lord had said through the prophet:"
+  ],
+  [
+   23,
+   "“Behold, the virgin will be with child and will give birth to a son, and they will call Him Immanuel” (which means, “God with us”)."
+  ],
+  [
+   24,
+   "When Joseph woke up, he did as the angel of the Lord had commanded him and embraced Mary as his wife."
+  ],
+  [
+   25,
+   "But he had no union with her until she gave birth to a Son. And he gave Him the name Jesus."
+  ]
+ ],
+ "title": "Joseph's Quiet Yes",
+ "season_line": "Yesterday Mary said yes to the angel. Today Matthew tells the same news from Joseph's side, where it first looked like heartbreak.",
+ "big_idea": "Faithful love protects the other person's honor and obeys God quietly, even when it costs you.",
+ "frame": "Joseph never says a word in the Gospels, yet his love speaks loudly. Before he understood anything, he chose not to shame Mary. Once God spoke, he got up and did what he was told, taking on the whispers that came with it. That is a picture of marriage at its best: guarding each other's dignity, especially in hard or confusing moments, and saying yes to God together. Joseph's quiet yes made room for Immanuel, God with us, the One who would one day carry our shame Himself ({{Isaiah 53:4-5|Isaiah 53:4–5}}). Carry that posture into today: slow to expose, quick to protect, ready to obey.",
+ "carry": {
+  "ref": "Matthew 1:23",
+  "display": "Matthew 1:23",
+  "text": "“Behold, the virgin will be with child and will give birth to a son, and they will call Him Immanuel” (which means, “God with us”)."
+ },
+ "glance": [
+  {
+   "verses": "18-19",
+   "head": "Heartbreaking News",
+   "line": "Mary is pregnant before the wedding, and Joseph decides to end the engagement quietly instead of shaming her."
+  },
+  {
+   "verses": "20-23",
+   "head": "God Speaks in a Dream",
+   "line": "An angel tells Joseph not to fear, explains the child is from the Holy Spirit, and names Him Jesus, fulfilling Isaiah's Immanuel promise."
+  },
+  {
+   "verses": "24-25",
+   "head": "Joseph Obeys",
+   "line": "Joseph wakes, takes Mary as his wife, and names the baby Jesus."
+  }
+ ],
+ "understand": [
+  "Matthew opens with a family tree that runs through Abraham and King David down to Joseph ({{Matthew 1:1-17|Matthew 1:1–17}}). So when the angel calls him son of David, it matters. By naming the baby, Joseph adopts Jesus into David's royal line, the line God promised would bring a forever King ({{2 Samuel 7:12-16|2 Samuel 7:12–16}}).",
+  "In that culture, being pledged in marriage was far more binding than an engagement today. It took a divorce to end it. The law allowed for public exposure in a case like this ({{Deuteronomy 22:23-24|Deuteronomy 22:23–24}}). Joseph was righteous, meaning he took God's law seriously, but his righteousness had mercy in it. He wanted to do right without destroying Mary.",
+  "The angel's message reframes everything. The name Jesus means the LORD saves, and He will save His people from their sins, the deepest rescue there is. Matthew links this to {{Isaiah 7:14|Isaiah 7:14}}, God's sign to King David's house long ago. Now the full meaning arrives: God Himself has come to be with us. Matthew ends his Gospel with the same promise, Jesus with us always ({{Matthew 28:20|Matthew 28:20}}).",
+  "Yesterday Mary gave her spoken yes. Today Joseph gives his yes with his feet. He wakes up and simply does what God said, and he will do it again and again in the chapters ahead ({{Matthew 2:13-14|Matthew 2:13–14}})."
+ ],
+ "word": {
+  "term": "Iēsous (Hebrew Yeshua)",
+  "english": "Jesus",
+  "gloss": "The Greek form of the Hebrew name Joshua, meaning 'the LORD saves.' The angel spells it out: the name is the mission, because He will save His people from their sins."
+ },
+ "glow": [
+  "unwilling to disgrace her publicly",
+  "do not be afraid",
+  "God with us",
+  "Jesus"
+ ],
+ "steps": {
+  "god": {
+   "short": "Bring God one thing you've been pondering, and ask Him for a clear next step.",
+   "full": "Joseph pondered, then God spoke, and he acted. Name one decision or worry you keep turning over, pray 'Immanuel, You are with me in this,' and ask for the next faithful step.",
+   "why": "God promises to direct the paths of those who trust Him rather than their own understanding ({{Proverbs 3:5-6|Proverbs 3:5–6}})."
+  },
+  "together": {
+   "short": "Tell each other one time the other protected your dignity or had your back.",
+   "full": "Before you head out, each finish this sentence for the other: 'I felt protected by you when...' Keep it to one memory.",
+   "why": ""
+  },
+  "others": {
+   "short": "When someone's mistake comes up today, cover it with grace instead of passing it on.",
+   "full": "Like Joseph, refuse to shame. If a coworker, friend, or family member's failure comes up in conversation, don't add to it. Speak to them privately, or let it go.",
+   "why": "Love covers over many sins ({{1 Peter 4:8|1 Peter 4:8}})."
+  }
+ },
+ "tonight": "Joseph woke up and did what God said. Is there anything God has made clear to us as a couple that we've been slow to act on?",
+ "more": [
+  {
+   "ref": "Isaiah 7:10-14",
+   "display": "Isaiah 7:10–14",
+   "line": "The original Immanuel sign given to David's house."
+  },
+  {
+   "ref": "Matthew 2:13-23",
+   "display": "Matthew 2:13–23",
+   "line": "Joseph's next dreams, and his quick obedience again."
+  },
+  {
+   "ref": "Matthew 28:18-20",
+   "display": "Matthew 28:18–20",
+   "line": "Matthew's closing echo: Jesus with us always."
+  }
+ ],
+ "tomorrow": {
+  "ref": "Luke 1:39-56",
+  "display": "The Christmas Story: Luke 1:39–56"
+ },
+ "generated_by": "claude-opus-5-5",
+ "built_at": "2026-12-03T13:54:23-05:00",
+ "nativity": {
+  "day": 4,
+  "ref": "Matthew 1:18-25",
+  "pieces": [
+   "joseph"
+  ],
+  "scene": "nazareth",
+  "kid_ref": "Matthew 1:20-24",
+  "title": "Joseph's Dream",
+  "story": [
+   "This is Joseph. He loved Mary.",
+   "One night Joseph had a dream, and an angel told him to take care of Mary and the baby.",
+   "Joseph woke up and did just what God said.",
+   "Joseph is a good helper!"
+  ],
+  "do": "Pretend to sleep like Joseph... snore! Now wake up and stretch big.",
+  "cast": [
+   [
+    "mary",
+    38,
+    6,
+    42
+   ],
+   [
+    "joseph",
+    60,
+    6,
+    46
+   ],
+   [
+    "angel1",
+    84,
+    46,
+    28
+   ]
+  ],
+  "total": 25,
+  "pieces_info": {
+   "stable": {
+    "name": "the stable",
+    "find": "the stable with the star on top"
+   },
+   "angel1": {
+    "name": "the angel in purple",
+    "find": "the angel in the purple dress"
+   },
+   "mary": {
+    "name": "Mary",
+    "find": "Mary, with her green head covering"
+   },
+   "joseph": {
+    "name": "Joseph",
+    "find": "Joseph, with his white head wrap"
+   },
+   "sack": {
+    "name": "the sack",
+    "find": "the little brown sack"
+   },
+   "donkey": {
+    "name": "the donkey",
+    "find": "the brown donkey"
+   },
+   "well": {
+    "name": "the well",
+    "find": "the stone well with blue water"
+   },
+   "crank": {
+    "name": "the well handle",
+    "find": "the wooden handle with the rope"
+   },
+   "bucket": {
+    "name": "the bucket",
+    "find": "the little bucket of water"
+   },
+   "manger": {
+    "name": "the manger",
+    "find": "the wooden manger box"
+   },
+   "hay": {
+    "name": "the hay",
+    "find": "the bale of hay"
+   },
+   "fence1": {
+    "name": "a fence",
+    "find": "a black fence"
+   },
+   "fence2": {
+    "name": "the other fence",
+    "find": "the other black fence"
+   },
+   "sheep": {
+    "name": "the sheep",
+    "find": "the fluffy sheep"
+   },
+   "shepherd": {
+    "name": "the shepherd",
+    "find": "the shepherd holding a lamb"
+   },
+   "lamb": {
+    "name": "the little lamb",
+    "find": "the little lamb lying down"
+   },
+   "ram": {
+    "name": "the big sheep",
+    "find": "the big sheep with curly horns"
+   },
+   "angel2": {
+    "name": "the angel in blue",
+    "find": "the angel in the blue dress"
+   },
+   "camel": {
+    "name": "the camel",
+    "find": "the camel"
+   },
+   "king1": {
+    "name": "the first wise man",
+    "find": "the wise man with the shiny crown"
+   },
+   "king2": {
+    "name": "the second wise man",
+    "find": "the wise man with the gold hat"
+   },
+   "king3": {
+    "name": "the third wise man",
+    "find": "the wise man in green"
+   },
+   "gift1": {
+    "name": "the treasure chest",
+    "find": "the treasure chest with gold trim"
+   },
+   "baby": {
+    "name": "baby Jesus",
+    "find": "baby Jesus"
+   },
+   "gift2": {
+    "name": "the gift box",
+    "find": "the shiny silver gift box"
+   }
+  },
+  "placed_before": [
+   "stable",
+   "angel1",
+   "mary"
+  ]
+ }
+}
