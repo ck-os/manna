@@ -1,0 +1,291 @@
+{
+ "date": "2026-12-06",
+ "weekday_line": "Sunday, December 6",
+ "series": "The Christmas Story",
+ "series_day": 6,
+ "kind": "advent",
+ "track": null,
+ "track_name": "The Christmas Story",
+ "segment": -1,
+ "pos": {
+  "b": 41,
+  "c": 2,
+  "v_end": 5
+ },
+ "life_area": "work",
+ "church_season": "Advent",
+ "natural_season": "autumn",
+ "chips": [
+  {
+   "label": "Christmas Eve",
+   "when": "in 18 days",
+   "days": 18
+  },
+  {
+   "label": "Christmas",
+   "when": "in 19 days",
+   "days": 19
+  },
+  {
+   "label": "New Year's Eve",
+   "when": "in 25 days",
+   "days": 25
+  }
+ ],
+ "ref": "Luke 2:1-5",
+ "ref_display": "Luke 2:1–5",
+ "verses": [
+  [
+   1,
+   "Now in those days a decree went out from Caesar Augustus that a census should be taken of the whole empire."
+  ],
+  [
+   2,
+   "This was the first census to take place while Quirinius was governor of Syria."
+  ],
+  [
+   3,
+   "And everyone went to his own town to register."
+  ],
+  [
+   4,
+   "So Joseph also went up from Nazareth in Galilee to Judea, to the city of David called Bethlehem, since he was from the house and line of David."
+  ],
+  [
+   5,
+   "He went there to register with Mary, who was pledged to him in marriage and was expecting a child."
+  ]
+ ],
+ "title": "The Road to Bethlehem",
+ "season_line": "Mary has sung her song and John has been born, and now Luke pulls the camera back to Rome, where an emperor's order sets a young couple walking.",
+ "big_idea": "God steers history even through orders you didn't choose. An unwanted demand can be the road to where He promised to meet you.",
+ "frame": "Most of us spend our workdays under decisions made above our heads: a new policy, a shifted deadline, a reorganization nobody asked for. It's easy to feel like a small piece moved around by people who never think about us. Scripture says something steadier. The God who promised that the Ruler would come from Bethlehem ({{Micah 5:2|Micah 5:2}}) is not pushed aside by the powerful. He works through them, often without their knowing it, until in the fullness of time He sent His Son ({{Galatians 4:4|Galatians 4:4}}). So carry this posture into today: do the inconvenient thing faithfully, without bitterness, and watch for where God might be taking you.",
+ "carry": {
+  "ref": "Luke 2:4",
+  "display": "Luke 2:4",
+  "text": "So Joseph also went up from Nazareth in Galilee to Judea, to the city of David called Bethlehem, since he was from the house and line of David."
+ },
+ "glance": [
+  {
+   "verses": "1-3",
+   "head": "An Emperor's Decree",
+   "line": "Caesar Augustus orders a census of the whole empire, and everyone travels to his own town to register."
+  },
+  {
+   "verses": "4-5",
+   "head": "Up to Bethlehem",
+   "line": "Joseph, a descendant of David, takes Mary, who is pregnant, from Nazareth to Bethlehem to register."
+  }
+ ],
+ "understand": [
+  "Luke is a careful historian. He ties Jesus' birth to real people: Caesar Augustus, the first Roman emperor, and Quirinius, a governor in Syria. The story we read each Christmas is not a fairy tale set once upon a time. It happened in a real empire, under real rulers, on real roads.",
+  "Augustus was celebrated as the man who brought peace to the world. He likely thought this census was about counting people and collecting taxes. But Luke lets us see the deeper story. A decree from the most powerful man on earth puts a carpenter and his pregnant fiancée on the road to the exact town God had named centuries earlier ({{Micah 5:2|Micah 5:2}}). God was turning the empire's paperwork toward His own purpose. Scripture says the king's heart is like a stream in the Lord's hand ({{Proverbs 21:1|Proverbs 21:1}}).",
+  "Bethlehem was David's hometown, where Samuel anointed the shepherd boy as king ({{1 Samuel 16:1-13|1 Samuel 16:1–13}}). Long before that, Ruth and Boaz began David's family line there ({{Ruth 4:13-17|Ruth 4:13–17}}). Luke stresses that Joseph was from the house and line of David. That matters because God had promised David a son whose kingdom would last forever ({{2 Samuel 7:12-16|2 Samuel 7:12–16}}). Yesterday Mary praised God for keeping His promises. Today we watch Him keep one, step by dusty step.",
+  "The trip itself was no small thing. Nazareth to Bethlehem is roughly ninety miles, several days on foot, uphill toward Judea, with Mary late in her pregnancy. Joseph did not choose the timing. He simply went, and Mary went with him. Their obedience to an ordinary, inconvenient demand put them right where God wanted them."
+ ],
+ "word": {
+  "term": "oikoumenē",
+  "english": "whole empire",
+  "gloss": "Literally 'the inhabited world.' Rome used it to describe everything under its rule, yet Luke shows that the whole inhabited world belongs to God, who is quietly moving it toward His Son."
+ },
+ "glow": [
+  "everyone went to his own town",
+  "the city of David called Bethlehem",
+  "was expecting a child",
+  "whole empire"
+ ],
+ "steps": {
+  "god": {
+   "short": "Bring one work decision you didn't choose to God and ask what He's doing.",
+   "full": "Name one decision at work you didn't ask for and resent a little. Pray, 'Lord, You moved an emperor to get Joseph to Bethlehem. Show me what You might be doing through this.'",
+   "why": "The king's heart is in the Lord's hand, and He directs it ({{Proverbs 21:1|Proverbs 21:1}})."
+  },
+  "together": {
+   "short": "Each name one unwanted demand this week and say, 'God can use this road.'",
+   "full": "Take turns naming one inconvenience you're facing this week, then say to each other, 'God can use this road.' That's all.",
+   "why": ""
+  },
+  "others": {
+   "short": "Help a coworker who's frustrated by a change you're both stuck with.",
+   "full": "Notice a coworker who's frustrated by a new policy or a shifting deadline. Offer a practical hand or a kind word instead of joining the grumbling.",
+   "why": "God told His exiled people to seek the good of the city where He had sent them ({{Jeremiah 29:7|Jeremiah 29:7}})."
+  }
+ },
+ "tonight": "Is there a change at work we've been fighting inwardly, and what would it look like to walk that road faithfully, the way Joseph did?",
+ "more": [
+  {
+   "ref": "Micah 5:2-5",
+   "display": "Micah 5:2–5",
+   "line": "The promise that put Bethlehem on the map"
+  },
+  {
+   "ref": "2 Samuel 7:12-16",
+   "display": "2 Samuel 7:12–16",
+   "line": "God's promise of an everlasting son of David"
+  },
+  {
+   "ref": "Galatians 4:4-5",
+   "display": "Galatians 4:4–5",
+   "line": "God sent His Son at just the right time"
+  }
+ ],
+ "tomorrow": {
+  "ref": "2 Samuel 23:13-17",
+  "display": "The Christmas Story: 2 Samuel 23:13–17"
+ },
+ "generated_by": "claude-opus-5-5",
+ "built_at": "2026-12-05T12:55:30-05:00",
+ "nativity": {
+  "day": 6,
+  "ref": "Luke 2:1-5",
+  "pieces": [
+   "donkey"
+  ],
+  "scene": "road",
+  "kid_ref": "Luke 2:4-5",
+  "title": "A Long Trip",
+  "story": [
+   "Mary and Joseph had to go on a long, long trip to Bethlehem.",
+   "Mary's tummy was big, because baby Jesus was growing inside.",
+   "Maybe a donkey came along to help carry their things.",
+   "Clip-clop, clip-clop along the bumpy road. Are we there yet?"
+  ],
+  "do": "Make the donkey walk: clip-clop, clip-clop! Can you say hee-haw?",
+  "cast": [
+   [
+    "mary",
+    30,
+    8,
+    36
+   ],
+   [
+    "joseph",
+    46,
+    8,
+    38
+   ],
+   [
+    "sack",
+    82,
+    6,
+    14
+   ],
+   [
+    "donkey",
+    66,
+    6,
+    28
+   ]
+  ],
+  "total": 25,
+  "pieces_info": {
+   "stable": {
+    "name": "the stable",
+    "find": "the stable with the star on top"
+   },
+   "angel1": {
+    "name": "the angel in purple",
+    "find": "the angel in the purple dress"
+   },
+   "mary": {
+    "name": "Mary",
+    "find": "Mary, with her green head covering"
+   },
+   "joseph": {
+    "name": "Joseph",
+    "find": "Joseph, with his white head wrap"
+   },
+   "sack": {
+    "name": "the sack",
+    "find": "the little brown sack"
+   },
+   "donkey": {
+    "name": "the donkey",
+    "find": "the brown donkey"
+   },
+   "well": {
+    "name": "the well",
+    "find": "the stone well with blue water"
+   },
+   "crank": {
+    "name": "the well handle",
+    "find": "the wooden handle with the rope"
+   },
+   "bucket": {
+    "name": "the bucket",
+    "find": "the little bucket of water"
+   },
+   "manger": {
+    "name": "the manger",
+    "find": "the wooden manger box"
+   },
+   "hay": {
+    "name": "the hay",
+    "find": "the bale of hay"
+   },
+   "fence1": {
+    "name": "a fence",
+    "find": "a black fence"
+   },
+   "fence2": {
+    "name": "the other fence",
+    "find": "the other black fence"
+   },
+   "sheep": {
+    "name": "the sheep",
+    "find": "the fluffy sheep"
+   },
+   "shepherd": {
+    "name": "the shepherd",
+    "find": "the shepherd holding a lamb"
+   },
+   "lamb": {
+    "name": "the little lamb",
+    "find": "the little lamb lying down"
+   },
+   "ram": {
+    "name": "the big sheep",
+    "find": "the big sheep with curly horns"
+   },
+   "angel2": {
+    "name": "the angel in blue",
+    "find": "the angel in the blue dress"
+   },
+   "camel": {
+    "name": "the camel",
+    "find": "the camel"
+   },
+   "king1": {
+    "name": "the first wise man",
+    "find": "the wise man with the shiny crown"
+   },
+   "king2": {
+    "name": "the second wise man",
+    "find": "the wise man with the gold hat"
+   },
+   "king3": {
+    "name": "the third wise man",
+    "find": "the wise man in green"
+   },
+   "gift1": {
+    "name": "the treasure chest",
+    "find": "the treasure chest with gold trim"
+   },
+   "baby": {
+    "name": "baby Jesus",
+    "find": "baby Jesus"
+   },
+   "gift2": {
+    "name": "the gift box",
+    "find": "the shiny silver gift box"
+   }
+  },
+  "placed_before": [
+   "stable",
+   "angel1",
+   "mary",
+   "joseph",
+   "sack"
+  ]
+ }
+}
