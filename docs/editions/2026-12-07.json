@@ -1,0 +1,290 @@
+{
+ "date": "2026-12-07",
+ "weekday_line": "Monday, December 7",
+ "series": "The Christmas Story",
+ "series_day": 7,
+ "kind": "advent",
+ "track": null,
+ "track_name": "The Christmas Story",
+ "segment": -1,
+ "pos": {
+  "b": 9,
+  "c": 23,
+  "v_end": 17
+ },
+ "life_area": "parenting",
+ "church_season": "Advent",
+ "natural_season": "autumn",
+ "chips": [
+  {
+   "label": "Christmas Eve",
+   "when": "in 17 days",
+   "days": 17
+  },
+  {
+   "label": "Christmas",
+   "when": "in 18 days",
+   "days": 18
+  },
+  {
+   "label": "New Year's Eve",
+   "when": "in 24 days",
+   "days": 24
+  }
+ ],
+ "ref": "2 Samuel 23:13-17",
+ "ref_display": "2 Samuel 23:13–17",
+ "verses": [
+  [
+   13,
+   "At harvest time, three of the thirty chief men went down to David at the cave of Adullam, while a company of Philistines was encamped in the Valley of Rephaim."
+  ],
+  [
+   14,
+   "At that time David was in the stronghold, and the garrison of the Philistines was at Bethlehem."
+  ],
+  [
+   15,
+   "David longed for water and said, “Oh, that someone would get me a drink of water from the well near the gate of Bethlehem!”"
+  ],
+  [
+   16,
+   "So the three mighty men broke through the Philistine camp, drew water from the well near the gate of Bethlehem, and brought it back to David. But he refused to drink it; instead, he poured it out to the LORD,"
+  ],
+  [
+   17,
+   "saying, “Far be it from me, O LORD, to do this! Is this not the blood of the men who risked their lives?” So he refused to drink it. Such were the exploits of the three mighty men."
+  ]
+ ],
+ "title": "Water from Bethlehem",
+ "season_line": "A week into the Christmas story, we step back a thousand years to Bethlehem's well, where young David once longed for a drink from home.",
+ "big_idea": "Costly love shouldn't be gulped down carelessly. Notice what it cost, honor it, and turn it into worship.",
+ "frame": "Parents pour out all day: sleep, patience, the tenth cup of water at bedtime. Little ones mostly drink it without noticing, and that's normal for a three-year-old. The slow work of parenting is helping them see the love behind the cup, and they learn it best by watching us notice the cost of what we receive. At Christmas the gifts pile up, and so does the temptation to gulp everything down. Behind it all stands Bethlehem's greater Son, who poured out His own life and, unlike David's water, invites us to receive it ({{Luke 22:20|Luke 22:20}}). Carry a posture of noticing today: see the cost, say thank you, and let gratitude turn toward God.",
+ "carry": {
+  "ref": "2 Samuel 23:16-17",
+  "display": "2 Samuel 23:16–17",
+  "text": "So the three mighty men broke through the Philistine camp, drew water from the well near the gate of Bethlehem, and brought it back to David. But he refused to drink it; instead, he poured it out to the LORD, saying, “Far be it from me, O LORD, to do this! Is this not the blood of the men who risked their lives?” So he refused to drink it. Such were the exploits of the three mighty men."
+ },
+ "glance": [
+  {
+   "verses": "13-14",
+   "head": "David Hiding, Bethlehem Held",
+   "line": "David hides in a stronghold while Philistine troops occupy his hometown of Bethlehem."
+  },
+  {
+   "verses": "15-16a",
+   "head": "A Longing Answered",
+   "line": "David wishes aloud for water from Bethlehem's well, and three of his men break through enemy lines to get it."
+  },
+  {
+   "verses": "16b-17",
+   "head": "Poured Out to the LORD",
+   "line": "Seeing what it cost them, David refuses to drink and pours the water out as an offering to God."
+  }
+ ],
+ "understand": [
+  "This scene sits near the end of David's story, in a list honoring his mighty men, but it reaches back to his early days. The cave of Adullam was where David hid when he was on the run, gathering a band of loyal followers ({{1 Samuel 22:1-2|1 Samuel 22:1–2}}). The Philistines camping in the Valley of Rephaim fits the battles soon after David became king ({{2 Samuel 5:17-18|2 Samuel 5:17–18}}). Either way, enemy soldiers now held Bethlehem, the town where David grew up.",
+  "That's why this story belongs in our Christmas month. Yesterday Joseph and Mary walked to Bethlehem because Joseph was from the house of David. Bethlehem was David's town, and the prophet Micah promised that a ruler would one day come from there ({{Micah 5:2|Micah 5:2}}). David's homesick sigh for water from the well by the gate is a glimpse of a town waiting for its true King.",
+  "The heart of the story is what David does with the water. He doesn't sip it or set it aside. He pours it out to the LORD, the way a drink offering was poured out in Israel's worship ({{Numbers 28:7|Numbers 28:7}}). God's law said blood carries life and belongs to Him ({{Leviticus 17:11|Leviticus 17:11}}). David sees this water as his men's very lives, so he gives it to the only One worthy of something that costly.",
+  "Here the story points ahead. A Son of David born in Bethlehem would pour out His own blood, not water. And where David refused to drink what cost his men their lives, Jesus hands us the cup and tells us to receive it ({{Luke 22:20|Luke 22:20}}). He is also the One who offers living water that truly satisfies ({{John 4:13-14|John 4:13–14}})."
+ ],
+ "word": {
+  "term": "nasak",
+  "english": "poured it out",
+  "gloss": "A Hebrew verb used for pouring out a drink offering before God. David turns a cup of water into an act of worship, treating it as something holy."
+ },
+ "glow": [
+  "the well near the gate of Bethlehem",
+  "he poured it out to the LORD",
+  "the men who risked their lives",
+  "poured it out"
+ ],
+ "steps": {
+  "god": {
+   "short": "Before your first glass of water, thank Jesus for what His life cost.",
+   "full": "When you pour your first glass of water today, pause before drinking. Thank Jesus by name for one specific thing His poured-out life has given you.",
+   "why": "Jesus poured out His blood for us and invites us to receive it. {{Luke 22:20|Luke 22:20}}"
+  },
+  "together": {
+   "short": "Name one thing your spouse gave up for the kids this week; say thanks.",
+   "full": "Before you part this morning, each of you name one thing the other gave up for the kids this week, and simply say thank you.",
+   "why": ""
+  },
+  "others": {
+   "short": "Help your child name who gave them something today, then thank them together.",
+   "full": "When your child is handed a snack, a toy, or help today, point to the person behind it (Grandma made this, Daddy fixed that) and say thank you together.",
+   "why": "David honored the cost behind the gift instead of taking it for granted. {{2 Samuel 23:17|2 Samuel 23:17}}"
+  }
+ },
+ "tonight": "In a season full of gifts, how do we want our kids to learn what love costs, and what will they see in how we receive things?",
+ "more": [
+  {
+   "ref": "1 Samuel 22:1-2",
+   "display": "1 Samuel 22:1–2",
+   "line": "How David's ragtag band first gathered at Adullam"
+  },
+  {
+   "ref": "Micah 5:2-4",
+   "display": "Micah 5:2–4",
+   "line": "The ruler promised to come from Bethlehem"
+  },
+  {
+   "ref": "John 4:7-14",
+   "display": "John 4:7–14",
+   "line": "Jesus asks for a drink and offers living water"
+  }
+ ],
+ "tomorrow": {
+  "ref": "Isaiah 12:1-6",
+  "display": "The Christmas Story: Isaiah 12:1–6"
+ },
+ "generated_by": "claude-opus-5-5",
+ "built_at": "2026-12-06T12:49:31-05:00",
+ "nativity": {
+  "day": 7,
+  "ref": "2 Samuel 23:13-17",
+  "pieces": [
+   "well"
+  ],
+  "scene": "town",
+  "kid_ref": "2 Samuel 23:15",
+  "title": "A Drink of Water",
+  "story": [
+   "Bethlehem had a well. A well is a deep hole where people get water.",
+   "Long ago, King David grew up in Bethlehem, and he loved the water from this town's well.",
+   "After a long trip, a cool drink is so good!"
+  ],
+  "do": "Put the well in the town. Pretend to take a big drink. Ahh!",
+  "cast": [
+   [
+    "mary",
+    26,
+    8,
+    32
+   ],
+   [
+    "joseph",
+    40,
+    8,
+    34
+   ],
+   [
+    "well",
+    66,
+    5,
+    30
+   ]
+  ],
+  "total": 25,
+  "pieces_info": {
+   "stable": {
+    "name": "the stable",
+    "find": "the stable with the star on top"
+   },
+   "angel1": {
+    "name": "the angel in purple",
+    "find": "the angel in the purple dress"
+   },
+   "mary": {
+    "name": "Mary",
+    "find": "Mary, with her green head covering"
+   },
+   "joseph": {
+    "name": "Joseph",
+    "find": "Joseph, with his white head wrap"
+   },
+   "sack": {
+    "name": "the sack",
+    "find": "the little brown sack"
+   },
+   "donkey": {
+    "name": "the donkey",
+    "find": "the brown donkey"
+   },
+   "well": {
+    "name": "the well",
+    "find": "the stone well with blue water"
+   },
+   "crank": {
+    "name": "the well handle",
+    "find": "the wooden handle with the rope"
+   },
+   "bucket": {
+    "name": "the bucket",
+    "find": "the little bucket of water"
+   },
+   "manger": {
+    "name": "the manger",
+    "find": "the wooden manger box"
+   },
+   "hay": {
+    "name": "the hay",
+    "find": "the bale of hay"
+   },
+   "fence1": {
+    "name": "a fence",
+    "find": "a black fence"
+   },
+   "fence2": {
+    "name": "the other fence",
+    "find": "the other black fence"
+   },
+   "sheep": {
+    "name": "the sheep",
+    "find": "the fluffy sheep"
+   },
+   "shepherd": {
+    "name": "the shepherd",
+    "find": "the shepherd holding a lamb"
+   },
+   "lamb": {
+    "name": "the little lamb",
+    "find": "the little lamb lying down"
+   },
+   "ram": {
+    "name": "the big sheep",
+    "find": "the big sheep with curly horns"
+   },
+   "angel2": {
+    "name": "the angel in blue",
+    "find": "the angel in the blue dress"
+   },
+   "camel": {
+    "name": "the camel",
+    "find": "the camel"
+   },
+   "king1": {
+    "name": "the first wise man",
+    "find": "the wise man with the shiny crown"
+   },
+   "king2": {
+    "name": "the second wise man",
+    "find": "the wise man with the gold hat"
+   },
+   "king3": {
+    "name": "the third wise man",
+    "find": "the wise man in green"
+   },
+   "gift1": {
+    "name": "the treasure chest",
+    "find": "the treasure chest with gold trim"
+   },
+   "baby": {
+    "name": "baby Jesus",
+    "find": "baby Jesus"
+   },
+   "gift2": {
+    "name": "the gift box",
+    "find": "the shiny silver gift box"
+   }
+  },
+  "placed_before": [
+   "stable",
+   "angel1",
+   "mary",
+   "joseph",
+   "sack",
+   "donkey"
+  ]
+ }
+}
