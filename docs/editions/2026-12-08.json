@@ -1,0 +1,289 @@
+{
+ "date": "2026-12-08",
+ "weekday_line": "Tuesday, December 8",
+ "series": "The Christmas Story",
+ "series_day": 8,
+ "kind": "advent",
+ "track": null,
+ "track_name": "The Christmas Story",
+ "segment": -1,
+ "pos": {
+  "b": 22,
+  "c": 12,
+  "v_end": 6
+ },
+ "life_area": "worry and trust",
+ "church_season": "Advent",
+ "natural_season": "autumn",
+ "chips": [
+  {
+   "label": "Christmas Eve",
+   "when": "in 16 days",
+   "days": 16
+  },
+  {
+   "label": "Christmas",
+   "when": "in 17 days",
+   "days": 17
+  },
+  {
+   "label": "New Year's Eve",
+   "when": "in 23 days",
+   "days": 23
+  }
+ ],
+ "ref": "Isaiah 12:1-6",
+ "ref_display": "Isaiah 12:1–6",
+ "verses": [
+  [
+   1,
+   "In that day you will say: “O LORD, I will praise You. Although You were angry with me, Your anger has turned away, and You have comforted me."
+  ],
+  [
+   2,
+   "Surely God is my salvation; I will trust and not be afraid. For the LORD GOD is my strength and my song, and He also has become my salvation.”"
+  ],
+  [
+   3,
+   "With joy you will draw water from the springs of salvation,"
+  ],
+  [
+   4,
+   "and on that day you will say: “Give praise to the LORD; proclaim His name! Make His works known among the peoples; declare that His name is exalted."
+  ],
+  [
+   5,
+   "Sing to the LORD, for He has done glorious things. Let this be known in all the earth."
+  ],
+  [
+   6,
+   "Cry out and sing, O citizen of Zion, for great among you is the Holy One of Israel.”"
+  ]
+ ],
+ "title": "Springs of Salvation",
+ "season_line": "Isaiah has just promised a King from Jesse's family tree, and now he hands God's people the song they will sing when that King comes.",
+ "big_idea": "Fear loosens its grip when God Himself, not our plans or our strength, becomes our salvation and our song.",
+ "frame": "Most worry is quiet math: if this goes wrong, then that, then that. Isaiah gives a different answer. He doesn't say God will hand us strength to manage things. He says the LORD Himself is our strength, and He Himself has become our salvation. That is what Christmas means. The baby in Bethlehem is named Jesus because God came in person to save, as the angel told Joseph in {{Matthew 1:21|Matthew 1:21}}. So carry this into today: when a worry starts its math, answer it with a Person. Draw from Him again and again, the way you'd go back to a well.",
+ "carry": {
+  "ref": "Isaiah 12:2",
+  "display": "Isaiah 12:2",
+  "text": "Surely God is my salvation; I will trust and not be afraid. For the LORD GOD is my strength and my song, and He also has become my salvation.”"
+ },
+ "glance": [
+  {
+   "verses": "1-2",
+   "head": "A Personal Song",
+   "line": "One forgiven person thanks God that His anger has turned to comfort, and chooses trust over fear."
+  },
+  {
+   "verses": "3",
+   "head": "Drawing Joyful Water",
+   "line": "God's people draw joy from His salvation the way the thirsty draw water from a spring."
+  },
+  {
+   "verses": "4-6",
+   "head": "Tell the World",
+   "line": "The song turns outward, calling everyone to know what God has done, because the Holy One lives among His people."
+  }
+ ],
+ "understand": [
+  "Isaiah preached in Jerusalem about 700 years before Jesus, while the small nation of Judah lived under the shadow of mighty Assyria. His first eleven chapters swing between warning and hope. Chapter 11 ends with a promise: a fresh shoot would grow from the stump of Jesse, King David's father, a King full of God's Spirit ({{Isaiah 11:1-10|Isaiah 11:1–10}}). Chapter 12 is the hymn that closes this whole section. It's the song for that day when the promised King has come.",
+  "Verse 2 echoes the song Moses and Israel sang after crossing the Red Sea ({{Exodus 15:1-2|Exodus 15:1–2}}). Isaiah is telling a scared people that God will rescue them again, in a new exodus even bigger than the first. Notice the order of verse 1. Before there is comfort, there is an honest admission that God was angry about real sin. The comfort is real because the anger was real, and God Himself turned it away.",
+  "Yesterday we read about David longing for water from Bethlehem's well. In a dry land, a spring meant life. Isaiah pictures salvation as a spring you can keep drawing from with joy. Centuries later, at a festival where water was poured out in the temple, Jesus stood up and invited anyone thirsty to come to Him and drink ({{John 7:37-39|John 7:37–39}}). The spring Isaiah sang about turned out to be a Person.",
+  "The song can't stay private. Verses 4 and 5 send it out to the peoples and all the earth. The reason comes in verse 6: the Holy One of Israel is great among you. That is a hint of Immanuel, God with us ({{Isaiah 7:14|Isaiah 7:14}}), fulfilled when the Word became flesh and lived among us ({{John 1:14|John 1:14}})."
+ ],
+ "word": {
+  "term": "yeshuah",
+  "english": "salvation",
+  "gloss": "Yeshuah means rescue or deliverance, being brought out of danger into safety. It comes from the same Hebrew root as the name Yeshua, which we know as Jesus. Every time Isaiah sings salvation here, he is singing close to the name of the coming Savior."
+ },
+ "glow": [
+  "I will trust and not be afraid",
+  "the LORD GOD is my strength and my song",
+  "With joy you will draw water from the springs of salvation",
+  "salvation"
+ ],
+ "steps": {
+  "god": {
+   "short": "When a worry hits today, pray verse 2 aloud, naming that worry.",
+   "full": "Each time a specific worry shows up today, stop and pray verse 2 out loud, adding the worry by name: Lord, about this, I will trust and not be afraid. Treat it like going back to the well, as often as you need.",
+   "why": "Isaiah's song echoes Israel's first rescue song in {{Exodus 15:2|Exodus 15:2}}; God has done this before."
+  },
+  "together": {
+   "short": "Name one worry each, then say verse 2's middle line together.",
+   "full": "Before you head out, each of you name one thing you're worried about today in a single sentence. Then say together: I will trust and not be afraid.",
+   "why": ""
+  },
+  "others": {
+   "short": "Tell an anxious friend one specific thing God has done for you.",
+   "full": "Think of a friend or family member who is carrying worry right now. Send them a short message telling one real thing God has done for you, not advice, just your story.",
+   "why": "Verse 4 calls us to make His works known, and Jesus sends His people to tell the good news in {{Mark 5:19|Mark 5:19}}."
+  }
+ },
+ "tonight": "What worry pulled at you most today, and where did you see God as your strength in it, even a little?",
+ "more": [
+  {
+   "ref": "Exodus 15:1-2",
+   "display": "Exodus 15:1–2",
+   "line": "The first rescue song Isaiah echoes."
+  },
+  {
+   "ref": "John 7:37-39",
+   "display": "John 7:37–39",
+   "line": "Jesus offers Himself as the spring for the thirsty."
+  },
+  {
+   "ref": "Isaiah 11:1-10",
+   "display": "Isaiah 11:1–10",
+   "line": "The promised King this song celebrates."
+  }
+ ],
+ "tomorrow": {
+  "ref": "John 4:7-14",
+  "display": "The Christmas Story: John 4:7–14"
+ },
+ "generated_by": "claude-opus-5-5",
+ "built_at": "2026-12-07T17:46:07-05:00",
+ "nativity": {
+  "day": 8,
+  "ref": "Isaiah 12:1-6",
+  "pieces": [
+   "crank"
+  ],
+  "scene": "town",
+  "kid_ref": "Isaiah 12:3",
+  "title": "Round and Round",
+  "story": [
+   "This is the handle and rope for the well.",
+   "You turn it round and round, and up comes a bucket of water!",
+   "The Bible says God's people will pull up water with joy, because God takes care of them."
+  ],
+  "do": "Put the handle on the well. Turn it round and round: pull, pull, pull!",
+  "cast": [
+   [
+    "well",
+    44,
+    5,
+    34
+   ],
+   [
+    "crank",
+    68,
+    5,
+    20
+   ]
+  ],
+  "total": 25,
+  "pieces_info": {
+   "stable": {
+    "name": "the stable",
+    "find": "the stable with the star on top"
+   },
+   "angel1": {
+    "name": "the angel in purple",
+    "find": "the angel in the purple dress"
+   },
+   "mary": {
+    "name": "Mary",
+    "find": "Mary, with her green head covering"
+   },
+   "joseph": {
+    "name": "Joseph",
+    "find": "Joseph, with his white head wrap"
+   },
+   "sack": {
+    "name": "the sack",
+    "find": "the little brown sack"
+   },
+   "donkey": {
+    "name": "the donkey",
+    "find": "the brown donkey"
+   },
+   "well": {
+    "name": "the well",
+    "find": "the stone well with blue water"
+   },
+   "crank": {
+    "name": "the well handle",
+    "find": "the wooden handle with the rope"
+   },
+   "bucket": {
+    "name": "the bucket",
+    "find": "the little bucket of water"
+   },
+   "manger": {
+    "name": "the manger",
+    "find": "the wooden manger box"
+   },
+   "hay": {
+    "name": "the hay",
+    "find": "the bale of hay"
+   },
+   "fence1": {
+    "name": "a fence",
+    "find": "a black fence"
+   },
+   "fence2": {
+    "name": "the other fence",
+    "find": "the other black fence"
+   },
+   "sheep": {
+    "name": "the sheep",
+    "find": "the fluffy sheep"
+   },
+   "shepherd": {
+    "name": "the shepherd",
+    "find": "the shepherd holding a lamb"
+   },
+   "lamb": {
+    "name": "the little lamb",
+    "find": "the little lamb lying down"
+   },
+   "ram": {
+    "name": "the big sheep",
+    "find": "the big sheep with curly horns"
+   },
+   "angel2": {
+    "name": "the angel in blue",
+    "find": "the angel in the blue dress"
+   },
+   "camel": {
+    "name": "the camel",
+    "find": "the camel"
+   },
+   "king1": {
+    "name": "the first wise man",
+    "find": "the wise man with the shiny crown"
+   },
+   "king2": {
+    "name": "the second wise man",
+    "find": "the wise man with the gold hat"
+   },
+   "king3": {
+    "name": "the third wise man",
+    "find": "the wise man in green"
+   },
+   "gift1": {
+    "name": "the treasure chest",
+    "find": "the treasure chest with gold trim"
+   },
+   "baby": {
+    "name": "baby Jesus",
+    "find": "baby Jesus"
+   },
+   "gift2": {
+    "name": "the gift box",
+    "find": "the shiny silver gift box"
+   }
+  },
+  "placed_before": [
+   "stable",
+   "angel1",
+   "mary",
+   "joseph",
+   "sack",
+   "donkey",
+   "well"
+  ]
+ }
+}
