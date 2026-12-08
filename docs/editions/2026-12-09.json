@@ -1,0 +1,303 @@
+{
+ "date": "2026-12-09",
+ "weekday_line": "Wednesday, December 9",
+ "series": "The Christmas Story",
+ "series_day": 9,
+ "kind": "advent",
+ "track": null,
+ "track_name": "The Christmas Story",
+ "segment": -1,
+ "pos": {
+  "b": 42,
+  "c": 4,
+  "v_end": 14
+ },
+ "life_area": "sharing faith",
+ "church_season": "Advent",
+ "natural_season": "autumn",
+ "chips": [
+  {
+   "label": "Christmas Eve",
+   "when": "in 15 days",
+   "days": 15
+  },
+  {
+   "label": "Christmas",
+   "when": "in 16 days",
+   "days": 16
+  },
+  {
+   "label": "New Year's Eve",
+   "when": "in 22 days",
+   "days": 22
+  }
+ ],
+ "ref": "John 4:7-14",
+ "ref_display": "John 4:7–14",
+ "verses": [
+  [
+   7,
+   "When a Samaritan woman came to draw water, Jesus said to her, “Give Me a drink.”"
+  ],
+  [
+   8,
+   "(His disciples had gone into the town to buy food.)"
+  ],
+  [
+   9,
+   "“You are a Jew,” said the woman. “How can You ask for a drink from me, a Samaritan woman?” (For Jews do not associate with Samaritans.)"
+  ],
+  [
+   10,
+   "Jesus answered, “If you knew the gift of God and who is asking you for a drink, you would have asked Him, and He would have given you living water.”"
+  ],
+  [
+   11,
+   "“Sir,” the woman replied, “You have nothing to draw with and the well is deep. Where then will You get this living water?"
+  ],
+  [
+   12,
+   "Are You greater than our father Jacob, who gave us this well and drank from it himself, as did his sons and his livestock?”"
+  ],
+  [
+   13,
+   "Jesus said to her, “Everyone who drinks this water will be thirsty again."
+  ],
+  [
+   14,
+   "But whoever drinks the water I give him will never thirst. Indeed, the water I give him will become in him a fount of water springing up to eternal life.”"
+  ]
+ ],
+ "title": "The Gift of God",
+ "season_line": "We step ahead from the manger to a well in Samaria, where the baby of Bethlehem, now grown and tired from the road, asks a stranger for a drink.",
+ "big_idea": "Jesus is the gift our deepest thirst is looking for, and He often offers Himself through an ordinary conversation.",
+ "frame": "Most of us run on wells that keep running dry: a good week, a full calendar, a holiday that finally goes right. Christmas reminds us that God's answer to that thirst is a Person, His Son, given freely ({{John 3:16|John 3:16}}). That changes how we share our faith. Jesus didn't open with a lecture. He opened with a need, a question, and a cup of water across a line no one else would cross. Carry that posture today: curious, humble, willing to be the one who asks first, and confident that what you have in Jesus is living water worth offering.",
+ "carry": {
+  "ref": "John 4:10",
+  "display": "John 4:10",
+  "text": "Jesus answered, “If you knew the gift of God and who is asking you for a drink, you would have asked Him, and He would have given you living water.”"
+ },
+ "glance": [
+  {
+   "verses": "7-9",
+   "head": "A Request Across Lines",
+   "line": "Jesus, a Jew, asks a Samaritan woman for a drink, and she is stunned that He would speak to her at all."
+  },
+  {
+   "verses": "10-12",
+   "head": "The Gift She Didn't Know",
+   "line": "Jesus offers her living water, and she wonders how He could, since He has no bucket and Jacob's well is deep."
+  },
+  {
+   "verses": "13-14",
+   "head": "Water That Never Runs Out",
+   "line": "Well water leaves you thirsty again, but the water Jesus gives becomes a spring of eternal life inside you."
+  }
+ ],
+ "understand": [
+  "Jesus is traveling from Judea back to Galilee and cuts through Samaria. Worn out, He sits by Jacob's well near the town of Sychar around noon ({{John 4:4-6|John 4:4–6}}). Samaritans came from the mixed population left after Assyria conquered northern Israel ({{2 Kings 17:24-41|2 Kings 17:24–41}}). They worshiped on their own mountain, and Jews and Samaritans had despised each other for centuries. A Jewish teacher talking alone with a Samaritan woman, and asking to drink from her jar, broke every rule.",
+  "Notice how Jesus begins. The eternal Word who became flesh ({{John 1:14|John 1:14}}) is genuinely thirsty, and He lets Himself need something from her. Then He turns the conversation: the real need is hers, and the real gift is His. Just one chapter earlier John told us God so loved the world that He gave His Son ({{John 3:16|John 3:16}}). The gift of God she doesn't yet recognize is sitting right in front of her.",
+  "She hears Jesus literally: no bucket, a deep well, and a famous ancestor who dug it. Her question about Jacob is full of irony, because yes, He is far greater. This week's thread has followed water, from David's longing for Bethlehem's well ({{2 Samuel 23:15|2 Samuel 23:15}}) to Isaiah's springs of salvation. Long before, God called Himself the fountain His people had abandoned for leaky cisterns ({{Jeremiah 2:13|Jeremiah 2:13}}). Later Jesus explains that the living water is the Holy Spirit, given to everyone who believes in Him ({{John 7:37-39|John 7:37–39}})."
+ ],
+ "word": {
+  "term": "zōn (hydōr zōn)",
+  "english": "living water",
+  "gloss": "In everyday Greek and Hebrew speech, living water meant fresh, flowing water from a spring, not still water stored in a cistern. The woman hears running water; Jesus means the very life of God poured into a person by His Spirit."
+ },
+ "glow": [
+  "If you knew the gift of God",
+  "Give Me a drink",
+  "a fount of water springing up to eternal life",
+  "living water"
+ ],
+ "steps": {
+  "god": {
+   "short": "Name one dry well you've been drinking from, and ask Jesus for living water.",
+   "full": "Before the day speeds up, tell God honestly where you keep going back for satisfaction that doesn't last. Then pray John 4:10 back to Him: ask Him for the living water He promised to give.",
+   "why": "God invites the thirsty to come and drink freely in {{Isaiah 55:1-3|Isaiah 55:1–3}}."
+  },
+  "together": {
+   "short": "Tell each other one way Jesus has refreshed you this year.",
+   "full": "Over coffee, each finish this sentence out loud: This year, Jesus was living water to me when… That's it. One sentence each.",
+   "why": ""
+  },
+  "others": {
+   "short": "Start a conversation like Jesus did: ask someone a real question and listen.",
+   "full": "Pick someone you usually pass by: a cashier, a coworker from a different background, a neighbor you barely know. Ask them something real, or even ask for a small help, and listen well. If the door opens, be ready to share where your hope comes from.",
+   "why": "Be ready to explain your hope, with gentleness and respect, as {{1 Peter 3:15|1 Peter 3:15}} urges."
+  }
+ },
+ "tonight": "Who in our life seems to be drawing from a well that keeps running dry, and what would it look like to start a conversation with them by asking, not telling?",
+ "more": [
+  {
+   "ref": "Jeremiah 2:13",
+   "display": "Jeremiah 2:13",
+   "line": "God as the spring His people abandoned."
+  },
+  {
+   "ref": "John 7:37-39",
+   "display": "John 7:37–39",
+   "line": "Jesus explains living water is the Spirit."
+  },
+  {
+   "ref": "Revelation 22:17",
+   "display": "Revelation 22:17",
+   "line": "Scripture ends with a free invitation to drink."
+  }
+ ],
+ "tomorrow": {
+  "ref": "Philippians 2:5-8",
+  "display": "The Christmas Story: Philippians 2:5–8"
+ },
+ "generated_by": "claude-opus-5-5",
+ "built_at": "2026-12-08T16:18:57-05:00",
+ "nativity": {
+  "day": 9,
+  "ref": "John 4:7-14",
+  "pieces": [
+   "bucket"
+  ],
+  "scene": "town",
+  "kid_ref": "John 4:14",
+  "title": "Water That Never Runs Out",
+  "story": [
+   "Here is a little bucket for water.",
+   "When Jesus grew up, He talked about a special kind of water.",
+   "Not water for our tummies, but His love, that fills our hearts and never runs out!"
+  ],
+  "do": "Pretend to pour the water: splash! Then give a big hug, because Jesus' love fills us up.",
+  "cast": [
+   [
+    "well",
+    32,
+    5,
+    30
+   ],
+   [
+    "crank",
+    52,
+    5,
+    15
+   ],
+   [
+    "bucket",
+    72,
+    5,
+    17
+   ]
+  ],
+  "total": 25,
+  "pieces_info": {
+   "stable": {
+    "name": "the stable",
+    "find": "the stable with the star on top"
+   },
+   "angel1": {
+    "name": "the angel in purple",
+    "find": "the angel in the purple dress"
+   },
+   "mary": {
+    "name": "Mary",
+    "find": "Mary, with her green head covering"
+   },
+   "joseph": {
+    "name": "Joseph",
+    "find": "Joseph, with his white head wrap"
+   },
+   "sack": {
+    "name": "the sack",
+    "find": "the little brown sack"
+   },
+   "donkey": {
+    "name": "the donkey",
+    "find": "the brown donkey"
+   },
+   "well": {
+    "name": "the well",
+    "find": "the stone well with blue water"
+   },
+   "crank": {
+    "name": "the well handle",
+    "find": "the wooden handle with the rope"
+   },
+   "bucket": {
+    "name": "the bucket",
+    "find": "the little bucket of water"
+   },
+   "manger": {
+    "name": "the manger",
+    "find": "the wooden manger box"
+   },
+   "hay": {
+    "name": "the hay",
+    "find": "the bale of hay"
+   },
+   "fence1": {
+    "name": "a fence",
+    "find": "a black fence"
+   },
+   "fence2": {
+    "name": "the other fence",
+    "find": "the other black fence"
+   },
+   "sheep": {
+    "name": "the sheep",
+    "find": "the fluffy sheep"
+   },
+   "shepherd": {
+    "name": "the shepherd",
+    "find": "the shepherd holding a lamb"
+   },
+   "lamb": {
+    "name": "the little lamb",
+    "find": "the little lamb lying down"
+   },
+   "ram": {
+    "name": "the big sheep",
+    "find": "the big sheep with curly horns"
+   },
+   "angel2": {
+    "name": "the angel in blue",
+    "find": "the angel in the blue dress"
+   },
+   "camel": {
+    "name": "the camel",
+    "find": "the camel"
+   },
+   "king1": {
+    "name": "the first wise man",
+    "find": "the wise man with the shiny crown"
+   },
+   "king2": {
+    "name": "the second wise man",
+    "find": "the wise man with the gold hat"
+   },
+   "king3": {
+    "name": "the third wise man",
+    "find": "the wise man in green"
+   },
+   "gift1": {
+    "name": "the treasure chest",
+    "find": "the treasure chest with gold trim"
+   },
+   "baby": {
+    "name": "baby Jesus",
+    "find": "baby Jesus"
+   },
+   "gift2": {
+    "name": "the gift box",
+    "find": "the shiny silver gift box"
+   }
+  },
+  "placed_before": [
+   "stable",
+   "angel1",
+   "mary",
+   "joseph",
+   "sack",
+   "donkey",
+   "well",
+   "crank"
+  ]
+ }
+}
