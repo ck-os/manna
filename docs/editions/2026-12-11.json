@@ -1,0 +1,279 @@
+{
+ "date": "2026-12-11",
+ "weekday_line": "Friday, December 11",
+ "series": "The Christmas Story",
+ "series_day": 11,
+ "kind": "advent",
+ "track": null,
+ "track_name": "The Christmas Story",
+ "segment": -1,
+ "pos": {
+  "b": 39,
+  "c": 11,
+  "v_end": 30
+ },
+ "life_area": "rest and pace",
+ "church_season": "Advent",
+ "natural_season": "autumn",
+ "chips": [
+  {
+   "label": "Christmas Eve",
+   "when": "in 13 days",
+   "days": 13
+  },
+  {
+   "label": "Christmas",
+   "when": "in 14 days",
+   "days": 14
+  },
+  {
+   "label": "New Year's Eve",
+   "when": "in 20 days",
+   "days": 20
+  }
+ ],
+ "ref": "Matthew 11:28-30",
+ "ref_display": "Matthew 11:28–30",
+ "verses": [
+  [
+   28,
+   "Come to Me, all you who are weary and burdened, and I will give you rest."
+  ],
+  [
+   29,
+   "Take My yoke upon you and learn from Me, for I am gentle and humble in heart, and you will find rest for your souls."
+  ],
+  [
+   30,
+   "For My yoke is easy and My burden is light.”"
+  ]
+ ],
+ "title": "Rest for Your Souls",
+ "season_line": "In the middle of a crowded chapter of doubt and pushback, Jesus turns to tired people and opens His arms.",
+ "big_idea": "Jesus doesn't add to our load; He invites us to walk beside Him, and His company is rest.",
+ "frame": "December can turn even good things into a heavy load: one more event, one more gift, one more thing to make special. Jesus doesn't answer that by handing us a better system. He offers Himself, and He tells us what He's like: gentle and humble in heart. That heart was on display from the start, when the King of heaven was laid on hay in a feeding trough ({{Luke 2:7|Luke 2:7}}), and it's the same heart Paul described yesterday in {{Philippians 2:5-8|Philippians 2:5–8}}. Today, try to set your pace by His. Do the next thing beside Him, unhurried, and let Him carry what you can't.",
+ "carry": {
+  "ref": "Matthew 11:28",
+  "display": "Matthew 11:28",
+  "text": "Come to Me, all you who are weary and burdened, and I will give you rest."
+ },
+ "glance": [
+  {
+   "verses": "28",
+   "head": "Come and Rest",
+   "line": "Jesus invites everyone who is worn out and weighed down to come to Him for rest."
+  },
+  {
+   "verses": "29",
+   "head": "Take and Learn",
+   "line": "He calls us to take His yoke and learn from Him, because His heart is gentle and humble."
+  },
+  {
+   "verses": "30",
+   "head": "A Yoke That Fits",
+   "line": "Life with Jesus still has a yoke, but it is kind and its weight is light."
+  }
+ ],
+ "understand": [
+  "These verses close a hard chapter. John the Baptist, sitting in prison, has sent to ask whether Jesus is really the One ({{Matthew 11:2-6|Matthew 11:2–6}}). Whole towns have watched His miracles and shrugged ({{Matthew 11:20-24|Matthew 11:20–24}}). Then Jesus thanks the Father for hiding these things from the clever and showing them to little children ({{Matthew 11:25-27|Matthew 11:25–27}}). Right after that, He opens the door wide: come, all you who are weary.",
+  "A yoke was the wooden beam that joined two oxen so they could pull together. Teachers in Jesus' day also spoke of taking on someone's yoke, meaning living under their teaching. Many religious leaders had piled heavy rules onto people's shoulders without lifting a finger to help ({{Matthew 23:4|Matthew 23:4}}). Jesus offers a different yoke, and Himself as the teacher walking right beside us.",
+  "The phrase rest for your souls echoes God's call through Jeremiah to walk in the old, good path ({{Jeremiah 6:16|Jeremiah 6:16}}). Israel refused it. Now Jesus says that path runs through Him. This is the Christmas story from the inside: the promised King came not to drive people harder but to be gentle with them, which is why He came small, poor, and lowly ({{Zechariah 9:9|Zechariah 9:9}})."
+ ],
+ "word": {
+  "term": "chrēstos",
+  "english": "easy",
+  "gloss": "The Greek word usually means kind, good, or well-suited. It pictures a yoke carved to fit the shoulders well, so it doesn't rub and wound. Jesus' way isn't effortless, but it fits us and it is kind."
+ },
+ "glow": [
+  "I will give you rest",
+  "gentle and humble in heart",
+  "My burden is light",
+  "easy"
+ ],
+ "steps": {
+  "god": {
+   "short": "Pray verse 28 slowly, naming the one burden pressing hardest today.",
+   "full": "Sometime this morning, read verse 28 aloud and then tell Jesus plainly the single thing weighing on you most. Come back to the verse whenever that weight returns today.",
+   "why": "Jesus invites the weary to come, not to tidy up first ({{Matthew 11:28|Matthew 11:28}})."
+  },
+  "together": {
+   "short": "Each name one thing you'll let go of this week.",
+   "full": "Before you leave, each of you say one thing on this week's plate you're willing to drop or do more simply. Just say it; no need to fix the whole calendar.",
+   "why": "His burden is light, so we can set down some of ours ({{Matthew 11:30|Matthew 11:30}})."
+  },
+  "others": {
+   "short": "Take one small task off a tired parent's or friend's plate.",
+   "full": "Think of someone visibly worn out this season, like a young mom, a caregiver, or a stretched coworker. Quietly take one small thing off their load today: a meal, a ride, a covered errand.",
+   "why": "Bearing one another's burdens is how we live out Christ's way ({{Galatians 6:2|Galatians 6:2}})."
+  }
+ },
+ "tonight": "Where are we pulling a yoke this December that Jesus never asked us to carry?",
+ "more": [
+  {
+   "ref": "Jeremiah 6:16",
+   "display": "Jeremiah 6:16",
+   "line": "The old path where souls find rest"
+  },
+  {
+   "ref": "Luke 2:1-7",
+   "display": "Luke 2:1–7",
+   "line": "The gentle King laid on hay"
+  },
+  {
+   "ref": "Isaiah 40:28-31",
+   "display": "Isaiah 40:28–31",
+   "line": "God gives strength to the weary"
+  }
+ ],
+ "tomorrow": {
+  "ref": "Ruth 2:1-12",
+  "display": "The Christmas Story: Ruth 2:1–12"
+ },
+ "generated_by": "claude-opus-5-5",
+ "built_at": "2026-12-10T13:57:02-05:00",
+ "nativity": {
+  "day": 11,
+  "ref": "Matthew 11:28-30",
+  "pieces": [
+   "hay"
+  ],
+  "scene": "town",
+  "kid_ref": "Matthew 11:28",
+  "title": "Soft Hay",
+  "story": [
+   "Here is a bale of hay. Animals love to eat hay!",
+   "Hay can make the manger soft and cozy for a baby.",
+   "When Jesus grew up, He said to come to Him when we're tired, and He will give us rest."
+  ],
+  "do": "Put the hay next to the manger. Now lie down and pretend to rest. Shhh...",
+  "cast": [
+   [
+    "manger",
+    38,
+    5,
+    20
+   ],
+   [
+    "hay",
+    64,
+    5,
+    22
+   ]
+  ],
+  "total": 25,
+  "pieces_info": {
+   "stable": {
+    "name": "the stable",
+    "find": "the stable with the star on top"
+   },
+   "angel1": {
+    "name": "the angel in purple",
+    "find": "the angel in the purple dress"
+   },
+   "mary": {
+    "name": "Mary",
+    "find": "Mary, with her green head covering"
+   },
+   "joseph": {
+    "name": "Joseph",
+    "find": "Joseph, with his white head wrap"
+   },
+   "sack": {
+    "name": "the sack",
+    "find": "the little brown sack"
+   },
+   "donkey": {
+    "name": "the donkey",
+    "find": "the brown donkey"
+   },
+   "well": {
+    "name": "the well",
+    "find": "the stone well with blue water"
+   },
+   "crank": {
+    "name": "the well handle",
+    "find": "the wooden handle with the rope"
+   },
+   "bucket": {
+    "name": "the bucket",
+    "find": "the little bucket of water"
+   },
+   "manger": {
+    "name": "the manger",
+    "find": "the wooden manger box"
+   },
+   "hay": {
+    "name": "the hay",
+    "find": "the bale of hay"
+   },
+   "fence1": {
+    "name": "a fence",
+    "find": "a black fence"
+   },
+   "fence2": {
+    "name": "the other fence",
+    "find": "the other black fence"
+   },
+   "sheep": {
+    "name": "the sheep",
+    "find": "the fluffy sheep"
+   },
+   "shepherd": {
+    "name": "the shepherd",
+    "find": "the shepherd holding a lamb"
+   },
+   "lamb": {
+    "name": "the little lamb",
+    "find": "the little lamb lying down"
+   },
+   "ram": {
+    "name": "the big sheep",
+    "find": "the big sheep with curly horns"
+   },
+   "angel2": {
+    "name": "the angel in blue",
+    "find": "the angel in the blue dress"
+   },
+   "camel": {
+    "name": "the camel",
+    "find": "the camel"
+   },
+   "king1": {
+    "name": "the first wise man",
+    "find": "the wise man with the shiny crown"
+   },
+   "king2": {
+    "name": "the second wise man",
+    "find": "the wise man with the gold hat"
+   },
+   "king3": {
+    "name": "the third wise man",
+    "find": "the wise man in green"
+   },
+   "gift1": {
+    "name": "the treasure chest",
+    "find": "the treasure chest with gold trim"
+   },
+   "baby": {
+    "name": "baby Jesus",
+    "find": "baby Jesus"
+   },
+   "gift2": {
+    "name": "the gift box",
+    "find": "the shiny silver gift box"
+   }
+  },
+  "placed_before": [
+   "stable",
+   "angel1",
+   "mary",
+   "joseph",
+   "sack",
+   "donkey",
+   "well",
+   "crank",
+   "bucket",
+   "manger"
+  ]
+ }
+}
