@@ -1,0 +1,302 @@
+{
+ "date": "2026-12-13",
+ "weekday_line": "Sunday, December 13",
+ "series": "The Christmas Story",
+ "series_day": 13,
+ "kind": "advent",
+ "track": null,
+ "track_name": "The Christmas Story",
+ "segment": -1,
+ "pos": {
+  "b": 18,
+  "c": 4,
+  "v_end": 8
+ },
+ "life_area": "worry and trust",
+ "church_season": "Advent",
+ "natural_season": "autumn",
+ "chips": [
+  {
+   "label": "Christmas Eve",
+   "when": "in 11 days",
+   "days": 11
+  },
+  {
+   "label": "Christmas",
+   "when": "in 12 days",
+   "days": 12
+  },
+  {
+   "label": "New Year's Eve",
+   "when": "in 18 days",
+   "days": 18
+  }
+ ],
+ "ref": "Psalm 4",
+ "ref_display": "Psalm 4",
+ "verses": [
+  [
+   1,
+   "For the choirmaster. With stringed instruments. A Psalm of David. Answer me when I call, O God of my righteousness! You have relieved my distress; show me grace and hear my prayer."
+  ],
+  [
+   2,
+   "How long, O men, will my honor be maligned? How long will you love vanity and seek after lies? Selah"
+  ],
+  [
+   3,
+   "Know that the LORD has set apart the godly for Himself; the LORD hears when I call to Him."
+  ],
+  [
+   4,
+   "Be angry, yet do not sin; on your bed, search your heart and be still. Selah"
+  ],
+  [
+   5,
+   "Offer the sacrifices of the righteous and trust in the LORD."
+  ],
+  [
+   6,
+   "Many ask, “Who can show us the good?” Shine the light of Your face upon us, O LORD."
+  ],
+  [
+   7,
+   "You have filled my heart with more joy than when grain and new wine abound."
+  ],
+  [
+   8,
+   "I will lie down and sleep in peace, for You alone, O LORD, make me dwell in safety."
+  ]
+ ],
+ "title": "Sleep in Peace",
+ "season_line": "On this Advent Sunday we step from Ruth's barley field to a night prayer by her great-grandson David, the king whose family line leads to Bethlehem.",
+ "big_idea": "Real peace at night doesn't come from solving everything; it comes from knowing the Lord is awake and keeping us.",
+ "frame": "Most worry shows up after dark, when the house is quiet and the mind starts replaying the day. David had real trouble too, people twisting his name and a crowd asking where any good could be found, yet he could lie down and sleep because God, not David, was keeping watch. That is the hope of Christmas in miniature: the light of God's face, which David prayed for, shone fully in the baby of Bethlehem ({{2 Corinthians 4:6|2 Corinthians 4:6}}), and angels announced peace to shepherds working the night shift ({{Luke 2:8-14|Luke 2:8–14}}). So carry today lightly. Name your worries honestly, bring them to the One who hears, and tonight let Him hold the night watch instead of you.",
+ "carry": {
+  "ref": "Psalm 4:8",
+  "display": "Psalm 4:8",
+  "text": "I will lie down and sleep in peace, for You alone, O LORD, make me dwell in safety."
+ },
+ "glance": [
+  {
+   "verses": "1",
+   "head": "A cry at nightfall",
+   "line": "David asks God to answer him, remembering how God has rescued him before."
+  },
+  {
+   "verses": "2-5",
+   "head": "A word to restless hearts",
+   "line": "He challenges those chasing lies, then counsels honest anger without sin, quiet stillness, and trust in the Lord."
+  },
+  {
+   "verses": "6-8",
+   "head": "Light, joy, and sleep",
+   "line": "While others wonder where good can be found, David asks for God's face, finds deep joy, and lies down in peace."
+  }
+ ],
+ "understand": [
+  "Yesterday Ruth found refuge under God's wings. Two generations later her great-grandson David wrote this psalm ({{Ruth 4:17|Ruth 4:17}}). Psalm 3 is a morning prayer and Psalm 4 an evening one, and many read them as a pair from a hard season when David's honor was under attack and lies were spreading about him.",
+  "In verses 2-5 David turns to the people stirring things up. Instead of firing back, he gives counsel: be angry, but don't let it become sin. Paul picks up this very line for Christians in {{Ephesians 4:26|Ephesians 4:26}}. Lying in bed is meant for honest heart-searching and stillness, not for replaying the argument. Selah is probably a musical pause, a cue to stop and let the words settle.",
+  "Verse 6 hears the crowd's anxious question, maybe in a lean year, about who can show us anything good. David's answer echoes the priestly blessing, asking God to make His face shine on His people ({{Numbers 6:24-26|Numbers 6:24–26}}). The joy God gives runs deeper than a full harvest, and safety belongs to the Lord alone.",
+  "This is where Christmas comes in. The face David longed to see shone in Jesus, God with us ({{John 1:14|John 1:14}}). And the grown Jesus could sleep in a boat during a storm ({{Mark 4:35-41|Mark 4:35–41}}), living out verse 8 because He trusted His Father completely."
+ ],
+ "word": {
+  "term": "shalom",
+  "english": "peace",
+  "gloss": "Shalom means more than calm. It is wholeness, everything as it should be under God's care, which is why David can sleep in shalom even with trouble still outside the door."
+ },
+ "glow": [
+  "the LORD hears when I call to Him",
+  "search your heart and be still",
+  "I will lie down and sleep in peace",
+  "peace"
+ ],
+ "steps": {
+  "god": {
+   "short": "Tonight, name your biggest worry to God, then pray verse 8 aloud.",
+   "full": "Before you sleep tonight, tell God plainly the one worry most likely to keep you awake. Then pray verse 8 aloud and choose to leave the night watch to Him.",
+   "why": "Jesus slept through the storm because He trusted His Father; read {{Mark 4:35-41|Mark 4:35–41}}."
+  },
+  "together": {
+   "short": "At lights-out, one of you prays verse 8 over you both.",
+   "full": "When you turn out the light tonight, one of you says, \"I will lie down and sleep in peace, for You alone, O LORD, make me dwell in safety.\" That's it.",
+   "why": ""
+  },
+  "others": {
+   "short": "At your child's bedtime, pray one line about God keeping them safe.",
+   "full": "As you tuck in your three-year-old tonight, maybe beside the new fence piece, tell them God stays awake while they sleep, and pray one simple sentence thanking Him for keeping them safe and snug.",
+   "why": "The Lord who keeps us never slumbers or sleeps; see {{Psalm 121:3-4|Psalm 121:3–4}}."
+  }
+ },
+ "tonight": "What's one thing that tends to keep you awake, and what would it look like to give it to God before we turn out the light?",
+ "more": [
+  {
+   "ref": "Psalm 3:1-6",
+   "display": "Psalm 3:1–6",
+   "line": "David's morning prayer, the companion to tonight's"
+  },
+  {
+   "ref": "Luke 2:8-14",
+   "display": "Luke 2:8–14",
+   "line": "Peace announced to shepherds in the night"
+  },
+  {
+   "ref": "Numbers 6:24-26",
+   "display": "Numbers 6:24–26",
+   "line": "The blessing David echoes in verse 6"
+  }
+ ],
+ "tomorrow": {
+  "ref": "John 10:11-16",
+  "display": "The Christmas Story: John 10:11–16"
+ },
+ "generated_by": "claude-opus-5-5",
+ "built_at": "2026-12-12T13:57:37-05:00",
+ "nativity": {
+  "day": 13,
+  "ref": "Psalm 4",
+  "pieces": [
+   "fence2"
+  ],
+  "scene": "fields",
+  "kid_ref": "Psalm 4:8",
+  "title": "Safe and Snug",
+  "story": [
+   "Here's another fence. Now the field is all ready!",
+   "Fences keep the animals safe at night.",
+   "The Bible says we can lie down and sleep in peace, because God keeps us safe."
+  ],
+  "do": "Set up both fences. Then curl up like a sleepy lamb. Night, night!",
+  "cast": [
+   [
+    "fence1",
+    28,
+    4,
+    28
+   ],
+   [
+    "fence2",
+    72,
+    4,
+    28
+   ]
+  ],
+  "total": 25,
+  "pieces_info": {
+   "stable": {
+    "name": "the stable",
+    "find": "the stable with the star on top"
+   },
+   "angel1": {
+    "name": "the angel in purple",
+    "find": "the angel in the purple dress"
+   },
+   "mary": {
+    "name": "Mary",
+    "find": "Mary, with her green head covering"
+   },
+   "joseph": {
+    "name": "Joseph",
+    "find": "Joseph, with his white head wrap"
+   },
+   "sack": {
+    "name": "the sack",
+    "find": "the little brown sack"
+   },
+   "donkey": {
+    "name": "the donkey",
+    "find": "the brown donkey"
+   },
+   "well": {
+    "name": "the well",
+    "find": "the stone well with blue water"
+   },
+   "crank": {
+    "name": "the well handle",
+    "find": "the wooden handle with the rope"
+   },
+   "bucket": {
+    "name": "the bucket",
+    "find": "the little bucket of water"
+   },
+   "manger": {
+    "name": "the manger",
+    "find": "the wooden manger box"
+   },
+   "hay": {
+    "name": "the hay",
+    "find": "the bale of hay"
+   },
+   "fence1": {
+    "name": "a fence",
+    "find": "a black fence"
+   },
+   "fence2": {
+    "name": "the other fence",
+    "find": "the other black fence"
+   },
+   "sheep": {
+    "name": "the sheep",
+    "find": "the fluffy sheep"
+   },
+   "shepherd": {
+    "name": "the shepherd",
+    "find": "the shepherd holding a lamb"
+   },
+   "lamb": {
+    "name": "the little lamb",
+    "find": "the little lamb lying down"
+   },
+   "ram": {
+    "name": "the big sheep",
+    "find": "the big sheep with curly horns"
+   },
+   "angel2": {
+    "name": "the angel in blue",
+    "find": "the angel in the blue dress"
+   },
+   "camel": {
+    "name": "the camel",
+    "find": "the camel"
+   },
+   "king1": {
+    "name": "the first wise man",
+    "find": "the wise man with the shiny crown"
+   },
+   "king2": {
+    "name": "the second wise man",
+    "find": "the wise man with the gold hat"
+   },
+   "king3": {
+    "name": "the third wise man",
+    "find": "the wise man in green"
+   },
+   "gift1": {
+    "name": "the treasure chest",
+    "find": "the treasure chest with gold trim"
+   },
+   "baby": {
+    "name": "baby Jesus",
+    "find": "baby Jesus"
+   },
+   "gift2": {
+    "name": "the gift box",
+    "find": "the shiny silver gift box"
+   }
+  },
+  "placed_before": [
+   "stable",
+   "angel1",
+   "mary",
+   "joseph",
+   "sack",
+   "donkey",
+   "well",
+   "crank",
+   "bucket",
+   "manger",
+   "hay",
+   "fence1"
+  ]
+ }
+}
