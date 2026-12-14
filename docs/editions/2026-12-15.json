@@ -1,0 +1,331 @@
+{
+ "date": "2026-12-15",
+ "weekday_line": "Tuesday, December 15",
+ "series": "The Christmas Story",
+ "series_day": 15,
+ "kind": "advent",
+ "track": null,
+ "track_name": "The Christmas Story",
+ "segment": -1,
+ "pos": {
+  "b": 8,
+  "c": 16,
+  "v_end": 13
+ },
+ "life_area": "neighbors and community",
+ "church_season": "Advent",
+ "natural_season": "autumn",
+ "chips": [
+  {
+   "label": "Christmas Eve",
+   "when": "in 9 days",
+   "days": 9
+  },
+  {
+   "label": "Christmas",
+   "when": "in 10 days",
+   "days": 10
+  },
+  {
+   "label": "New Year's Eve",
+   "when": "in 16 days",
+   "days": 16
+  }
+ ],
+ "ref": "1 Samuel 16:1-13",
+ "ref_display": "1 Samuel 16:1–13",
+ "verses": [
+  [
+   1,
+   "Now the LORD said to Samuel, “How long are you going to mourn for Saul, since I have rejected him as king over Israel? Fill your horn with oil and go. I am sending you to Jesse of Bethlehem, for I have selected from his sons a king for Myself.”"
+  ],
+  [
+   2,
+   "“How can I go?” Samuel asked. “Saul will hear of it and kill me!” The LORD answered, “Take a heifer with you and say, ‘I have come to sacrifice to the LORD.’"
+  ],
+  [
+   3,
+   "Then invite Jesse to the sacrifice, and I will show you what you are to do. You are to anoint for Me the one I indicate.”"
+  ],
+  [
+   4,
+   "So Samuel did what the LORD had said and went to Bethlehem. When the elders of the town met him, they trembled and asked, “Do you come in peace?”"
+  ],
+  [
+   5,
+   "“In peace,” he replied. “I have come to sacrifice to the LORD. Consecrate yourselves and come with me to the sacrifice.” Then he consecrated Jesse and his sons and invited them to the sacrifice."
+  ],
+  [
+   6,
+   "When they arrived, Samuel saw Eliab and said, “Surely here before the LORD is His anointed.”"
+  ],
+  [
+   7,
+   "But the LORD said to Samuel, “Do not consider his appearance or height, for I have rejected him; the LORD does not see as man does. For man sees the outward appearance, but the LORD sees the heart.”"
+  ],
+  [
+   8,
+   "Then Jesse called Abinadab and presented him to Samuel, who said, “The LORD has not chosen this one either.”"
+  ],
+  [
+   9,
+   "Next Jesse presented Shammah, but Samuel said, “The LORD has not chosen this one either.”"
+  ],
+  [
+   10,
+   "Thus Jesse made seven of his sons pass before Samuel, but Samuel told him, “The LORD has not chosen any of these.”"
+  ],
+  [
+   11,
+   "And Samuel asked him, “Are these all the sons you have?” “There is still the youngest,” Jesse replied, “but he is tending the sheep.” “Send for him,” Samuel replied. “For we will not sit down to eat until he arrives.”"
+  ],
+  [
+   12,
+   "So Jesse sent for his youngest son and brought him in. He was ruddy, with beautiful eyes and a handsome appearance. And the LORD said, “Rise and anoint him, for he is the one.”"
+  ],
+  [
+   13,
+   "So Samuel took the horn of oil and anointed him in the presence of his brothers, and the Spirit of the LORD rushed upon David from that day forward. Then Samuel set out and went to Ramah."
+  ]
+ ],
+ "title": "The Lord Sees the Heart",
+ "season_line": "King Saul has failed, Samuel is grieving, and God sends him quietly to little Bethlehem to find the king no one expected.",
+ "big_idea": "God sees past the surface to the heart, and He often chooses the person everyone else forgot to invite.",
+ "frame": "Most of us size people up in seconds: the neighbor who seems put together, the one who seems like trouble, the one we barely notice at all. God doesn't work that way, and today's reading shows Him looking straight past the impressive to the overlooked. This is the thread of the whole Christmas story: the Messiah comes from the line of a forgotten shepherd boy, is born in that same small town, and is announced first to shepherds in the fields ({{Luke 2:8-11|Luke 2:8–11}}). Carry a slower, kinder way of seeing into your street, your office, and your church today. Ask God to help you notice the person still out in the field.",
+ "carry": {
+  "ref": "1 Samuel 16:7",
+  "display": "1 Samuel 16:7",
+  "text": "But the LORD said to Samuel, “Do not consider his appearance or height, for I have rejected him; the LORD does not see as man does. For man sees the outward appearance, but the LORD sees the heart.”"
+ },
+ "glance": [
+  {
+   "verses": "1-5",
+   "head": "A Quiet, Risky Mission",
+   "line": "God stops Samuel's grieving over Saul and sends him to Bethlehem under cover of a sacrifice to anoint a new king."
+  },
+  {
+   "verses": "6-10",
+   "head": "Not the Obvious Choice",
+   "line": "Seven impressive sons pass by, and God says no to each, because He looks at the heart, not the height."
+  },
+  {
+   "verses": "11-13",
+   "head": "The Boy with the Sheep",
+   "line": "The youngest son, left in the fields, is called in, anointed, and filled with the Spirit of the LORD."
+  }
+ ],
+ "understand": [
+  "Just before this, Saul disobeyed God and was rejected as king ({{1 Samuel 15:22-26|1 Samuel 15:22–26}}). Samuel loved Saul and could not stop mourning. God gently but firmly moves him on: there is a new king, and God has already chosen him. Anointing a rival king was dangerous, which is why Samuel goes quietly and the town elders tremble when he arrives.",
+  "Notice the town. Bethlehem is where Ruth gleaned in Boaz's field, the story we read on Saturday. Jesse is their grandson ({{Ruth 4:17|Ruth 4:17}}), so the shelter God gave a foreign widow is now growing into a royal family line.",
+  "Israel had picked Saul partly for how he looked: tall and striking ({{1 Samuel 9:2|1 Samuel 9:2}}). Even Samuel falls into the same habit with Eliab. God's correction in verse 7 is one of the most important lines in the Bible: people judge by appearance, but He sees the heart. The youngest son isn't even invited to the meal. He's out doing the lowliest family job, keeping sheep.",
+  "This anointing points straight to Christmas. God later promises David a son whose kingdom will last forever ({{2 Samuel 7:12-16|2 Samuel 7:12–16}}), and the prophets say a ruler will come from Bethlehem ({{Micah 5:2-4|Micah 5:2–4}}). Jesus, the Son of David, is born there and shepherds are the first to hear. He is the final Anointed One, the true King who also shepherds His people."
+ ],
+ "word": {
+  "term": "mashiach",
+  "english": "anointed",
+  "gloss": "Mashiach means 'anointed one,' someone set apart by oil for a God-given role like king. It is where we get the word Messiah, and its Greek form, Christos, gives us Christ."
+ },
+ "glow": [
+  "the LORD sees the heart",
+  "There is still the youngest",
+  "for he is the one",
+  "anointed"
+ ],
+ "steps": {
+  "god": {
+   "short": "Pray verse 7 and ask God whom you've been judging by appearance.",
+   "full": "Read verse 7 slowly, then ask God to bring to mind one person you've quietly written off or overlooked. Ask Him to let you see that person's heart the way He does.",
+   "why": "God chose a king the way He later chose a manger. {{Luke 2:7|Luke 2:7}}"
+  },
+  "together": {
+   "short": "Tell each other one heart-quality you see that others might miss.",
+   "full": "Before you head out, finish this sentence for each other: 'Something good in your heart that people might not notice is...' One sentence each is enough.",
+   "why": ""
+  },
+  "others": {
+   "short": "Have a real conversation with someone you usually just pass by.",
+   "full": "Think of the neighbor you only wave at, the custodian, or the quiet person at church. Today, stop and learn their name or ask how their December is really going.",
+   "why": "Samuel refused to start the meal until the forgotten son arrived. {{1 Samuel 16:11|1 Samuel 16:11}}"
+  }
+ },
+ "tonight": "Who in our neighborhood or circle tends to get left out, and what would it look like for us to make sure they're invited in this season?",
+ "more": [
+  {
+   "ref": "Luke 2:1-20",
+   "display": "Luke 2:1–20",
+   "line": "The Son of David is born in Bethlehem."
+  },
+  {
+   "ref": "Psalm 78:70-72",
+   "display": "Psalm 78:70–72",
+   "line": "God took David from the sheepfolds to shepherd Israel."
+  },
+  {
+   "ref": "Micah 5:2-4",
+   "display": "Micah 5:2–4",
+   "line": "A shepherd-ruler promised from little Bethlehem."
+  }
+ ],
+ "tomorrow": {
+  "ref": "Isaiah 40:9-11",
+  "display": "The Christmas Story: Isaiah 40:9–11"
+ },
+ "generated_by": "claude-opus-5-5",
+ "built_at": "2026-12-14T15:02:44-05:00",
+ "nativity": {
+  "day": 15,
+  "ref": "1 Samuel 16:1-13",
+  "pieces": [
+   "shepherd"
+  ],
+  "scene": "fields",
+  "kid_ref": "1 Samuel 16:11-13",
+  "title": "The Shepherd Boy",
+  "story": [
+   "Here is a shepherd. He watches the sheep day and night.",
+   "A long time ago, a shepherd boy named David lived right here in Bethlehem.",
+   "God picked little David to be king one day!",
+   "God loves to use little ones too."
+  ],
+  "do": "Walk the shepherd over to his sheep. Can you count the sheep?",
+  "cast": [
+   [
+    "fence1",
+    20,
+    3,
+    24
+   ],
+   [
+    "sheep",
+    42,
+    9,
+    22
+   ],
+   [
+    "shepherd",
+    66,
+    6,
+    42
+   ]
+  ],
+  "total": 25,
+  "pieces_info": {
+   "stable": {
+    "name": "the stable",
+    "find": "the stable with the star on top"
+   },
+   "angel1": {
+    "name": "the angel in purple",
+    "find": "the angel in the purple dress"
+   },
+   "mary": {
+    "name": "Mary",
+    "find": "Mary, with her green head covering"
+   },
+   "joseph": {
+    "name": "Joseph",
+    "find": "Joseph, with his white head wrap"
+   },
+   "sack": {
+    "name": "the sack",
+    "find": "the little brown sack"
+   },
+   "donkey": {
+    "name": "the donkey",
+    "find": "the brown donkey"
+   },
+   "well": {
+    "name": "the well",
+    "find": "the stone well with blue water"
+   },
+   "crank": {
+    "name": "the well handle",
+    "find": "the wooden handle with the rope"
+   },
+   "bucket": {
+    "name": "the bucket",
+    "find": "the little bucket of water"
+   },
+   "manger": {
+    "name": "the manger",
+    "find": "the wooden manger box"
+   },
+   "hay": {
+    "name": "the hay",
+    "find": "the bale of hay"
+   },
+   "fence1": {
+    "name": "a fence",
+    "find": "a black fence"
+   },
+   "fence2": {
+    "name": "the other fence",
+    "find": "the other black fence"
+   },
+   "sheep": {
+    "name": "the sheep",
+    "find": "the fluffy sheep"
+   },
+   "shepherd": {
+    "name": "the shepherd",
+    "find": "the shepherd holding a lamb"
+   },
+   "lamb": {
+    "name": "the little lamb",
+    "find": "the little lamb lying down"
+   },
+   "ram": {
+    "name": "the big sheep",
+    "find": "the big sheep with curly horns"
+   },
+   "angel2": {
+    "name": "the angel in blue",
+    "find": "the angel in the blue dress"
+   },
+   "camel": {
+    "name": "the camel",
+    "find": "the camel"
+   },
+   "king1": {
+    "name": "the first wise man",
+    "find": "the wise man with the shiny crown"
+   },
+   "king2": {
+    "name": "the second wise man",
+    "find": "the wise man with the gold hat"
+   },
+   "king3": {
+    "name": "the third wise man",
+    "find": "the wise man in green"
+   },
+   "gift1": {
+    "name": "the treasure chest",
+    "find": "the treasure chest with gold trim"
+   },
+   "baby": {
+    "name": "baby Jesus",
+    "find": "baby Jesus"
+   },
+   "gift2": {
+    "name": "the gift box",
+    "find": "the shiny silver gift box"
+   }
+  },
+  "placed_before": [
+   "stable",
+   "angel1",
+   "mary",
+   "joseph",
+   "sack",
+   "donkey",
+   "well",
+   "crank",
+   "bucket",
+   "manger",
+   "hay",
+   "fence1",
+   "fence2",
+   "sheep"
+  ]
+ }
+}
