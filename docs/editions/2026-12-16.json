@@ -1,0 +1,291 @@
+{
+ "date": "2026-12-16",
+ "weekday_line": "Wednesday, December 16",
+ "series": "The Christmas Story",
+ "series_day": 16,
+ "kind": "advent",
+ "track": null,
+ "track_name": "The Christmas Story",
+ "segment": -1,
+ "pos": {
+  "b": 22,
+  "c": 40,
+  "v_end": 11
+ },
+ "life_area": "sharing faith",
+ "church_season": "Advent",
+ "natural_season": "autumn",
+ "chips": [
+  {
+   "label": "Christmas Eve",
+   "when": "in 8 days",
+   "days": 8
+  },
+  {
+   "label": "Christmas",
+   "when": "in 9 days",
+   "days": 9
+  },
+  {
+   "label": "New Year's Eve",
+   "when": "in 15 days",
+   "days": 15
+  }
+ ],
+ "ref": "Isaiah 40:9-11",
+ "ref_display": "Isaiah 40:9–11",
+ "verses": [
+  [
+   9,
+   "Go up on a high mountain, O Zion, herald of good news. Raise your voice loudly, O Jerusalem, herald of good news. Lift it up, do not be afraid! Say to the cities of Judah, “Here is your God!”"
+  ],
+  [
+   10,
+   "Behold, the Lord GOD comes with might, and His arm establishes His rule. His reward is with Him, and His recompense accompanies Him."
+  ],
+  [
+   11,
+   "He tends His flock like a shepherd; He gathers the lambs in His arms and carries them close to His heart. He gently leads the nursing ewes."
+  ]
+ ],
+ "title": "Here Is Your God",
+ "season_line": "Yesterday a shepherd boy was anointed in Bethlehem; today Isaiah hears that God Himself is coming to shepherd His people.",
+ "big_idea": "The good news we carry is not advice but a Person: God has come, strong enough to rule and gentle enough to carry us.",
+ "frame": "Sharing faith can feel like pressure to have the right argument. But Isaiah's herald has one simple job: point and say, here He is. That is what the angels did for the shepherds in {{Luke 2:10-11|Luke 2:10–11}}, and it is what we do when we tell a friend what Jesus has actually been like to us. The God we point to is not harsh. He carries the weak close and goes slowly with the worn out, which may be exactly the news a tired friend needs this December. So go into today unafraid, not as a salesperson but as a glad witness to a God who comes near.",
+ "carry": {
+  "ref": "Isaiah 40:11",
+  "display": "Isaiah 40:11",
+  "text": "He tends His flock like a shepherd; He gathers the lambs in His arms and carries them close to His heart. He gently leads the nursing ewes."
+ },
+ "glance": [
+  {
+   "verses": "9",
+   "head": "Shout From the Mountain",
+   "line": "Jerusalem is told to climb high and announce without fear that God is here."
+  },
+  {
+   "verses": "10",
+   "head": "The Mighty King",
+   "line": "The Lord comes with power, His arm rules, and He brings His reward with Him."
+  },
+  {
+   "verses": "11",
+   "head": "The Gentle Shepherd",
+   "line": "That same God tends His flock, carries the lambs close, and leads tired mothers gently."
+  }
+ ],
+ "understand": [
+  "Isaiah 1-39 is full of warning, and it ends with a prediction that Judah will be carried off to Babylon. Chapter 40 turns a corner with comfort for a people in exile who feel forgotten. God is not finished with them. He is coming to lead them home ({{Isaiah 40:1-5|Isaiah 40:1–5}}).",
+  "In verse 9, Zion itself becomes the messenger. It climbs a mountain so its voice carries, and its message is three words: Here is your God. Not a plan, not a list of rules, but His presence. The Gospels open with this same chapter: John the Baptist is the voice preparing the way, and Jesus is the God who arrives ({{Mark 1:1-3|Mark 1:1–3}}).",
+  "Notice the arm in verses 10 and 11. The arm that establishes His rule is the same arm that gathers the lambs. God's power and His tenderness are not in tension. After yesterday's story of David, the shepherd king from Bethlehem, Isaiah shows us something greater: God Himself will shepherd. Jesus claims that role in {{John 10:11|John 10:11}}, and He is born in David's town to do it."
+ ],
+ "word": {
+  "term": "mebasseret",
+  "english": "herald of good news",
+  "gloss": "From the Hebrew verb basar, to bring good news, often news of victory. When Isaiah was translated into Greek, this word family became euangelion, the word we know as gospel."
+ },
+ "glow": [
+  "do not be afraid!",
+  "Here is your God!",
+  "carries them close to His heart",
+  "herald of good news"
+ ],
+ "steps": {
+  "god": {
+   "short": "Pray verse 11 for yourself, then ask God who needs to hear it.",
+   "full": "Read verse 11 slowly and tell God where you need carrying today. Then ask Him to bring to mind one person who needs to know He is gentle.",
+   "why": "The herald's message starts as good news for the herald first, {{Isaiah 40:1-2|Isaiah 40:1–2}}."
+  },
+  "together": {
+   "short": "Tell each other one way God carried you this year.",
+   "full": "Over coffee, each finish this sentence: This year God carried me when... Keep it to one sentence each.",
+   "why": ""
+  },
+  "others": {
+   "short": "Invite one friend, neighbor, or coworker to Christmas Eve service.",
+   "full": "Christmas Eve is eight days away. Send one simple invitation today to someone who might come, and offer to save them a seat.",
+   "why": "Someone has to say the news out loud for others to hear it, {{Romans 10:14-15|Romans 10:14–15}}."
+  }
+ },
+ "tonight": "When has someone pointed you to God in a way that felt like good news instead of pressure, and what made the difference?",
+ "more": [
+  {
+   "ref": "Isaiah 40:1-8",
+   "display": "Isaiah 40:1–8",
+   "line": "The comfort that opens this chapter."
+  },
+  {
+   "ref": "Luke 2:8-14",
+   "display": "Luke 2:8–14",
+   "line": "Angels herald good news to real shepherds."
+  },
+  {
+   "ref": "Mark 1:1-3",
+   "display": "Mark 1:1–3",
+   "line": "The Gospel begins with Isaiah 40."
+  }
+ ],
+ "tomorrow": {
+  "ref": "Psalm 23",
+  "display": "The Christmas Story: Psalm 23"
+ },
+ "generated_by": "claude-opus-5-5",
+ "built_at": "2026-12-15T15:55:04-05:00",
+ "nativity": {
+  "day": 16,
+  "ref": "Isaiah 40:9-11",
+  "pieces": [
+   "lamb"
+  ],
+  "scene": "fields",
+  "kid_ref": "Isaiah 40:11",
+  "title": "Held Close",
+  "story": [
+   "This little lamb is lying down to rest.",
+   "The Bible says God carries His lambs close to His heart,",
+   "like a mommy or daddy holds a baby.",
+   "That's how God holds you!"
+  ],
+  "do": "Give the lamb a gentle pat. Then give someone a gentle hug.",
+  "cast": [
+   [
+    "sheep",
+    30,
+    9,
+    20
+   ],
+   [
+    "shepherd",
+    76,
+    6,
+    40
+   ],
+   [
+    "lamb",
+    54,
+    6,
+    18
+   ]
+  ],
+  "total": 25,
+  "pieces_info": {
+   "stable": {
+    "name": "the stable",
+    "find": "the stable with the star on top"
+   },
+   "angel1": {
+    "name": "the angel in purple",
+    "find": "the angel in the purple dress"
+   },
+   "mary": {
+    "name": "Mary",
+    "find": "Mary, with her green head covering"
+   },
+   "joseph": {
+    "name": "Joseph",
+    "find": "Joseph, with his white head wrap"
+   },
+   "sack": {
+    "name": "the sack",
+    "find": "the little brown sack"
+   },
+   "donkey": {
+    "name": "the donkey",
+    "find": "the brown donkey"
+   },
+   "well": {
+    "name": "the well",
+    "find": "the stone well with blue water"
+   },
+   "crank": {
+    "name": "the well handle",
+    "find": "the wooden handle with the rope"
+   },
+   "bucket": {
+    "name": "the bucket",
+    "find": "the little bucket of water"
+   },
+   "manger": {
+    "name": "the manger",
+    "find": "the wooden manger box"
+   },
+   "hay": {
+    "name": "the hay",
+    "find": "the bale of hay"
+   },
+   "fence1": {
+    "name": "a fence",
+    "find": "a black fence"
+   },
+   "fence2": {
+    "name": "the other fence",
+    "find": "the other black fence"
+   },
+   "sheep": {
+    "name": "the sheep",
+    "find": "the fluffy sheep"
+   },
+   "shepherd": {
+    "name": "the shepherd",
+    "find": "the shepherd holding a lamb"
+   },
+   "lamb": {
+    "name": "the little lamb",
+    "find": "the little lamb lying down"
+   },
+   "ram": {
+    "name": "the big sheep",
+    "find": "the big sheep with curly horns"
+   },
+   "angel2": {
+    "name": "the angel in blue",
+    "find": "the angel in the blue dress"
+   },
+   "camel": {
+    "name": "the camel",
+    "find": "the camel"
+   },
+   "king1": {
+    "name": "the first wise man",
+    "find": "the wise man with the shiny crown"
+   },
+   "king2": {
+    "name": "the second wise man",
+    "find": "the wise man with the gold hat"
+   },
+   "king3": {
+    "name": "the third wise man",
+    "find": "the wise man in green"
+   },
+   "gift1": {
+    "name": "the treasure chest",
+    "find": "the treasure chest with gold trim"
+   },
+   "baby": {
+    "name": "baby Jesus",
+    "find": "baby Jesus"
+   },
+   "gift2": {
+    "name": "the gift box",
+    "find": "the shiny silver gift box"
+   }
+  },
+  "placed_before": [
+   "stable",
+   "angel1",
+   "mary",
+   "joseph",
+   "sack",
+   "donkey",
+   "well",
+   "crank",
+   "bucket",
+   "manger",
+   "hay",
+   "fence1",
+   "fence2",
+   "sheep",
+   "shepherd"
+  ]
+ }
+}
