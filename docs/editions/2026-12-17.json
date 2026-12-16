@@ -1,0 +1,309 @@
+{
+ "date": "2026-12-17",
+ "weekday_line": "Thursday, December 17",
+ "series": "The Christmas Story",
+ "series_day": 17,
+ "kind": "advent",
+ "track": null,
+ "track_name": "The Christmas Story",
+ "segment": -1,
+ "pos": {
+  "b": 18,
+  "c": 23,
+  "v_end": 6
+ },
+ "life_area": "rest and pace",
+ "church_season": "Advent",
+ "natural_season": "autumn",
+ "chips": [
+  {
+   "label": "Christmas Eve",
+   "when": "in 7 days",
+   "days": 7
+  },
+  {
+   "label": "Christmas",
+   "when": "in 8 days",
+   "days": 8
+  },
+  {
+   "label": "New Year's Eve",
+   "when": "in 14 days",
+   "days": 14
+  }
+ ],
+ "ref": "Psalm 23",
+ "ref_display": "Psalm 23",
+ "verses": [
+  [
+   1,
+   "A Psalm of David. The LORD is my shepherd; I shall not want."
+  ],
+  [
+   2,
+   "He makes me lie down in green pastures; He leads me beside quiet waters."
+  ],
+  [
+   3,
+   "He restores my soul; He guides me in the paths of righteousness for the sake of His name."
+  ],
+  [
+   4,
+   "Even though I walk through the valley of the shadow of death, I will fear no evil, for You are with me; Your rod and Your staff, they comfort me."
+  ],
+  [
+   5,
+   "You prepare a table before me in the presence of my enemies. You anoint my head with oil; my cup overflows."
+  ],
+  [
+   6,
+   "Surely goodness and mercy will follow me all the days of my life, and I will dwell in the house of the LORD forever."
+  ]
+ ],
+ "title": "My Shepherd Leads",
+ "season_line": "Yesterday Isaiah promised a God who gathers His lambs in His arms; today we sing with David, the shepherd boy from Bethlehem, the very town where that Shepherd would be born.",
+ "big_idea": "With the Lord as our Shepherd, we don't have to drive ourselves; He sets the pace, and His goodness runs after us.",
+ "frame": "December has a way of turning us into our own harsh shepherds, pushing ourselves from one task to the next and calling it love. Psalm 23 offers a different picture: the Lord leads, and sometimes He leads by making us stop. Rest isn't a reward for finishing the list. It's what sheep do when they trust the one watching them. The baby we're waiting for grew up to call Himself the Good Shepherd and invite the weary to come to Him for rest ({{Matthew 11:28-30|Matthew 11:28–30}}). So walk into today a little slower, letting Him set the pace instead of the calendar.",
+ "carry": {
+  "ref": "Psalm 23:1",
+  "display": "Psalm 23:1",
+  "text": "A Psalm of David. The LORD is my shepherd; I shall not want."
+ },
+ "glance": [
+  {
+   "verses": "1-3",
+   "head": "He leads to rest",
+   "line": "Because the Lord is David's shepherd, he lacks nothing; God brings him to rest, refreshes him, and guides his steps."
+  },
+  {
+   "verses": "4",
+   "head": "With me in the valley",
+   "line": "Even in the darkest valley David isn't afraid, because the Shepherd is right there with him."
+  },
+  {
+   "verses": "5",
+   "head": "A table prepared",
+   "line": "God becomes a generous host, feeding and honoring David while his enemies can only watch."
+  },
+  {
+   "verses": "6",
+   "head": "Pursued all the way home",
+   "line": "God's goodness and mercy chase David every day of his life, and he will live with the Lord forever."
+  }
+ ],
+ "understand": [
+  "Two days ago we watched Samuel anoint young David while he was out with the sheep ({{1 Samuel 16:11-13|1 Samuel 16:11–13}}). Psalm 23 comes from that same man. David knew what sheep need: grass, water, a safe path, and someone with a rod to fight off wolves. In the ancient world, kings were often called the shepherds of their people. David, a king himself, says something humbling here: he is the sheep, and the Lord is the Shepherd.",
+  "Notice the pace of the first verses. The Shepherd makes the sheep lie down. Sheep won't rest if they're anxious or hungry, so a good shepherd creates the conditions for rest. Then watch the shift in verse 4. Up to now David talks about God as He. In the dark valley, he starts talking to God as You. The closer the danger, the closer the Shepherd.",
+  "In verse 5 the picture changes from field to banquet. In David's world, a host who welcomed you to his table was bound to protect you. Oil on the head was a sign of welcome and honor, and an overflowing cup meant more than enough. The enemies are still there, but they can't spoil the meal.",
+  "This psalm runs straight into Christmas. The Shepherd-King would be born in David's town, and the first people told were shepherds at night in the fields nearby ({{Luke 2:8-11|Luke 2:8–11}}). Jesus later called Himself the Good Shepherd who lays down His life for the sheep ({{John 10:11|John 10:11}}), and the New Testament calls Him the great Shepherd of the sheep ({{Hebrews 13:20|Hebrews 13:20}}). In Him, the Lord David sang about came close enough to walk the valley with us."
+ ],
+ "word": {
+  "term": "radaph",
+  "english": "follow",
+  "gloss": "This Hebrew verb usually means to pursue or chase, the word used for armies running down an enemy. Here God's goodness and mercy aren't trailing politely behind; they are hunting David down."
+ },
+ "glow": [
+  "He makes me lie down in green pastures",
+  "He restores my soul",
+  "for You are with me",
+  "follow"
+ ],
+ "steps": {
+  "god": {
+   "short": "Pray verses 2-3 slowly and name the place you're rushing today.",
+   "full": "Before you open your phone or your to-do list, read verses 2 and 3 aloud slowly. Then name one place you're hurrying today and ask the Lord to lead you through it at His pace, not yours.",
+   "why": "Jesus invites the weary to find rest in Him: {{Matthew 11:28-30|Matthew 11:28–30}}."
+  },
+  "together": {
+   "short": "Each name one thing on this week's list that can wait.",
+   "full": "Over coffee, each of you name one thing on this week's list that can be dropped or wait until January. Then say it together: The Lord is our shepherd; we shall not want.",
+   "why": ""
+  },
+  "others": {
+   "short": "Text someone facing their first hard Christmas: I'm thinking of you.",
+   "full": "Think of a friend, neighbor, or family member walking through a valley this December, maybe a first Christmas after a loss or a hard diagnosis. Send a short text today letting them know you're thinking of them and praying.",
+   "why": "The Shepherd stays close in the dark valley, and we can too: {{Romans 12:15|Romans 12:15}}."
+  }
+ },
+ "tonight": "Where did we feel pushed or hurried today, and what would one green-pasture evening look like for our family before Christmas?",
+ "more": [
+  {
+   "ref": "Ezekiel 34:11-16",
+   "display": "Ezekiel 34:11–16",
+   "line": "God promises to shepherd His scattered flock Himself."
+  },
+  {
+   "ref": "Luke 2:8-14",
+   "display": "Luke 2:8–14",
+   "line": "Shepherds near Bethlehem hear the Shepherd is born."
+  },
+  {
+   "ref": "Revelation 7:15-17",
+   "display": "Revelation 7:15–17",
+   "line": "The Lamb shepherds His people to living water."
+  }
+ ],
+ "tomorrow": {
+  "ref": "Luke 2:8-14",
+  "display": "The Christmas Story: Luke 2:8–14"
+ },
+ "generated_by": "claude-opus-5-5",
+ "built_at": "2026-12-16T14:25:14-05:00",
+ "nativity": {
+  "day": 17,
+  "ref": "Psalm 23",
+  "pieces": [
+   "ram"
+  ],
+  "scene": "fields",
+  "kid_ref": "Psalm 23:1",
+  "title": "The Big Sheep",
+  "story": [
+   "This is a big sheep with curly horns. It's called a ram.",
+   "Big sheep and little sheep, the shepherd takes care of them all.",
+   "The Bible says God is our shepherd, and He gives us everything we need."
+  ],
+  "do": "Make curly horns with your fingers! Now say baa in a big, deep voice.",
+  "cast": [
+   [
+    "sheep",
+    24,
+    9,
+    20
+   ],
+   [
+    "lamb",
+    78,
+    6,
+    16
+   ],
+   [
+    "ram",
+    50,
+    6,
+    30
+   ]
+  ],
+  "total": 25,
+  "pieces_info": {
+   "stable": {
+    "name": "the stable",
+    "find": "the stable with the star on top"
+   },
+   "angel1": {
+    "name": "the angel in purple",
+    "find": "the angel in the purple dress"
+   },
+   "mary": {
+    "name": "Mary",
+    "find": "Mary, with her green head covering"
+   },
+   "joseph": {
+    "name": "Joseph",
+    "find": "Joseph, with his white head wrap"
+   },
+   "sack": {
+    "name": "the sack",
+    "find": "the little brown sack"
+   },
+   "donkey": {
+    "name": "the donkey",
+    "find": "the brown donkey"
+   },
+   "well": {
+    "name": "the well",
+    "find": "the stone well with blue water"
+   },
+   "crank": {
+    "name": "the well handle",
+    "find": "the wooden handle with the rope"
+   },
+   "bucket": {
+    "name": "the bucket",
+    "find": "the little bucket of water"
+   },
+   "manger": {
+    "name": "the manger",
+    "find": "the wooden manger box"
+   },
+   "hay": {
+    "name": "the hay",
+    "find": "the bale of hay"
+   },
+   "fence1": {
+    "name": "a fence",
+    "find": "a black fence"
+   },
+   "fence2": {
+    "name": "the other fence",
+    "find": "the other black fence"
+   },
+   "sheep": {
+    "name": "the sheep",
+    "find": "the fluffy sheep"
+   },
+   "shepherd": {
+    "name": "the shepherd",
+    "find": "the shepherd holding a lamb"
+   },
+   "lamb": {
+    "name": "the little lamb",
+    "find": "the little lamb lying down"
+   },
+   "ram": {
+    "name": "the big sheep",
+    "find": "the big sheep with curly horns"
+   },
+   "angel2": {
+    "name": "the angel in blue",
+    "find": "the angel in the blue dress"
+   },
+   "camel": {
+    "name": "the camel",
+    "find": "the camel"
+   },
+   "king1": {
+    "name": "the first wise man",
+    "find": "the wise man with the shiny crown"
+   },
+   "king2": {
+    "name": "the second wise man",
+    "find": "the wise man with the gold hat"
+   },
+   "king3": {
+    "name": "the third wise man",
+    "find": "the wise man in green"
+   },
+   "gift1": {
+    "name": "the treasure chest",
+    "find": "the treasure chest with gold trim"
+   },
+   "baby": {
+    "name": "baby Jesus",
+    "find": "baby Jesus"
+   },
+   "gift2": {
+    "name": "the gift box",
+    "find": "the shiny silver gift box"
+   }
+  },
+  "placed_before": [
+   "stable",
+   "angel1",
+   "mary",
+   "joseph",
+   "sack",
+   "donkey",
+   "well",
+   "crank",
+   "bucket",
+   "manger",
+   "hay",
+   "fence1",
+   "fence2",
+   "sheep",
+   "shepherd",
+   "lamb"
+  ]
+ }
+}
