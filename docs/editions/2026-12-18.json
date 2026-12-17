@@ -1,0 +1,322 @@
+{
+ "date": "2026-12-18",
+ "weekday_line": "Friday, December 18",
+ "series": "The Christmas Story",
+ "series_day": 18,
+ "kind": "advent",
+ "track": null,
+ "track_name": "The Christmas Story",
+ "segment": -1,
+ "pos": {
+  "b": 41,
+  "c": 2,
+  "v_end": 14
+ },
+ "life_area": "worry and trust",
+ "church_season": "Advent",
+ "natural_season": "autumn",
+ "chips": [
+  {
+   "label": "Christmas Eve",
+   "when": "in 6 days",
+   "days": 6
+  },
+  {
+   "label": "Christmas",
+   "when": "in 7 days",
+   "days": 7
+  },
+  {
+   "label": "New Year's Eve",
+   "when": "in 13 days",
+   "days": 13
+  }
+ ],
+ "ref": "Luke 2:8-14",
+ "ref_display": "Luke 2:8–14",
+ "verses": [
+  [
+   8,
+   "And there were shepherds residing in the fields nearby, keeping watch over their flocks by night."
+  ],
+  [
+   9,
+   "Just then an angel of the Lord stood before them, and the glory of the Lord shone around them, and they were terrified."
+  ],
+  [
+   10,
+   "But the angel said to them, “Do not be afraid! For behold, I bring you good news of great joy that will be for all the people:"
+  ],
+  [
+   11,
+   "Today in the city of David a Savior has been born to you. He is Christ the Lord!"
+  ],
+  [
+   12,
+   "And this will be a sign to you: You will find a baby wrapped in swaddling cloths and lying in a manger.”"
+  ],
+  [
+   13,
+   "And suddenly there appeared with the angel a great multitude of the heavenly host, praising God and saying:"
+  ],
+  [
+   14,
+   "“Glory to God in the highest, and on earth peace to men on whom His favor rests!”"
+  ]
+ ],
+ "title": "Do Not Be Afraid",
+ "season_line": "Mary has just laid her newborn in a manger in Bethlehem, and out in the dark fields nearby, heaven's first announcement goes to shepherds on the night shift.",
+ "big_idea": "God doesn't answer our fear with a pep talk; He answers it with a Savior, born for us, today.",
+ "frame": "Worry tells us two lies: that we're on our own, and that everything depends on us. God's answer isn't to say calm down. It's to give us news strong enough to stand on: a Savior has come, and He came for you. Ever since Adam and Eve hid in fear in the garden ({{Genesis 3:8-10|Genesis 3:8–10}}), Scripture keeps repeating God's word to frightened people: do not be afraid. Here that word finally has a face, and later Jesus Himself will speak it to His scared friends on a stormy sea ({{Matthew 14:26-27|Matthew 14:26–27}}). So today, when a worry about money, health, the kids, or the holidays starts to grow loud, don't argue with it on its own terms. Set it next to the manger and let the bigger news speak.",
+ "carry": {
+  "ref": "Luke 2:10-11",
+  "display": "Luke 2:10–11",
+  "text": "But the angel said to them, “Do not be afraid! For behold, I bring you good news of great joy that will be for all the people: Today in the city of David a Savior has been born to you. He is Christ the Lord!"
+ },
+ "glance": [
+  {
+   "verses": "8-9",
+   "head": "Night Shift Interrupted",
+   "line": "Ordinary shepherds at work in the dark are suddenly surrounded by God's glory, and they are terrified."
+  },
+  {
+   "verses": "10-12",
+   "head": "News and a Sign",
+   "line": "The angel tells them not to fear, announces a Savior born in David's town, and points them to a baby in a manger."
+  },
+  {
+   "verses": "13-14",
+   "head": "Heaven Breaks Into Song",
+   "line": "A vast army of angels praises God and announces peace for the people He favors."
+  }
+ ],
+ "understand": [
+  "Shepherds were working people, often poor, often looked down on, and their hours kept them on the edges of village and Temple life. Yet God sends His biggest news to them first. It fits the thread of our week: David, the forgotten shepherd boy, was anointed in this same Bethlehem ({{1 Samuel 16:11-13|1 Samuel 16:11–13}}), and the prophet Micah promised a ruler from Bethlehem who would shepherd God's people ({{Micah 5:2-4|Micah 5:2–4}}).",
+  "The glory of the Lord is the bright, weighty presence of God, the same glory that once filled the tabernacle ({{Exodus 40:34|Exodus 40:34}}). No wonder the shepherds were terrified; people in Scripture who meet God's holiness usually are ({{Isaiah 6:1-5|Isaiah 6:1–5}}). But the angel's first words turn fear into welcome.",
+  "Listen to the titles: Savior (the One who rescues), Christ (the anointed King God promised), and Lord (a name used for God Himself). In Luke's world, the emperor Augustus, named back in {{Luke 2:1|Luke 2:1}}, was praised as a savior who brought peace. The angels announce the real Savior and the real peace, and the sign is startling: not a palace, but a baby in a feeding trough.",
+  "The peace the angels sing about is more than calm feelings. It's the Bible's idea of shalom, things made whole between God and people. It rests on His favor, His kindness freely given, not on how well we've held it together ({{Isaiah 9:6-7|Isaiah 9:6–7}})."
+ ],
+ "word": {
+  "term": "eudokia",
+  "english": "His favor rests",
+  "gloss": "Eudokia means good pleasure or delight: God's glad, free goodwill toward people. Luke uses a related word when the Father speaks over Jesus at His baptism ({{Luke 3:22}}), so the peace on offer here flows from the same delight God has in His Son."
+ },
+ "glow": [
+  "Do not be afraid!",
+  "a Savior has been born to you",
+  "peace to men on whom His favor rests",
+  "His favor rests"
+ ],
+ "steps": {
+  "god": {
+   "short": "Name one specific fear to God, then pray verse 11 over it.",
+   "full": "Write down the one worry pressing on you most today. Then pray Luke 2:11 back to God over it, putting your own name in: today a Savior has been born to me.",
+   "why": "God invites us to trade anxious thoughts for prayer, and promises His peace will guard us ({{Philippians 4:6-7|Philippians 4:6–7}})."
+  },
+  "together": {
+   "short": "Share one worry, then answer each other with the angel's words.",
+   "full": "Before you leave the table, each of you names one worry in a single sentence. Then the other simply answers: Do not be afraid! A Savior has been born to you.",
+   "why": ""
+  },
+  "others": {
+   "short": "Text a worried friend Luke 2:10-11 and say you're praying.",
+   "full": "Think of a friend who is anxious or grieving this December, when the season can feel heavy. Send them Luke 2:10-11 with a short note that you're praying for them by name today.",
+   "why": "The good news is for all the people, including the ones who dread the holidays ({{Luke 2:10|Luke 2:10}})."
+  }
+ },
+ "tonight": "What fear has been loudest in our home this month, and when our kids are scared, what do we want them to hear from us about Jesus?",
+ "more": [
+  {
+   "ref": "Isaiah 9:2-7",
+   "display": "Isaiah 9:2–7",
+   "line": "Light dawns on people walking in darkness."
+  },
+  {
+   "ref": "Micah 5:2-5",
+   "display": "Micah 5:2–5",
+   "line": "Bethlehem's ruler who shepherds and brings peace."
+  },
+  {
+   "ref": "Luke 2:15-20",
+   "display": "Luke 2:15–20",
+   "line": "What the shepherds did with the news."
+  }
+ ],
+ "tomorrow": {
+  "ref": "Matthew 2:1-6",
+  "display": "The Christmas Story: Matthew 2:1–6"
+ },
+ "generated_by": "claude-opus-5-5",
+ "built_at": "2026-12-17T16:19:20-05:00",
+ "nativity": {
+  "day": 18,
+  "ref": "Luke 2:8-14",
+  "pieces": [
+   "angel2"
+  ],
+  "scene": "fields",
+  "kid_ref": "Luke 2:9-14",
+  "title": "Good News!",
+  "story": [
+   "One night the shepherds were watching their sheep.",
+   "Suddenly, a bright angel appeared!",
+   "The angel said not to be scared, because he had happy news: a Savior was born in Bethlehem!",
+   "Then lots of angels filled the sky singing, “Glory to God in the highest!”"
+  ],
+  "do": "Fly both angels up high! Now sing together: Glory to God!",
+  "cast": [
+   [
+    "shepherd",
+    26,
+    6,
+    36
+   ],
+   [
+    "sheep",
+    62,
+    8,
+    18
+   ],
+   [
+    "ram",
+    84,
+    6,
+    22
+   ],
+   [
+    "angel1",
+    80,
+    58,
+    22
+   ],
+   [
+    "angel2",
+    48,
+    44,
+    36
+   ]
+  ],
+  "total": 25,
+  "pieces_info": {
+   "stable": {
+    "name": "the stable",
+    "find": "the stable with the star on top"
+   },
+   "angel1": {
+    "name": "the angel in purple",
+    "find": "the angel in the purple dress"
+   },
+   "mary": {
+    "name": "Mary",
+    "find": "Mary, with her green head covering"
+   },
+   "joseph": {
+    "name": "Joseph",
+    "find": "Joseph, with his white head wrap"
+   },
+   "sack": {
+    "name": "the sack",
+    "find": "the little brown sack"
+   },
+   "donkey": {
+    "name": "the donkey",
+    "find": "the brown donkey"
+   },
+   "well": {
+    "name": "the well",
+    "find": "the stone well with blue water"
+   },
+   "crank": {
+    "name": "the well handle",
+    "find": "the wooden handle with the rope"
+   },
+   "bucket": {
+    "name": "the bucket",
+    "find": "the little bucket of water"
+   },
+   "manger": {
+    "name": "the manger",
+    "find": "the wooden manger box"
+   },
+   "hay": {
+    "name": "the hay",
+    "find": "the bale of hay"
+   },
+   "fence1": {
+    "name": "a fence",
+    "find": "a black fence"
+   },
+   "fence2": {
+    "name": "the other fence",
+    "find": "the other black fence"
+   },
+   "sheep": {
+    "name": "the sheep",
+    "find": "the fluffy sheep"
+   },
+   "shepherd": {
+    "name": "the shepherd",
+    "find": "the shepherd holding a lamb"
+   },
+   "lamb": {
+    "name": "the little lamb",
+    "find": "the little lamb lying down"
+   },
+   "ram": {
+    "name": "the big sheep",
+    "find": "the big sheep with curly horns"
+   },
+   "angel2": {
+    "name": "the angel in blue",
+    "find": "the angel in the blue dress"
+   },
+   "camel": {
+    "name": "the camel",
+    "find": "the camel"
+   },
+   "king1": {
+    "name": "the first wise man",
+    "find": "the wise man with the shiny crown"
+   },
+   "king2": {
+    "name": "the second wise man",
+    "find": "the wise man with the gold hat"
+   },
+   "king3": {
+    "name": "the third wise man",
+    "find": "the wise man in green"
+   },
+   "gift1": {
+    "name": "the treasure chest",
+    "find": "the treasure chest with gold trim"
+   },
+   "baby": {
+    "name": "baby Jesus",
+    "find": "baby Jesus"
+   },
+   "gift2": {
+    "name": "the gift box",
+    "find": "the shiny silver gift box"
+   }
+  },
+  "placed_before": [
+   "stable",
+   "angel1",
+   "mary",
+   "joseph",
+   "sack",
+   "donkey",
+   "well",
+   "crank",
+   "bucket",
+   "manger",
+   "hay",
+   "fence1",
+   "fence2",
+   "sheep",
+   "shepherd",
+   "lamb",
+   "ram"
+  ]
+ }
+}
