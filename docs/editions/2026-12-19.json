@@ -1,0 +1,294 @@
+{
+ "date": "2026-12-19",
+ "weekday_line": "Saturday, December 19",
+ "series": "The Christmas Story",
+ "series_day": 19,
+ "kind": "advent",
+ "track": null,
+ "track_name": "The Christmas Story",
+ "segment": -1,
+ "pos": {
+  "b": 39,
+  "c": 2,
+  "v_end": 6
+ },
+ "life_area": "parenting",
+ "church_season": "Advent",
+ "natural_season": "autumn",
+ "chips": [
+  {
+   "label": "Christmas Eve",
+   "when": "in 5 days",
+   "days": 5
+  },
+  {
+   "label": "Christmas",
+   "when": "in 6 days",
+   "days": 6
+  },
+  {
+   "label": "New Year's Eve",
+   "when": "in 12 days",
+   "days": 12
+  }
+ ],
+ "ref": "Matthew 2:1-6",
+ "ref_display": "Matthew 2:1–6",
+ "verses": [
+  [
+   1,
+   "After Jesus was born in Bethlehem in Judea, during the time of King Herod, Magi from the east arrived in Jerusalem,"
+  ],
+  [
+   2,
+   "asking, “Where is the One who has been born King of the Jews? We saw His star in the east and have come to worship Him.”"
+  ],
+  [
+   3,
+   "When King Herod heard this, he was disturbed, and all Jerusalem with him."
+  ],
+  [
+   4,
+   "And when he had assembled all the chief priests and scribes of the people, he asked them where the Christ was to be born."
+  ],
+  [
+   5,
+   "“In Bethlehem in Judea,” they replied, “for this is what the prophet has written:"
+  ],
+  [
+   6,
+   "‘But you, Bethlehem, in the land of Judah, are by no means least among the rulers of Judah, for out of you will come a ruler who will be the shepherd of My people Israel.’”"
+  ]
+ ],
+ "title": "Come to Worship",
+ "season_line": "Yesterday the shepherds ran to the manger; today Matthew brings strangers from far away, following a star to find the newborn King.",
+ "big_idea": "Knowing the right answers about Jesus isn't the same as going to worship Him, and our children watch which one we do.",
+ "frame": "It is easy for faith to settle into knowing: we know the verses, the songs, the right answers. But Scripture keeps showing that God is after hearts that move toward Him, and kids can tell the difference between parents who know about Jesus and parents who love Him. From Abraham leaving home to the disciples dropping their nets, the people of God are people who go. Today, carry a seeker's posture into your home: let your children catch you bowing, singing, and delighting in Jesus, not just explaining Him.",
+ "carry": {
+  "ref": "Matthew 2:2",
+  "display": "Matthew 2:2",
+  "text": "asking, “Where is the One who has been born King of the Jews? We saw His star in the east and have come to worship Him.”"
+ },
+ "glance": [
+  {
+   "verses": "1-2",
+   "head": "Strangers Seeking a King",
+   "line": "Magi from the east arrive in Jerusalem asking where the newborn King of the Jews is, because they have come to worship Him."
+  },
+  {
+   "verses": "3",
+   "head": "A Troubled City",
+   "line": "King Herod is disturbed by the news, and all Jerusalem with him."
+  },
+  {
+   "verses": "4-6",
+   "head": "The Answer They Already Had",
+   "line": "The religious experts quickly name Bethlehem from the prophet, where a shepherd-ruler for God's people would be born."
+  }
+ ],
+ "understand": [
+  "Luke told us about shepherds; Matthew tells us about Magi. These were likely scholars of the stars from Persia or Babylon, outsiders with no claim on Israel's promises. Yet they cross hundreds of miles to bow before a Jewish baby. Long before, a seer from the east had spoken of a star rising out of Jacob ({{Numbers 24:17|Numbers 24:17}}), and Isaiah pictured the nations streaming to God's light with gifts ({{Isaiah 60:1-6|Isaiah 60:1–6}}). Christmas is good news for the whole world, not one nation only.",
+  "Herod was a powerful, suspicious king who guarded his throne fiercely, as the rest of the chapter shows ({{Matthew 2:16|Matthew 2:16}}). News of a born King of the Jews threatened everything he had built. Jerusalem was uneasy too, perhaps because an anxious Herod meant trouble for everyone.",
+  "Notice the irony. The chief priests and scribes knew the answer instantly, quoting {{Micah 5:2|Micah 5:2}}. Bethlehem was only a few miles away. But as far as we're told, not one of them went. The foreigners with partial knowledge traveled far; the insiders with full knowledge stayed home.",
+  "The prophecy ties our whole month together. Bethlehem was David's town, where God chose the forgotten shepherd boy ({{1 Samuel 16:1-13|1 Samuel 16:1–13}}). The ruler to come would shepherd God's people, echoing God's words to David ({{2 Samuel 5:2|2 Samuel 5:2}}) and the Shepherd of {{Psalm 23|Psalm 23}}. Jesus is that promised Shepherd-King."
+ ],
+ "word": {
+  "term": "proskyneō",
+  "english": "worship",
+  "gloss": "A Greek word picturing someone bowing low or falling down before a king. It's not mainly about feelings or music but about honoring someone with your whole self."
+ },
+ "glow": [
+  "We saw His star in the east and have come to worship Him",
+  "he was disturbed, and all Jerusalem with him",
+  "who will be the shepherd of My people Israel",
+  "worship"
+ ],
+ "steps": {
+  "god": {
+   "short": "Before your phone, bow for one minute and simply worship Jesus as King.",
+   "full": "Before checking your phone this morning, kneel or bow your head for one quiet minute. Don't ask for anything; just tell Jesus He is your King and you've come to worship Him.",
+   "why": "The psalmist invites us to bow down and kneel before the Lord our Maker {{Psalm 95:6|Psalm 95:6}}."
+  },
+  "together": {
+   "short": "Tell each other one thing you hope our child learns watching us love Jesus.",
+   "full": "Over coffee, each finish this sentence out loud: 'This Christmas, I hope our little one sees us…' Keep it to one line each.",
+   "why": ""
+  },
+  "others": {
+   "short": "Setting out the camel, tell your child the wise men came far to worship Jesus, then sing to Him.",
+   "full": "When the camel goes into the nativity scene, tell your 3-year-old the wise men traveled a long, long way just to worship baby Jesus. Then sing one simple carol to Jesus together, out loud, so they see worship, not just hear about it.",
+   "why": "God's words are meant to fill ordinary moments at home with our children {{Deuteronomy 6:6-7|Deuteronomy 6:6–7}}."
+  }
+ },
+ "tonight": "Where are we more like the scribes, knowing the answers but staying put, and what would one step toward Jesus look like in our home this week?",
+ "more": [
+  {
+   "ref": "Micah 5:2-5",
+   "display": "Micah 5:2–5",
+   "line": "The full promise of Bethlehem's Shepherd-King."
+  },
+  {
+   "ref": "Isaiah 60:1-6",
+   "display": "Isaiah 60:1–6",
+   "line": "The nations come to God's light bearing gifts."
+  },
+  {
+   "ref": "Numbers 24:17",
+   "display": "Numbers 24:17",
+   "line": "An ancient eastern seer foresees a rising star."
+  }
+ ],
+ "tomorrow": {
+  "ref": "Numbers 24:15-17",
+  "display": "The Christmas Story: Numbers 24:15–17"
+ },
+ "generated_by": "claude-opus-5-5",
+ "built_at": "2026-12-18T16:14:04-05:00",
+ "nativity": {
+  "day": 19,
+  "ref": "Matthew 2:1-6",
+  "pieces": [
+   "camel"
+  ],
+  "scene": "desert",
+  "kid_ref": "Matthew 2:1-2",
+  "title": "A New Star",
+  "story": [
+   "Far, far away, some wise men saw a brand-new star in the sky.",
+   "They knew it meant a new King was born!",
+   "They got ready for a long, long trip, with camels to carry them."
+  ],
+  "do": "Make the camel walk with big, slow steps: thump, thump. Put it far away from the stable.",
+  "cast": [
+   [
+    "camel",
+    46,
+    6,
+    34
+   ]
+  ],
+  "total": 25,
+  "pieces_info": {
+   "stable": {
+    "name": "the stable",
+    "find": "the stable with the star on top"
+   },
+   "angel1": {
+    "name": "the angel in purple",
+    "find": "the angel in the purple dress"
+   },
+   "mary": {
+    "name": "Mary",
+    "find": "Mary, with her green head covering"
+   },
+   "joseph": {
+    "name": "Joseph",
+    "find": "Joseph, with his white head wrap"
+   },
+   "sack": {
+    "name": "the sack",
+    "find": "the little brown sack"
+   },
+   "donkey": {
+    "name": "the donkey",
+    "find": "the brown donkey"
+   },
+   "well": {
+    "name": "the well",
+    "find": "the stone well with blue water"
+   },
+   "crank": {
+    "name": "the well handle",
+    "find": "the wooden handle with the rope"
+   },
+   "bucket": {
+    "name": "the bucket",
+    "find": "the little bucket of water"
+   },
+   "manger": {
+    "name": "the manger",
+    "find": "the wooden manger box"
+   },
+   "hay": {
+    "name": "the hay",
+    "find": "the bale of hay"
+   },
+   "fence1": {
+    "name": "a fence",
+    "find": "a black fence"
+   },
+   "fence2": {
+    "name": "the other fence",
+    "find": "the other black fence"
+   },
+   "sheep": {
+    "name": "the sheep",
+    "find": "the fluffy sheep"
+   },
+   "shepherd": {
+    "name": "the shepherd",
+    "find": "the shepherd holding a lamb"
+   },
+   "lamb": {
+    "name": "the little lamb",
+    "find": "the little lamb lying down"
+   },
+   "ram": {
+    "name": "the big sheep",
+    "find": "the big sheep with curly horns"
+   },
+   "angel2": {
+    "name": "the angel in blue",
+    "find": "the angel in the blue dress"
+   },
+   "camel": {
+    "name": "the camel",
+    "find": "the camel"
+   },
+   "king1": {
+    "name": "the first wise man",
+    "find": "the wise man with the shiny crown"
+   },
+   "king2": {
+    "name": "the second wise man",
+    "find": "the wise man with the gold hat"
+   },
+   "king3": {
+    "name": "the third wise man",
+    "find": "the wise man in green"
+   },
+   "gift1": {
+    "name": "the treasure chest",
+    "find": "the treasure chest with gold trim"
+   },
+   "baby": {
+    "name": "baby Jesus",
+    "find": "baby Jesus"
+   },
+   "gift2": {
+    "name": "the gift box",
+    "find": "the shiny silver gift box"
+   }
+  },
+  "placed_before": [
+   "stable",
+   "angel1",
+   "mary",
+   "joseph",
+   "sack",
+   "donkey",
+   "well",
+   "crank",
+   "bucket",
+   "manger",
+   "hay",
+   "fence1",
+   "fence2",
+   "sheep",
+   "shepherd",
+   "lamb",
+   "ram",
+   "angel2"
+  ]
+ }
+}
