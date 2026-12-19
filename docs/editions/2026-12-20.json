@@ -1,0 +1,284 @@
+{
+ "date": "2026-12-20",
+ "weekday_line": "Sunday, December 20",
+ "series": "The Christmas Story",
+ "series_day": 20,
+ "kind": "advent",
+ "track": null,
+ "track_name": "The Christmas Story",
+ "segment": -1,
+ "pos": {
+  "b": 3,
+  "c": 24,
+  "v_end": 17
+ },
+ "life_area": "hard seasons and suffering",
+ "church_season": "Advent",
+ "natural_season": "autumn",
+ "chips": [
+  {
+   "label": "Christmas Eve",
+   "when": "in 4 days",
+   "days": 4
+  },
+  {
+   "label": "Christmas",
+   "when": "in 5 days",
+   "days": 5
+  },
+  {
+   "label": "New Year's Eve",
+   "when": "in 11 days",
+   "days": 11
+  }
+ ],
+ "ref": "Numbers 24:15-17",
+ "ref_display": "Numbers 24:15–17",
+ "verses": [
+  [
+   15,
+   "Then Balaam lifted up an oracle, saying, “This is the prophecy of Balaam son of Beor, the prophecy of a man whose eyes are open,"
+  ],
+  [
+   16,
+   "the prophecy of one who hears the words of God, who has knowledge from the Most High, who sees a vision from the Almighty, who bows down with eyes wide open:"
+  ],
+  [
+   17,
+   "I see him, but not now; I behold him, but not near. A star will come forth from Jacob, and a scepter will arise from Israel. He will crush the skulls of Moab and strike down all the sons of Sheth."
+  ]
+ ],
+ "title": "A Star from Jacob",
+ "season_line": "Yesterday the wise men came asking about a star. Today we step back more than a thousand years to the plains of Moab, where an unlikely prophet first saw that star from far away.",
+ "big_idea": "God's promises often look not now, not near, yet He keeps them. The far-off King really did come.",
+ "frame": "Some seasons feel like Balaam's words: you can see the hope, but it isn't here, and it isn't close. Maybe it's a diagnosis, a long wait for a child, a strained relationship, or a grief that Christmas makes louder. Israel held this promise of a Star and a Scepter through wilderness, exile, and silence, until one night in Bethlehem the far-off King was born. On this last Sunday of Advent, carry this posture into the day: the distance between promise and fulfillment is not proof that God forgot. It is the space where He asks you to keep looking up.",
+ "carry": {
+  "ref": "Numbers 24:17",
+  "display": "Numbers 24:17",
+  "text": "I see him, but not now; I behold him, but not near. A star will come forth from Jacob, and a scepter will arise from Israel. He will crush the skulls of Moab and strike down all the sons of Sheth."
+ },
+ "glance": [
+  {
+   "verses": "15-16",
+   "head": "Eyes Opened by God",
+   "line": "Balaam says his message is not his own; it comes from the Most High, who opened his eyes."
+  },
+  {
+   "verses": "17",
+   "head": "A Star and a Scepter",
+   "line": "He sees a King far in the future who will rise from Israel and defeat her enemies."
+  }
+ ],
+ "understand": [
+  "Israel is camped on the plains of Moab, near the end of the wilderness years. Balak, king of Moab, is terrified of them, so he hires Balaam, a famous seer from the east, to curse them ({{Numbers 22:1-6|Numbers 22:1–6}}). But three times God turns Balaam's curses into blessings. Here, in his fourth oracle, Balaam stops trying to please Balak and simply says what God shows him.",
+  "Balaam is not a hero. He loved the money ({{2 Peter 2:15|2 Peter 2:15}}), and he later helped lead Israel into sin ({{Numbers 31:16|Numbers 31:16}}). That is part of what makes this moment striking: God's word is so sure that He can speak it through an unwilling mouth. The promise does not depend on the messenger.",
+  "A star and a scepter are pictures of a king. The scepter echoes Jacob's blessing that the ruler's staff would not leave Judah ({{Genesis 49:10|Genesis 49:10}}). King David partly fulfilled this when he defeated Moab ({{2 Samuel 8:2|2 Samuel 8:2}}), but the promise points past him. Crushing the enemy's head also recalls God's first promise in {{Genesis 3:15|Genesis 3:15}} that the woman's offspring would crush the serpent.",
+  "Notice the thread: a seer from the east saw a star rising from Jacob, and centuries later wise men from the east followed a star to Jacob's true King ({{Matthew 2:1-2|Matthew 2:1–2}}). Jesus calls Himself the bright Morning Star ({{Revelation 22:16|Revelation 22:16}}). What Balaam saw from far off, the magi knelt before up close."
+ ],
+ "word": {
+  "term": "shevet",
+  "english": "scepter",
+  "gloss": "Shevet means a rod or staff: a shepherd's rod, a ruler's scepter, even a tribe that gathers under one leader. It's the same word used in Jacob's promise about Judah, so it marks this coming one as Israel's rightful King."
+ },
+ "glow": [
+  "I see him, but not now",
+  "A star will come forth from Jacob",
+  "a scepter will arise from Israel",
+  "scepter"
+ ],
+ "steps": {
+  "god": {
+   "short": "Pray \"I see him, but not now\" over the hardest thing you're waiting on.",
+   "full": "Name the one hard thing in your life that feels far off right now, and pray Balaam's words over it: you can't see the answer near yet, but you trust the God who kept this promise for centuries.",
+   "why": "The faithful of old greeted God's promises from a distance and kept trusting ({{Hebrews 11:13|Hebrews 11:13}})."
+  },
+  "together": {
+   "short": "Step outside tonight, find a star, and pray: \"Jesus, You came near.\"",
+   "full": "Tonight, step outside for one minute, find a star together, and one of you pray a single line: \"Jesus, thank You that You came near.\"",
+   "why": ""
+  },
+  "others": {
+   "short": "Text someone facing a hard first Christmas: you're remembered, and He came near.",
+   "full": "Think of someone heading into a hard Christmas, such as a widow, a friend who is grieving, or a family in a health crisis. Send a short note today saying you're thinking of them and praying, and that Jesus came for seasons like this.",
+   "why": "God's King came into a dark world, as a light to those sitting in darkness ({{Matthew 4:16|Matthew 4:16}})."
+  }
+ },
+ "tonight": "What are we waiting on right now that feels \"not now, not near,\" and how does seeing God keep this promise over centuries change the way we wait?",
+ "more": [
+  {
+   "ref": "Genesis 49:8-10",
+   "display": "Genesis 49:8–10",
+   "line": "Jacob first promises the scepter to Judah."
+  },
+  {
+   "ref": "Matthew 2:9-11",
+   "display": "Matthew 2:9–11",
+   "line": "The star finally stops over the King."
+  },
+  {
+   "ref": "Revelation 22:16",
+   "display": "Revelation 22:16",
+   "line": "Jesus names Himself the bright Morning Star."
+  }
+ ],
+ "tomorrow": {
+  "ref": "Isaiah 60:1-6",
+  "display": "The Christmas Story: Isaiah 60:1–6"
+ },
+ "generated_by": "claude-opus-5-5",
+ "built_at": "2026-12-19T15:20:27-05:00",
+ "nativity": {
+  "day": 20,
+  "ref": "Numbers 24:15-17",
+  "pieces": [
+   "king1"
+  ],
+  "scene": "desert",
+  "kid_ref": "Matthew 2:2",
+  "title": "Follow the Star",
+  "story": [
+   "Here is a wise man with a shiny crown.",
+   "He followed the star, night after night.",
+   "He wanted to find baby Jesus!"
+  ],
+  "do": "Put him far away with the camel. Point up and say: Follow the star! Each day, move them a little closer.",
+  "cast": [
+   [
+    "camel",
+    66,
+    6,
+    30
+   ],
+   [
+    "king1",
+    36,
+    6,
+    40
+   ]
+  ],
+  "total": 25,
+  "pieces_info": {
+   "stable": {
+    "name": "the stable",
+    "find": "the stable with the star on top"
+   },
+   "angel1": {
+    "name": "the angel in purple",
+    "find": "the angel in the purple dress"
+   },
+   "mary": {
+    "name": "Mary",
+    "find": "Mary, with her green head covering"
+   },
+   "joseph": {
+    "name": "Joseph",
+    "find": "Joseph, with his white head wrap"
+   },
+   "sack": {
+    "name": "the sack",
+    "find": "the little brown sack"
+   },
+   "donkey": {
+    "name": "the donkey",
+    "find": "the brown donkey"
+   },
+   "well": {
+    "name": "the well",
+    "find": "the stone well with blue water"
+   },
+   "crank": {
+    "name": "the well handle",
+    "find": "the wooden handle with the rope"
+   },
+   "bucket": {
+    "name": "the bucket",
+    "find": "the little bucket of water"
+   },
+   "manger": {
+    "name": "the manger",
+    "find": "the wooden manger box"
+   },
+   "hay": {
+    "name": "the hay",
+    "find": "the bale of hay"
+   },
+   "fence1": {
+    "name": "a fence",
+    "find": "a black fence"
+   },
+   "fence2": {
+    "name": "the other fence",
+    "find": "the other black fence"
+   },
+   "sheep": {
+    "name": "the sheep",
+    "find": "the fluffy sheep"
+   },
+   "shepherd": {
+    "name": "the shepherd",
+    "find": "the shepherd holding a lamb"
+   },
+   "lamb": {
+    "name": "the little lamb",
+    "find": "the little lamb lying down"
+   },
+   "ram": {
+    "name": "the big sheep",
+    "find": "the big sheep with curly horns"
+   },
+   "angel2": {
+    "name": "the angel in blue",
+    "find": "the angel in the blue dress"
+   },
+   "camel": {
+    "name": "the camel",
+    "find": "the camel"
+   },
+   "king1": {
+    "name": "the first wise man",
+    "find": "the wise man with the shiny crown"
+   },
+   "king2": {
+    "name": "the second wise man",
+    "find": "the wise man with the gold hat"
+   },
+   "king3": {
+    "name": "the third wise man",
+    "find": "the wise man in green"
+   },
+   "gift1": {
+    "name": "the treasure chest",
+    "find": "the treasure chest with gold trim"
+   },
+   "baby": {
+    "name": "baby Jesus",
+    "find": "baby Jesus"
+   },
+   "gift2": {
+    "name": "the gift box",
+    "find": "the shiny silver gift box"
+   }
+  },
+  "placed_before": [
+   "stable",
+   "angel1",
+   "mary",
+   "joseph",
+   "sack",
+   "donkey",
+   "well",
+   "crank",
+   "bucket",
+   "manger",
+   "hay",
+   "fence1",
+   "fence2",
+   "sheep",
+   "shepherd",
+   "lamb",
+   "ram",
+   "angel2",
+   "camel"
+  ]
+ }
+}
