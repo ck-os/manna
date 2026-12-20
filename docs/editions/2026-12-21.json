@@ -1,0 +1,307 @@
+{
+ "date": "2026-12-21",
+ "weekday_line": "Monday, December 21",
+ "series": "The Christmas Story",
+ "series_day": 21,
+ "kind": "advent",
+ "track": null,
+ "track_name": "The Christmas Story",
+ "segment": -1,
+ "pos": {
+  "b": 22,
+  "c": 60,
+  "v_end": 6
+ },
+ "life_area": "sharing faith",
+ "church_season": "Advent",
+ "natural_season": "winter",
+ "chips": [
+  {
+   "label": "Christmas Eve",
+   "when": "in 3 days",
+   "days": 3
+  },
+  {
+   "label": "Christmas",
+   "when": "in 4 days",
+   "days": 4
+  },
+  {
+   "label": "New Year's Eve",
+   "when": "in 10 days",
+   "days": 10
+  }
+ ],
+ "ref": "Isaiah 60:1-6",
+ "ref_display": "Isaiah 60:1–6",
+ "verses": [
+  [
+   1,
+   "Arise, shine, for your light has come, and the glory of the LORD rises upon you."
+  ],
+  [
+   2,
+   "For behold, darkness covers the earth, and thick darkness is over the peoples; but the LORD will rise upon you, and His glory will appear over you."
+  ],
+  [
+   3,
+   "Nations will come to your light, and kings to the brightness of your dawn."
+  ],
+  [
+   4,
+   "Lift up your eyes and look around: They all gather and come to you; your sons will come from afar, and your daughters will be carried on the arm."
+  ],
+  [
+   5,
+   "Then you will look and be radiant, and your heart will tremble and swell with joy, because the riches of the sea will be brought to you, and the wealth of the nations will come to you."
+  ],
+  [
+   6,
+   "Caravans of camels will cover your land, young camels of Midian and Ephah, and all from Sheba will come, bearing gold and frankincense and proclaiming the praises of the LORD."
+  ]
+ ],
+ "title": "Arise, Shine",
+ "season_line": "On the longest night of the year, the wise men are on the road following Balaam's far-off star, and Isaiah shows us the dawn they're traveling toward.",
+ "big_idea": "We don't make the light. God's glory rises on us, and others find their way toward it.",
+ "frame": "Many of us go quiet about our faith because we think we have to produce the light: the right words, a polished life, a good argument. But notice the order here. The light comes first, and only then the call to shine. That's how it worked when strangers from the East followed a star to a child, and it's how it still works when a neighbor or coworker gets curious about the hope in your home this week. Christmas is one of the few times people lean toward the light on their own. So go into today unhurried and unpressured: let the Lord rise on you, then lift your eyes and look around for who is coming.",
+ "carry": {
+  "ref": "Isaiah 60:1",
+  "display": "Isaiah 60:1",
+  "text": "Arise, shine, for your light has come, and the glory of the LORD rises upon you."
+ },
+ "glance": [
+  {
+   "verses": "1-3",
+   "head": "Light in Thick Darkness",
+   "line": "While darkness covers the earth, the LORD's glory rises on His people, and nations and kings come to that light."
+  },
+  {
+   "verses": "4-5",
+   "head": "Everyone Coming Home",
+   "line": "Scattered sons and daughters come home from far away, and God's people glow with a joy that makes the heart swell."
+  },
+  {
+   "verses": "6",
+   "head": "Gold, Frankincense, Praise",
+   "line": "Caravans from distant lands arrive bearing gold and frankincense and praising the LORD."
+  }
+ ],
+ "understand": [
+  "Isaiah 60 answers a dark chapter. At the end of Isaiah 59, God's people are groping like the blind at noon because of their own sin ({{Isaiah 59:9-10|Isaiah 59:9–10}}), and God promises that a Redeemer will come to Zion ({{Isaiah 59:20|Isaiah 59:20}}). Now the \"you\" in today's verses is Zion, Jerusalem, pictured as a woman sitting in the dark. The light isn't hers. It rises upon her, the way the sun comes up on a dark field.",
+  "Then the whole world starts moving. Nations, kings, her own scattered children, and the wealth of distant lands all stream toward that light. Midian, Ephah, and Sheba were Arabian trading peoples, the camel caravans of the ancient world. This was always the plan: God told Abraham that all the families of the earth would be blessed through him ({{Genesis 12:3|Genesis 12:3}}). Israel was never meant to keep God to herself.",
+  "Matthew wants us to hear this chapter in the Christmas story. Foreigners from the East follow a light to Jerusalem and lay gold and frankincense before a child ({{Matthew 2:11|Matthew 2:11}}). The light that rises is Jesus Himself, the light of the world ({{John 8:12|John 8:12}}), whom old Simeon called a light of revelation for the Gentiles ({{Luke 2:32|Luke 2:32}}). And Jesus then tells His followers that they are the light of the world too, shining so others glorify the Father ({{Matthew 5:14-16|Matthew 5:14–16}}). The full picture comes in {{Revelation 21:23-26|Revelation 21:23–26}}, where the nations walk by the Lamb's light."
+ ],
+ "word": {
+  "term": "kabod",
+  "english": "glory",
+  "gloss": "The Hebrew word for glory comes from the idea of weight or heaviness. God's glory is His weighty, real, overwhelming presence, not a decoration but the substance of who He is, showing up."
+ },
+ "glow": [
+  "Arise, shine, for your light has come",
+  "the glory of the LORD rises upon you",
+  "your heart will tremble and swell with joy",
+  "glory"
+ ],
+ "steps": {
+  "god": {
+   "short": "Pray verse 1 slowly, asking God to rise on you before you try to shine.",
+   "full": "Before your day starts, read verse 1 slowly and name one place in you that feels dark or tired. Ask the Lord to rise on that place first, so whatever light you carry today is His, not your own effort.",
+   "why": "The God who said light should shine out of darkness has shone in our hearts ({{2 Corinthians 4:6|2 Corinthians 4:6}})."
+  },
+  "together": {
+   "short": "Each name one person you'd love to see at church this Christmas Eve.",
+   "full": "Over coffee, each of you say one name: someone you'd love to have sitting beside you at a Christmas Eve service. Pray those two names together in one sentence.",
+   "why": ""
+  },
+  "others": {
+   "short": "Send one simple invitation to Christmas Eve service or your table.",
+   "full": "Text a neighbor, coworker, or friend who might be alone or searching this year, and invite them to Christmas Eve service or to a meal at your home. No speech needed, just an open door.",
+   "why": "Jesus says a lamp is meant to be set on a stand, giving light to everyone in the house ({{Matthew 5:15|Matthew 5:15}})."
+  }
+ },
+ "tonight": "Who in our lives seems to be sitting in thick darkness this Christmas, and what might it look like for them to see God's light in our home?",
+ "more": [
+  {
+   "ref": "Matthew 2:9-11",
+   "display": "Matthew 2:9–11",
+   "line": "The wise men bring Isaiah's gifts to Jesus."
+  },
+  {
+   "ref": "John 1:4-9",
+   "display": "John 1:4–9",
+   "line": "The true Light coming into the world."
+  },
+  {
+   "ref": "Revelation 21:22-26",
+   "display": "Revelation 21:22–26",
+   "line": "The nations finally walking by the Lamb's light."
+  }
+ ],
+ "tomorrow": {
+  "ref": "Matthew 2:7-10",
+  "display": "The Christmas Story: Matthew 2:7–10"
+ },
+ "generated_by": "claude-opus-5-5",
+ "built_at": "2026-12-20T15:36:40-05:00",
+ "nativity": {
+  "day": 21,
+  "ref": "Isaiah 60:1-6",
+  "pieces": [
+   "king2"
+  ],
+  "scene": "desert",
+  "kid_ref": "Isaiah 60:3",
+  "title": "Here We Come!",
+  "story": [
+   "Here comes another wise man, with a gold hat!",
+   "God said people from far away would come to see His light.",
+   "Jesus came for everyone, near and far!"
+  ],
+  "do": "Move the wise men a little closer. March and say: Here we come!",
+  "cast": [
+   [
+    "camel",
+    76,
+    6,
+    28
+   ],
+   [
+    "king1",
+    28,
+    6,
+    38
+   ],
+   [
+    "king2",
+    48,
+    6,
+    40
+   ]
+  ],
+  "total": 25,
+  "pieces_info": {
+   "stable": {
+    "name": "the stable",
+    "find": "the stable with the star on top"
+   },
+   "angel1": {
+    "name": "the angel in purple",
+    "find": "the angel in the purple dress"
+   },
+   "mary": {
+    "name": "Mary",
+    "find": "Mary, with her green head covering"
+   },
+   "joseph": {
+    "name": "Joseph",
+    "find": "Joseph, with his white head wrap"
+   },
+   "sack": {
+    "name": "the sack",
+    "find": "the little brown sack"
+   },
+   "donkey": {
+    "name": "the donkey",
+    "find": "the brown donkey"
+   },
+   "well": {
+    "name": "the well",
+    "find": "the stone well with blue water"
+   },
+   "crank": {
+    "name": "the well handle",
+    "find": "the wooden handle with the rope"
+   },
+   "bucket": {
+    "name": "the bucket",
+    "find": "the little bucket of water"
+   },
+   "manger": {
+    "name": "the manger",
+    "find": "the wooden manger box"
+   },
+   "hay": {
+    "name": "the hay",
+    "find": "the bale of hay"
+   },
+   "fence1": {
+    "name": "a fence",
+    "find": "a black fence"
+   },
+   "fence2": {
+    "name": "the other fence",
+    "find": "the other black fence"
+   },
+   "sheep": {
+    "name": "the sheep",
+    "find": "the fluffy sheep"
+   },
+   "shepherd": {
+    "name": "the shepherd",
+    "find": "the shepherd holding a lamb"
+   },
+   "lamb": {
+    "name": "the little lamb",
+    "find": "the little lamb lying down"
+   },
+   "ram": {
+    "name": "the big sheep",
+    "find": "the big sheep with curly horns"
+   },
+   "angel2": {
+    "name": "the angel in blue",
+    "find": "the angel in the blue dress"
+   },
+   "camel": {
+    "name": "the camel",
+    "find": "the camel"
+   },
+   "king1": {
+    "name": "the first wise man",
+    "find": "the wise man with the shiny crown"
+   },
+   "king2": {
+    "name": "the second wise man",
+    "find": "the wise man with the gold hat"
+   },
+   "king3": {
+    "name": "the third wise man",
+    "find": "the wise man in green"
+   },
+   "gift1": {
+    "name": "the treasure chest",
+    "find": "the treasure chest with gold trim"
+   },
+   "baby": {
+    "name": "baby Jesus",
+    "find": "baby Jesus"
+   },
+   "gift2": {
+    "name": "the gift box",
+    "find": "the shiny silver gift box"
+   }
+  },
+  "placed_before": [
+   "stable",
+   "angel1",
+   "mary",
+   "joseph",
+   "sack",
+   "donkey",
+   "well",
+   "crank",
+   "bucket",
+   "manger",
+   "hay",
+   "fence1",
+   "fence2",
+   "sheep",
+   "shepherd",
+   "lamb",
+   "ram",
+   "angel2",
+   "camel",
+   "king1"
+  ]
+ }
+}
