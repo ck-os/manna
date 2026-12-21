@@ -1,0 +1,301 @@
+{
+ "date": "2026-12-22",
+ "weekday_line": "Tuesday, December 22",
+ "series": "The Christmas Story",
+ "series_day": 22,
+ "kind": "advent",
+ "track": null,
+ "track_name": "The Christmas Story",
+ "segment": -1,
+ "pos": {
+  "b": 39,
+  "c": 2,
+  "v_end": 10
+ },
+ "life_area": "walking with god",
+ "church_season": "Advent",
+ "natural_season": "winter",
+ "chips": [
+  {
+   "label": "Christmas Eve",
+   "when": "in 2 days",
+   "days": 2
+  },
+  {
+   "label": "Christmas",
+   "when": "in 3 days",
+   "days": 3
+  },
+  {
+   "label": "New Year's Eve",
+   "when": "in 9 days",
+   "days": 9
+  }
+ ],
+ "ref": "Matthew 2:7-10",
+ "ref_display": "Matthew 2:7–10",
+ "verses": [
+  [
+   7,
+   "Then Herod called the Magi secretly and learned from them the exact time the star had appeared."
+  ],
+  [
+   8,
+   "And sending them to Bethlehem, he said: “Go and search carefully for the Child, and when you find Him, report to me, so that I too may go and worship Him.”"
+  ],
+  [
+   9,
+   "After they had heard the king, they went on their way, and the star they had seen in the east went ahead of them until it stood over the place where the Child was."
+  ],
+  [
+   10,
+   "When they saw the star, they rejoiced with great delight."
+  ]
+ ],
+ "title": "Great Delight",
+ "season_line": "The Magi have reached Jerusalem asking for the newborn King, and now a nervous Herod calls them in for a quiet, private meeting.",
+ "big_idea": "Herod wanted to manage Jesus; the Magi wanted to find Him. Only those who seek Him find the joy.",
+ "frame": "Two men can say the same words, I want to worship Him, and mean opposite things. One wants God to fit his plans. The other is willing to travel, ask, and follow. That's the quiet question under an ordinary day with God: am I seeking Him, or trying to keep Him at a safe distance where He can't change much? All through Scripture, the God who led Israel by cloud and fire ({{Exodus 13:21-22|Exodus 13:21–22}}) goes ahead of people who are honestly looking, and the end of that road is always joy, the same great joy the angels announced ({{Luke 2:10|Luke 2:10}}). Carry a seeker's posture into this busy week: follow the light you've been given, and expect God to be out ahead of you.",
+ "carry": {
+  "ref": "Matthew 2:10",
+  "display": "Matthew 2:10",
+  "text": "When they saw the star, they rejoiced with great delight."
+ },
+ "glance": [
+  {
+   "verses": "7-8",
+   "head": "Herod's Hidden Plan",
+   "line": "Herod meets the Magi in secret, gets the star's timing, and sends them to Bethlehem pretending he wants to worship too."
+  },
+  {
+   "verses": "9-10",
+   "head": "The Star Goes Ahead",
+   "line": "The star leads the Magi to the very place where Jesus is, and they are overwhelmed with joy."
+  }
+ ],
+ "understand": [
+  "Yesterday Isaiah promised that the nations would come to God's light, and the day before we watched the scribes give Herod the right answer from Micah without going themselves. Now Herod makes his move. He meets the Magi secretly, which tells us everything. He isn't curious; he's threatened. A baby called King of the Jews is a rival, and he wants exact dates so he can find and remove Him, as we'll see in {{Matthew 2:16|Matthew 2:16}}.",
+  "Notice Herod's words: he wants to go and worship Him too. It sounds devout. But worship words can cover a heart that wants control. Jesus later warned about people who honor God with their lips while their hearts are far away ({{Matthew 15:8-9|Matthew 15:8–9}}). Herod is the first in the Gospel to try to use religious language to keep Jesus in his power.",
+  "Then the star moves. It goes ahead of them and stops over the place where the Child is. That picture echoes the way God went before His people in the wilderness ({{Exodus 13:21-22|Exodus 13:21–22}}). The Magi didn't have the whole map. They had enough light for the next stretch, and God led them the rest of the way.",
+  "Matthew piles up words to describe their response: rejoiced, great, delight. Seeking was costly, but finding was pure gladness. The same kind of joy shows up at the other end of Matthew, when the women run from the empty tomb ({{Matthew 28:8|Matthew 28:8}}). Jesus is the joy at both ends of the story."
+ ],
+ "word": {
+  "term": "chara",
+  "english": "delight",
+  "gloss": "Chara is the ordinary Greek word for joy, but Matthew stacks it up: literally, they rejoiced a great joy, exceedingly. It is the same word the angel used for the good news of great joy to the shepherds."
+ },
+ "glow": [
+  "went ahead of them",
+  "they rejoiced with great delight",
+  "delight"
+ ],
+ "steps": {
+  "god": {
+   "short": "Ask God honestly: am I seeking You today, or managing You?",
+   "full": "Before you open your calendar this morning, pause and ask God plainly whether you're seeking Him or trying to keep Him at a safe distance. Then pray, 'Go ahead of me today, and I'll follow.'",
+   "why": "God promises to be found by those who seek Him with all their heart ({{Jeremiah 29:13|Jeremiah 29:13}})."
+  },
+  "together": {
+   "short": "Tell each other one time this year God clearly went ahead of you.",
+   "full": "Over coffee, each name one moment this year when you saw that God had gone ahead of you. Just one sentence each.",
+   "why": ""
+  },
+  "others": {
+   "short": "Setting out the third wise man, show your child real, jumping joy.",
+   "full": "When you set out the third wise man with your little one, act out his joy: clap, jump, and say 'So happy! He found Jesus!' Let your child see that finding Jesus is delight, not duty.",
+   "why": "Joy in God's presence is something children catch before they can explain it ({{Psalm 16:11|Psalm 16:11}})."
+  }
+ },
+ "tonight": "When did you last feel real delight in God, not just duty, and what helped you get there?",
+ "more": [
+  {
+   "ref": "Exodus 13:17-22",
+   "display": "Exodus 13:17–22",
+   "line": "God goes ahead of His people by cloud and fire."
+  },
+  {
+   "ref": "Psalm 16:5-11",
+   "display": "Psalm 16:5–11",
+   "line": "Fullness of joy in God's presence."
+  },
+  {
+   "ref": "Matthew 28:1-8",
+   "display": "Matthew 28:1–8",
+   "line": "Great joy again, at the empty tomb."
+  }
+ ],
+ "tomorrow": {
+  "ref": "Matthew 2:11-12",
+  "display": "The Christmas Story: Matthew 2:11–12"
+ },
+ "generated_by": "claude-opus-5-5",
+ "built_at": "2026-12-21T13:52:46-05:00",
+ "nativity": {
+  "day": 22,
+  "ref": "Matthew 2:7-10",
+  "pieces": [
+   "king3"
+  ],
+  "scene": "desert",
+  "kid_ref": "Matthew 2:9-10",
+  "title": "So Happy!",
+  "story": [
+   "Here is the third wise man.",
+   "The star went ahead of the wise men and stopped right over the place where Jesus was.",
+   "They were so, so happy!"
+  ],
+  "do": "Do a happy dance like the wise men!",
+  "cast": [
+   [
+    "camel",
+    82,
+    6,
+    28
+   ],
+   [
+    "king1",
+    20,
+    6,
+    36
+   ],
+   [
+    "king2",
+    38,
+    6,
+    38
+   ],
+   [
+    "king3",
+    57,
+    6,
+    40
+   ]
+  ],
+  "total": 25,
+  "pieces_info": {
+   "stable": {
+    "name": "the stable",
+    "find": "the stable with the star on top"
+   },
+   "angel1": {
+    "name": "the angel in purple",
+    "find": "the angel in the purple dress"
+   },
+   "mary": {
+    "name": "Mary",
+    "find": "Mary, with her green head covering"
+   },
+   "joseph": {
+    "name": "Joseph",
+    "find": "Joseph, with his white head wrap"
+   },
+   "sack": {
+    "name": "the sack",
+    "find": "the little brown sack"
+   },
+   "donkey": {
+    "name": "the donkey",
+    "find": "the brown donkey"
+   },
+   "well": {
+    "name": "the well",
+    "find": "the stone well with blue water"
+   },
+   "crank": {
+    "name": "the well handle",
+    "find": "the wooden handle with the rope"
+   },
+   "bucket": {
+    "name": "the bucket",
+    "find": "the little bucket of water"
+   },
+   "manger": {
+    "name": "the manger",
+    "find": "the wooden manger box"
+   },
+   "hay": {
+    "name": "the hay",
+    "find": "the bale of hay"
+   },
+   "fence1": {
+    "name": "a fence",
+    "find": "a black fence"
+   },
+   "fence2": {
+    "name": "the other fence",
+    "find": "the other black fence"
+   },
+   "sheep": {
+    "name": "the sheep",
+    "find": "the fluffy sheep"
+   },
+   "shepherd": {
+    "name": "the shepherd",
+    "find": "the shepherd holding a lamb"
+   },
+   "lamb": {
+    "name": "the little lamb",
+    "find": "the little lamb lying down"
+   },
+   "ram": {
+    "name": "the big sheep",
+    "find": "the big sheep with curly horns"
+   },
+   "angel2": {
+    "name": "the angel in blue",
+    "find": "the angel in the blue dress"
+   },
+   "camel": {
+    "name": "the camel",
+    "find": "the camel"
+   },
+   "king1": {
+    "name": "the first wise man",
+    "find": "the wise man with the shiny crown"
+   },
+   "king2": {
+    "name": "the second wise man",
+    "find": "the wise man with the gold hat"
+   },
+   "king3": {
+    "name": "the third wise man",
+    "find": "the wise man in green"
+   },
+   "gift1": {
+    "name": "the treasure chest",
+    "find": "the treasure chest with gold trim"
+   },
+   "baby": {
+    "name": "baby Jesus",
+    "find": "baby Jesus"
+   },
+   "gift2": {
+    "name": "the gift box",
+    "find": "the shiny silver gift box"
+   }
+  },
+  "placed_before": [
+   "stable",
+   "angel1",
+   "mary",
+   "joseph",
+   "sack",
+   "donkey",
+   "well",
+   "crank",
+   "bucket",
+   "manger",
+   "hay",
+   "fence1",
+   "fence2",
+   "sheep",
+   "shepherd",
+   "lamb",
+   "ram",
+   "angel2",
+   "camel",
+   "king1",
+   "king2"
+  ]
+ }
+}
