@@ -1,0 +1,373 @@
+{
+ "date": "2026-12-25",
+ "weekday_line": "Friday, December 25",
+ "series": "The Christmas Story",
+ "series_day": 25,
+ "kind": "advent",
+ "track": null,
+ "track_name": "The Christmas Story",
+ "segment": -1,
+ "pos": {
+  "b": 41,
+  "c": 2,
+  "v_end": 20
+ },
+ "life_area": "parenting",
+ "church_season": "Christmastide",
+ "natural_season": "winter",
+ "chips": [
+  {
+   "label": "Christmas",
+   "when": "today",
+   "days": 0
+  },
+  {
+   "label": "New Year's Eve",
+   "when": "in 6 days",
+   "days": 6
+  },
+  {
+   "label": "New Year's Day",
+   "when": "in 7 days",
+   "days": 7
+  }
+ ],
+ "ref": "Luke 2:15-20",
+ "ref_display": "Luke 2:15–20",
+ "verses": [
+  [
+   15,
+   "When the angels had left them and gone into heaven, the shepherds said to one another, “Let us go to Bethlehem and see this thing that has happened, which the Lord has made known to us.”"
+  ],
+  [
+   16,
+   "So they hurried off and found Mary and Joseph and the Baby, who was lying in the manger."
+  ],
+  [
+   17,
+   "After they had seen the Child, they spread the message they had received about Him."
+  ],
+  [
+   18,
+   "And all who heard it were amazed at what the shepherds said to them."
+  ],
+  [
+   19,
+   "But Mary treasured up all these things and pondered them in her heart."
+  ],
+  [
+   20,
+   "The shepherds returned, glorifying and praising God for all they had heard and seen, which was just as the angel had told them."
+  ]
+ ],
+ "title": "Treasured and Told",
+ "season_line": "It's Christmas morning, and on this last day of our journey we follow the shepherds from the fields to the manger and back again.",
+ "big_idea": "Jesus is worth both telling loudly and treasuring quietly, and our children learn wonder by watching us do both.",
+ "frame": "Christmas Day can rush past in wrapping paper and dishes, and by tonight it's easy to wonder where it went. This passage gives us two ways to hold on to the real gift: the shepherds who couldn't stop talking about Jesus, and Mary who held every moment close and thought it over. Both are worship, and our kids need to see both in us, the joy we say out loud and the quiet way we keep God's works in mind. The God who kept every promise, from {{Micah 5:2|Micah 5:2}} to that manger, is the same God at work in your home this morning. So go into today unhurried, delighted, and paying attention. You are showing a little one what it looks like to love Jesus.",
+ "carry": {
+  "ref": "Luke 2:19",
+  "display": "Luke 2:19",
+  "text": "But Mary treasured up all these things and pondered them in her heart."
+ },
+ "glance": [
+  {
+   "verses": "15-16",
+   "head": "Hurrying to Bethlehem",
+   "line": "The shepherds take God at His word, rush to town, and find the Baby just as the angel said."
+  },
+  {
+   "verses": "17-18",
+   "head": "Spreading the news",
+   "line": "They tell everyone what they were told about this Child, and people are amazed."
+  },
+  {
+   "verses": "19",
+   "head": "Mary treasures it",
+   "line": "Mary quietly keeps all these things and turns them over in her heart."
+  },
+  {
+   "verses": "20",
+   "head": "Back, but changed",
+   "line": "The shepherds return to their work, praising God because everything matched His word."
+  }
+ ],
+ "understand": [
+  "Yesterday we watched Mary lay her firstborn in a manger. Just after that, angels lit up the night for shepherds outside Bethlehem, announcing a Savior and giving them a sign: a baby wrapped in cloths and lying in a manger ({{Luke 2:8-14|Luke 2:8–14}}). Today the shepherds act on it. They don't debate; they go, and they hurry.",
+  "Shepherds were ordinary, often overlooked workers, yet God sent His first birth announcement to them. It fits the story: David was a shepherd from Bethlehem, and the Child they found would one day call Himself the Good Shepherd who lays down His life for the sheep ({{John 10:11|John 10:11}}). The sign was humble, and that was the point. A manger was the last place anyone would look for a king.",
+  "Then Luke sets two responses side by side. The shepherds spread the message, and people were amazed. Mary treasured up all these things and pondered them. Luke will say almost the same thing about her again when Jesus is twelve ({{Luke 2:51|Luke 2:51}}). A mother kept collecting what God was doing in her son's life and thinking it through over the years.",
+  "Finally, the shepherds go back to the fields. Nothing about their job changed, but they returned glorifying and praising God, because what they saw was just as the angel had told them. That's the heart of Christmas: God said it, and God did it."
+ ],
+ "word": {
+  "term": "symballō",
+  "english": "pondered",
+  "gloss": "Literally to throw together, to set things side by side and compare them. Mary was fitting the pieces together, laying the angel's words beside what she was seeing, to understand what God was doing."
+ },
+ "glow": [
+  "Let us go to Bethlehem and see",
+  "treasured up all these things and pondered them in her heart",
+  "glorifying and praising God for all they had heard and seen",
+  "pondered"
+ ],
+ "steps": {
+  "god": {
+   "short": "Tell God one moment from this Christmas season you want to keep.",
+   "full": "Find two quiet minutes today and read Luke 2:19 slowly. Then name to God one thing He did this December that you want to treasure, and thank Him for it.",
+   "why": "Mary kept doing this for years, as {{Luke 2:51|Luke 2:51}} shows."
+  },
+  "together": {
+   "short": "Before bed, each name the one moment from today you'll remember.",
+   "full": "Tonight, before you fall asleep, each say one moment from today you want to keep. Then thank God for both in one short sentence.",
+   "why": ""
+  },
+  "others": {
+   "short": "Let your child see your delight about Jesus as you set out the gift box.",
+   "full": "When you set out the gift box with your little one, tell them in one simple sentence why Jesus is the best gift, and let them see you're genuinely happy about it.",
+   "why": "The shepherds' joy spilled into words, as in {{Psalm 78:4|Psalm 78:4}}, where one generation tells the next."
+  }
+ },
+ "tonight": "When our child is grown, what do we hope they remember about how we loved Jesus at Christmas, and did today look like that?",
+ "more": [
+  {
+   "ref": "Luke 2:8-14",
+   "display": "Luke 2:8–14",
+   "line": "The angels' announcement that sent the shepherds running."
+  },
+  {
+   "ref": "Luke 2:41-52",
+   "display": "Luke 2:41–52",
+   "line": "Mary pondering again, twelve years later."
+  },
+  {
+   "ref": "John 10:11-16",
+   "display": "John 10:11–16",
+   "line": "The Baby grows up to be the Good Shepherd."
+  }
+ ],
+ "tomorrow": {
+  "ref": "Psalm 6:1",
+  "display": "The Psalms picks up at Psalm 6"
+ },
+ "generated_by": "claude-opus-5-5",
+ "built_at": "2026-12-24T12:27:47-05:00",
+ "nativity": {
+  "day": 25,
+  "ref": "Luke 2:15-20",
+  "pieces": [
+   "gift2"
+  ],
+  "scene": "stable",
+  "kid_ref": "Luke 2:15-20",
+  "title": "The Best Gift",
+  "story": [
+   "The shepherds hurried to see baby Jesus, just like the angel said, and told everyone the happy news!",
+   "This last shiny box reminds us of the very best gift of all.",
+   "Jesus is God's gift to us, and to the whole world!",
+   "Merry Christmas!"
+  ],
+  "do": "Bring everyone close to baby Jesus, set the gift box by the manger, and sing Happy Birthday to Jesus!",
+  "cast": [
+   [
+    "stable",
+    50,
+    8,
+    72
+   ],
+   [
+    "donkey",
+    11,
+    4,
+    16
+   ],
+   [
+    "lamb",
+    91,
+    3,
+    12
+   ],
+   [
+    "sheep",
+    79,
+    5,
+    13
+   ],
+   [
+    "mary",
+    34,
+    5,
+    29
+   ],
+   [
+    "joseph",
+    66,
+    5,
+    30
+   ],
+   [
+    "shepherd",
+    88,
+    9,
+    24
+   ],
+   [
+    "manger",
+    50,
+    3,
+    12
+   ],
+   [
+    "baby",
+    50,
+    6,
+    12,
+    60
+   ],
+   [
+    "gift2",
+    60,
+    2,
+    9
+   ],
+   [
+    "angel1",
+    16,
+    60,
+    20
+   ],
+   [
+    "angel2",
+    84,
+    60,
+    20
+   ]
+  ],
+  "total": 25,
+  "pieces_info": {
+   "stable": {
+    "name": "the stable",
+    "find": "the stable with the star on top"
+   },
+   "angel1": {
+    "name": "the angel in purple",
+    "find": "the angel in the purple dress"
+   },
+   "mary": {
+    "name": "Mary",
+    "find": "Mary, with her green head covering"
+   },
+   "joseph": {
+    "name": "Joseph",
+    "find": "Joseph, with his white head wrap"
+   },
+   "sack": {
+    "name": "the sack",
+    "find": "the little brown sack"
+   },
+   "donkey": {
+    "name": "the donkey",
+    "find": "the brown donkey"
+   },
+   "well": {
+    "name": "the well",
+    "find": "the stone well with blue water"
+   },
+   "crank": {
+    "name": "the well handle",
+    "find": "the wooden handle with the rope"
+   },
+   "bucket": {
+    "name": "the bucket",
+    "find": "the little bucket of water"
+   },
+   "manger": {
+    "name": "the manger",
+    "find": "the wooden manger box"
+   },
+   "hay": {
+    "name": "the hay",
+    "find": "the bale of hay"
+   },
+   "fence1": {
+    "name": "a fence",
+    "find": "a black fence"
+   },
+   "fence2": {
+    "name": "the other fence",
+    "find": "the other black fence"
+   },
+   "sheep": {
+    "name": "the sheep",
+    "find": "the fluffy sheep"
+   },
+   "shepherd": {
+    "name": "the shepherd",
+    "find": "the shepherd holding a lamb"
+   },
+   "lamb": {
+    "name": "the little lamb",
+    "find": "the little lamb lying down"
+   },
+   "ram": {
+    "name": "the big sheep",
+    "find": "the big sheep with curly horns"
+   },
+   "angel2": {
+    "name": "the angel in blue",
+    "find": "the angel in the blue dress"
+   },
+   "camel": {
+    "name": "the camel",
+    "find": "the camel"
+   },
+   "king1": {
+    "name": "the first wise man",
+    "find": "the wise man with the shiny crown"
+   },
+   "king2": {
+    "name": "the second wise man",
+    "find": "the wise man with the gold hat"
+   },
+   "king3": {
+    "name": "the third wise man",
+    "find": "the wise man in green"
+   },
+   "gift1": {
+    "name": "the treasure chest",
+    "find": "the treasure chest with gold trim"
+   },
+   "baby": {
+    "name": "baby Jesus",
+    "find": "baby Jesus"
+   },
+   "gift2": {
+    "name": "the gift box",
+    "find": "the shiny silver gift box"
+   }
+  },
+  "placed_before": [
+   "stable",
+   "angel1",
+   "mary",
+   "joseph",
+   "sack",
+   "donkey",
+   "well",
+   "crank",
+   "bucket",
+   "manger",
+   "hay",
+   "fence1",
+   "fence2",
+   "sheep",
+   "shepherd",
+   "lamb",
+   "ram",
+   "angel2",
+   "camel",
+   "king1",
+   "king2",
+   "king3",
+   "gift1",
+   "baby"
+  ]
+ }
+}
